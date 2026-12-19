@@ -7,12 +7,13 @@ One row per tested title. The status reflects the build in the rightmost columns
 
 | Software | Type | Region | Status | Build | Notes |
 |:--|:--|:--|:--|:--|:--|
+| BetterPII | Homebrew | — | Runs | 0.2.0 | Calculates 10,000,000 digits of pi and prints them to the console. Host-tested; no audio, and HOME is not passed through. |
 | devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | Unmodified libogc homebrew; GX2 drawing only. |
 
 ::: {.callout-warning}
 ## No Wii game results yet
 
-Tucuxi cannot boot Wii games as of Preview 0.1.1, so there are no game rows to show. Entries will be added as disc boot and IOS support land.
+Tucuxi does not run Wii games as of Preview 0.2.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.
 :::
 
 ## Reading the list {#reading}

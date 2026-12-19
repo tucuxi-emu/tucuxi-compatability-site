@@ -98,12 +98,62 @@ table td {
   vertical-align: top;
 }
 
+table col:nth-child(1) { width: 18% !important; }
+table col:nth-child(2) { width: 13% !important; }
+table col:nth-child(3) { width: 8% !important; }
+table col:nth-child(4) { width: 9% !important; }
+table col:nth-child(5) { width: 9% !important; }
+table col:nth-child(6) { width: 43% !important; }
+
 @media (max-width: 767.98px) {
-  .quarto-document-content table {
+  .content table,
+  .content tbody,
+  .content tr,
+  .content td {
     display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    width: 100%;
   }
+
+  .content thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .content tr {
+    border: 1px solid #dce6e6;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .content td {
+    display: flex;
+    gap: 0.5rem;
+    border: 0;
+    padding: 0.15rem 0;
+  }
+
+  .content td::before {
+    flex: 0 0 4.5rem;
+    color: #5a6e6e;
+    font-size: 0.85rem;
+  }
+
+  .content td:nth-child(1) {
+    font-weight: 600;
+    padding-bottom: 0.35rem;
+  }
+
+  .content td:nth-child(1)::before { content: "Software"; }
+  .content td:nth-child(2)::before { content: "Type"; }
+  .content td:nth-child(3)::before { content: "Region"; }
+  .content td:nth-child(4)::before { content: "Status"; }
+  .content td:nth-child(5)::before { content: "Build"; }
+  .content td:nth-child(6)::before { content: "Notes"; }
 }
 
 thead {

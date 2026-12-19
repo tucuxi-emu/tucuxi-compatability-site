@@ -8,11 +8,11 @@ toc: false
 [Tucuxi](https://dev.tucuxi-emu.app) is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build.
 
 ::: {.callout-note}
-## Preview 0.1.1
+## Preview 0.2.0
 
-Tucuxi runs real, unmodified libogc homebrew, including the devkitPro threading demo. It cannot run Wii games yet, and there is no controller input or sound.
+Tucuxi runs real, unmodified libogc homebrew on a retail Wii U, now with GamePad input and textured GX graphics. Wii games do not run on the console yet, and there is no sound.
 
-[Download the preview](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.1.1){.btn .btn-primary .btn-sm}
+[Download the preview](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.2.0){.btn .btn-primary .btn-sm}
 [Browse the list](compatibility.qmd){.btn .btn-outline-secondary .btn-sm}
 :::
 
