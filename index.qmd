@@ -1,0 +1,35 @@
+---
+title: "Tucuxi compatibility"
+subtitle: "What runs on Tucuxi, and what does not"
+description-meta: "Compatibility results for Tucuxi, an experimental compatibility layer that runs unmodified Wii software in Wii U mode."
+toc: false
+---
+
+[Tucuxi](https://dev.tucuxi-emu.app) is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build.
+
+::: {.callout-note}
+## Preview 0.1.1
+
+Tucuxi runs real, unmodified libogc homebrew, including the devkitPro threading demo. It cannot run Wii games yet, and there is no controller input or sound.
+
+[Download the preview](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.1.1){.btn .btn-primary .btn-sm}
+[Browse the list](compatibility.qmd){.btn .btn-outline-secondary .btn-sm}
+:::
+
+## Status labels {#status}
+
+Every entry uses one of four labels:
+
+- **Runs** — starts and reaches its interactive content.
+- **Boots** — produces video or sound but does not reach a usable state.
+- **Broken** — crashes, hangs or shows nothing useful.
+- **Untested** — reported or requested, but not confirmed.
+
+Results are recorded per build. An entry that runs on one preview may break on the next, so the build column matters as much as the status.
+
+## What is listed {#scope}
+
+The list covers Wii games, WiiWare, Virtual Console titles and homebrew. An entry is only added once someone has run it and reported the result; a title that nobody has tried stays off the list rather than being guessed at.
+
+[Read the list](compatibility.qmd){.btn .btn-primary .btn-sm}
+[Report a result](https://github.com/tucuxi-emu/tucuxi-compatability-site/issues/new){.btn .btn-outline-secondary .btn-sm}

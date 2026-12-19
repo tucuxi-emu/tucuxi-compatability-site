@@ -1,0 +1,28 @@
+---
+title: "Compatibility list"
+description-meta: "Software tested on Tucuxi, with status, build and notes."
+---
+
+One row per tested title. The status reflects the build in the rightmost columns, not Tucuxi as a whole.
+
+| Software | Type | Region | Status | Build | Notes |
+|:--|:--|:--|:--|:--|:--|
+| devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | Unmodified libogc homebrew; GX2 drawing only. |
+
+::: {.callout-warning}
+## No Wii game results yet
+
+Tucuxi cannot boot Wii games as of Preview 0.1.1, so there are no game rows to show. Entries will be added as disc boot and IOS support land.
+:::
+
+## Reading the list {#reading}
+
+- **Status** follows the four labels on the [overview page](index.qmd#status).
+- **Build** is the Tucuxi release or commit that was tested. A dash means the reporter did not record one.
+- **Notes** hold the short version. Longer logs belong in the linked issue.
+
+Host VM results and retail-console results are both accepted, but the report must say which one it is. A host result is useful for development; a console result is the one that counts for compatibility.
+
+## Adding a title {#adding}
+
+Open an issue with the software name, region, build and what you saw. The [contributing page](contributing.qmd) has the exact fields and the status definitions.

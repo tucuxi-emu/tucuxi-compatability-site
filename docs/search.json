@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "compatibility.html",
+    "href": "compatibility.html",
+    "title": "Compatibility list",
+    "section": "",
+    "text": "One row per tested title. The status reflects the build in the rightmost columns, not Tucuxi as a whole."
+  },
+  {
+    "objectID": "compatibility.html#reading",
+    "href": "compatibility.html#reading",
+    "title": "Compatibility list",
+    "section": "Reading the list",
+    "text": "Reading the list\n\nStatus follows the four labels on the overview page.\nBuild is the Tucuxi release or commit that was tested. A dash means the reporter did not record one.\nNotes hold the short version. Longer logs belong in the linked issue.\n\nHost VM results and retail-console results are both accepted, but the report must say which one it is. A host result is useful for development; a console result is the one that counts for compatibility."
+  },
+  {
+    "objectID": "compatibility.html#adding",
+    "href": "compatibility.html#adding",
+    "title": "Compatibility list",
+    "section": "Adding a title",
+    "text": "Adding a title\nOpen an issue with the software name, region, build and what you saw. The contributing page has the exact fields and the status definitions."
+  },
+  {
+    "objectID": "contributing.html",
+    "href": "contributing.html",
+    "title": "Contributing",
+    "section": "",
+    "text": "Results come from people running software, not from guesses. A useful report is short, specific and reproducible."
+  },
+  {
+    "objectID": "contributing.html#report",
+    "href": "contributing.html#report",
+    "title": "Contributing",
+    "section": "Report a result",
+    "text": "Report a result\nOpen an issue on the site repository with these fields:\nTitle:        Game name (region) — status\nTucuxi build: release tag or commit\nPlatform:     retail Wii U with Aroma, or host VM\nRegion:       NTSC-U / PAL / NTSC-J\nWhat happens: one or two sentences\nLog:          link or attachment, if you have one\nA report is only accepted when the build and platform are named. Without them the result cannot be compared with anyone else’s."
+  },
+  {
+    "objectID": "contributing.html#definitions",
+    "href": "contributing.html#definitions",
+    "title": "Contributing",
+    "section": "Status definitions",
+    "text": "Status definitions\n\nRuns — starts reliably and reaches its interactive content. Crashes after minutes of play are noted in the Notes column, not hidden.\nBoots — shows video or sound, but does not reach a usable state: a logo, a black frame, a menu that does not respond.\nBroken — crashes, hangs or shows nothing.\nUntested — listed because someone asked about it, with no confirmed run.\n\nA status describes one build on one platform. If a later build changes the result, update the row instead of adding a second one."
+  },
+  {
+    "objectID": "contributing.html#details",
+    "href": "contributing.html#details",
+    "title": "Contributing",
+    "section": "What to include",
+    "text": "What to include\n\nThe exact build, because preview builds change quickly.\nThe platform, because host and console results can differ.\nWhat appeared on screen and how long it lasted.\nWhether the console stayed stable afterwards.\n\nDo not file a result for software you have not run. A wrong row is worse than a missing one."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Tucuxi compatibility",
+    "section": "",
+    "text": "Tucuxi is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build."
+  },
+  {
+    "objectID": "index.html#status",
+    "href": "index.html#status",
+    "title": "Tucuxi compatibility",
+    "section": "Status labels",
+    "text": "Status labels\nEvery entry uses one of four labels:\n\nRuns — starts and reaches its interactive content.\nBoots — produces video or sound but does not reach a usable state.\nBroken — crashes, hangs or shows nothing useful.\nUntested — reported or requested, but not confirmed.\n\nResults are recorded per build. An entry that runs on one preview may break on the next, so the build column matters as much as the status."
+  },
+  {
+    "objectID": "index.html#scope",
+    "href": "index.html#scope",
+    "title": "Tucuxi compatibility",
+    "section": "What is listed",
+    "text": "What is listed\nThe list covers Wii games, WiiWare, Virtual Console titles and homebrew. An entry is only added once someone has run it and reported the result; a title that nobody has tried stays off the list rather than being guessed at.\nRead the list Report a result"
+  }
+]

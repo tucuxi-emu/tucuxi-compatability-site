@@ -1,0 +1,39 @@
+---
+title: "Contributing"
+description-meta: "How to report a Tucuxi compatibility result, and what each status label means."
+---
+
+Results come from people running software, not from guesses. A useful report is short, specific and reproducible.
+
+## Report a result {#report}
+
+Open an issue on the [site repository](https://github.com/tucuxi-emu/tucuxi-compatability-site/issues/new) with these fields:
+
+```text
+Title:        Game name (region) — status
+Tucuxi build: release tag or commit
+Platform:     retail Wii U with Aroma, or host VM
+Region:       NTSC-U / PAL / NTSC-J
+What happens: one or two sentences
+Log:          link or attachment, if you have one
+```
+
+A report is only accepted when the build and platform are named. Without them the result cannot be compared with anyone else's.
+
+## Status definitions {#definitions}
+
+- **Runs** — starts reliably and reaches its interactive content. Crashes after minutes of play are noted in the Notes column, not hidden.
+- **Boots** — shows video or sound, but does not reach a usable state: a logo, a black frame, a menu that does not respond.
+- **Broken** — crashes, hangs or shows nothing.
+- **Untested** — listed because someone asked about it, with no confirmed run.
+
+A status describes one build on one platform. If a later build changes the result, update the row instead of adding a second one.
+
+## What to include {#details}
+
+- The exact build, because preview builds change quickly.
+- The platform, because host and console results can differ.
+- What appeared on screen and how long it lasted.
+- Whether the console stayed stable afterwards.
+
+Do not file a result for software you have not run. A wrong row is worse than a missing one.
