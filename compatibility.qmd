@@ -7,7 +7,7 @@ One row per tested title. The status reflects the build in the rightmost columns
 
 | Software | Type | Region | Status | Build | Notes |
 |:--|:--|:--|:--|:--|:--|
-| BetterPII | Homebrew | — | Runs | 0.2.0 | Calculates 10,000,000 digits of pi and prints them to the console. Host-tested; no audio, and HOME is not passed through. |
+| BetterPII | Homebrew | — | Runs | 0.2.0 | Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U; no audio, and HOME is not passed through. |
 | devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | Unmodified libogc homebrew; GX2 drawing only. |
 
 ::: {.callout-warning}
