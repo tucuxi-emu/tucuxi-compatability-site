@@ -20,23 +20,30 @@ or `custom.scss`, then render again.
 ## Layout
 
 - `index.qmd` — overview and status labels
-- `compatibility.qmd` — the list itself, split into retail Wii U, host VM and
-  untested tables
+- `compatibility.qmd` — the list itself, split into retail Wii U and host VM
+  result tables, then the untested catalogue
 - `contributing.qmd` — how to report a result
 - `custom.scss` — small theme adjustments on top of `cosmo`
 - `assets/` — logo and images
-- `tools/osc_sync.py` — fills the Shop column from the Open Shop Channel
+- `tools/osc.py` — shared Open Shop Channel helpers
+- `tools/osc_sync.py` — fills the Shop column of the result tables
+- `tools/osc_catalog.py` — builds the untested catalogue
 
 ## Open Shop Channel
 
-The Shop column comes from the Open Shop Channel's Repository Manager API
-(`https://hbb1.oscwii.org/api/v4/contents`). After adding or renaming a row,
-refresh it:
+The Shop columns and the untested catalogue come from the Open Shop Channel's
+Repository Manager API (`https://hbb1.oscwii.org/api/v4/contents`). After adding
+or renaming a result row, refresh both:
 
 ```sh
+python3 tools/osc_catalog.py       # rebuild the untested catalogue
 python3 tools/osc_sync.py          # rewrite the Shop column
-python3 tools/osc_sync.py --check  # exit 1 if it is stale
+
+python3 tools/osc_catalog.py --check   # exit 1 if stale
+python3 tools/osc_sync.py --check      # exit 1 if stale
 ```
 
-The script matches rows to apps by name and needs no network access to render
-the site; the rendered values are committed.
+`osc_catalog.py` lists every app the shop serves for Wii that has no result row,
+so it leaves out vWii-only and Wii Mini-only apps. `osc_sync.py` matches rows to
+apps by name, with one alias for the 240p Test Suite. Both scripts need network
+access; rendering the site does not, because the generated values are committed.
