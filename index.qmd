@@ -29,7 +29,7 @@ Results are recorded per build. An entry that runs on one preview may break on t
 
 ## What is listed {#scope}
 
-The list covers Wii games, WiiWare, Virtual Console titles and homebrew. An entry is only added once someone has run it and reported the result; a title that nobody has tried stays off the list rather than being guessed at.
+The list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result; software nobody has tried yet can still be listed as **Untested**, with no build and no result attached to it.
 
 [Read the list](compatibility.qmd){.btn .btn-primary .btn-sm}
 [Report a result](https://github.com/tucuxi-emu/tucuxi-compatability-site/issues/new){.btn .btn-outline-secondary .btn-sm}

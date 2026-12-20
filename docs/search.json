@@ -4,7 +4,7 @@
     "href": "compatibility.html",
     "title": "Compatibility list",
     "section": "",
-    "text": "One row per tested title. The status reflects the build in the rightmost columns, not Tucuxi as a whole."
+    "text": "One row per title, tested or requested. A result always names the build it was seen on; a title nobody has run yet is marked Untested."
   },
   {
     "objectID": "compatibility.html#reading",
@@ -67,6 +67,6 @@
     "href": "index.html#scope",
     "title": "Tucuxi compatibility",
     "section": "What is listed",
-    "text": "What is listed\nThe list covers Wii games, WiiWare, Virtual Console titles and homebrew. An entry is only added once someone has run it and reported the result; a title that nobody has tried stays off the list rather than being guessed at.\nRead the list Report a result"
+    "text": "What is listed\nThe list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result; software nobody has tried yet can still be listed as Untested, with no build and no result attached to it.\nRead the list Report a result"
   }
 ]
