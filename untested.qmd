@@ -111,7 +111,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | KoreanKii | Utilities | [v1.1](https://oscwii.org/library/app/KoreanKii) | Add or remove the Korean key from the SEEPROM. |
 | LEDhead | Games | [v1.2](https://oscwii.org/library/app/LedHeadWii) | Classic electronic LED game simulator |
 | Libmii Example | Demos | [v0.1alpha](https://oscwii.org/library/app/libmii-example) | Example of libmii |
-| LibreShop | Utilities | [v0.2](https://oscwii.org/library/app/libreshop) | Download homebrew apps |
 | Liichess | Games | [v1.1](https://oscwii.org/library/app/Liichess) | Play online chess from a wii! |
 | Lily Skate | Games | [v1.0](https://oscwii.org/library/app/lilyskate) | Best skate game EVER |
 | LinkTag App | Utilities | [v1.0.2](https://oscwii.org/library/app/linktag-app) | View your LinkTag! |

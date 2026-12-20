@@ -12,6 +12,7 @@ Results from a retail console running Aroma. This is the list that counts for co
 | Wii Static | Homebrew | — | Runs | post-0.2.1 (d92e247) | [v1.0.0](https://oscwii.org/library/app/wiistatic) | Shows the full animated noise screen and its title on a retail Wii U. The controls were not exercised in that run, frame rate is not measured yet, and HOME currently crashes the HOME Menu. |
 | Chippy | Homebrew | — | Boots | 0.2.1 | [v1.0](https://oscwii.org/library/app/chippy) | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
 | Flapwii Bird | Homebrew | — | Boots | 0.2.1 | [v1.2.1](https://oscwii.org/library/app/flapwii) | Matches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions. |
+| LibreShop | Homebrew | — | Boots | post-0.2.1 (c7aba1c) | [v0.2](https://oscwii.org/library/app/libreshop) | Initializes its network and prints the console's address, then stops at mounting the SD card, which Tucuxi does not emulate yet; the shop UI is not reached. |
 
 ::: {.callout-warning}
 ## No Wii game results yet

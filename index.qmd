@@ -21,6 +21,7 @@ Tucuxi runs real, unmodified libogc homebrew on a retail Wii U, including progra
 
 What is being worked on right now:
 
+- **LibreShop** — its network now initializes on a retail Wii U and prints the console's address, so the IOS network stack works on hardware. It still stops at mounting the SD card, which Tucuxi does not emulate; until then its shop UI does not appear. Both its [console row](compatibility.qmd) and its [host VM row](host-vm.qmd) are at Boots.
 - **Wii Static** — its full animated noise screen now shows on a retail Wii U, so its [row](compatibility.qmd) is at Runs. What is left is speed and stability: the console's frame rate has not been measured, and HOME crashes the HOME Menu.
 
 *Updated 2026-12-20.*

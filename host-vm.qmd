@@ -8,6 +8,7 @@ Results from Tucuxi's development builds on a PC. The host runs the same guest c
 | Software | Type | Region | Status | Build | Shop | Notes |
 |:--|:--|:--|:--|:--|:--|:--|
 | 240p Test Suite | Homebrew | — | Runs | development (4b52893) | [v1.20](https://oscwii.org/library/app/240pSuite) | Reaches its menu on the host VM in about 2×10⁸ instructions, with `WII_IDLE_SKIP=1` and `WII_SC_HALT=0`. Not yet run on a console, and the GX2 path has not been compared against a real picture. |
+| LibreShop | Homebrew | — | Boots | post-0.2.1 (4681a7b) | [v0.2](https://oscwii.org/library/app/libreshop) | On `run_guest` it initializes its network and prints an IP address, then stops at mounting the SD card, which Tucuxi does not emulate yet; the shop UI is not reached. |
 
 Nothing else has been run on the host yet. The [retail list](compatibility.qmd) has the console results, and the [untested catalogue](untested.qmd) has every app with no result on either platform.
 
