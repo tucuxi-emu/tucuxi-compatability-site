@@ -99,11 +99,12 @@ table td {
 }
 
 table col:nth-child(1) { width: 18% !important; }
-table col:nth-child(2) { width: 13% !important; }
+table col:nth-child(2) { width: 11% !important; }
 table col:nth-child(3) { width: 8% !important; }
-table col:nth-child(4) { width: 9% !important; }
-table col:nth-child(5) { width: 9% !important; }
-table col:nth-child(6) { width: 43% !important; }
+table col:nth-child(4) { width: 8% !important; }
+table col:nth-child(5) { width: 11% !important; }
+table col:nth-child(6) { width: 8% !important; }
+table col:nth-child(7) { width: 36% !important; }
 
 @media (max-width: 767.98px) {
   .content table,
@@ -153,7 +154,8 @@ table col:nth-child(6) { width: 43% !important; }
   .content td:nth-child(3)::before { content: "Region"; }
   .content td:nth-child(4)::before { content: "Status"; }
   .content td:nth-child(5)::before { content: "Build"; }
-  .content td:nth-child(6)::before { content: "Notes"; }
+  .content td:nth-child(6)::before { content: "Shop"; }
+  .content td:nth-child(7)::before { content: "Notes"; }
 }
 
 thead {

@@ -25,11 +25,11 @@ Every entry uses one of four labels:
 - **Broken** — crashes, hangs or shows nothing useful.
 - **Untested** — reported or requested, but not confirmed.
 
-Results are recorded per build. An entry that runs on one preview may break on the next, so the build column matters as much as the status.
+Results are recorded per build and per platform. A host VM result says the program itself works; only a retail Wii U result says Tucuxi runs it.
 
 ## What is listed {#scope}
 
-The list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result; software nobody has tried yet can still be listed as **Untested**, with no build and no result attached to it.
+The list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result, and each result sits in the list for the platform it came from: [retail Wii U](compatibility.qmd#console) or [host VM](compatibility.qmd#hostvm). Software nobody has tried yet can still be listed as **Untested**, with no build and no result attached to it.
 
 [Read the list](compatibility.qmd){.btn .btn-primary .btn-sm}
 [Report a result](https://github.com/tucuxi-emu/tucuxi-compatability-site/issues/new){.btn .btn-outline-secondary .btn-sm}

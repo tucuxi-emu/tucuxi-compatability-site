@@ -4,21 +4,42 @@
     "href": "compatibility.html",
     "title": "Compatibility list",
     "section": "",
-    "text": "One row per title, tested or requested. A result always names the build it was seen on; a title nobody has run yet is marked Untested."
+    "text": "One row per result. Results are kept in two lists, because they answer different questions: a retail Wii U says whether Tucuxi works, and the host VM says whether the emulated program does. Untested titles have a third list of their own."
+  },
+  {
+    "objectID": "compatibility.html#console",
+    "href": "compatibility.html#console",
+    "title": "Compatibility list",
+    "section": "Retail Wii U",
+    "text": "Retail Wii U\nResults from a retail console running Aroma. This is the list that counts for compatibility.\n\n\n\nSoftware\nType\nRegion\nStatus\nBuild\nShop\nNotes\n\n\n\n\nBetterPII\nHomebrew\n—\nRuns\n0.2.1\nv1.0.0\nCalculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through.\n\n\ndevkitPro threading demo\nHomebrew\n—\nRuns\n0.1.1\n—\nUnmodified libogc homebrew; GX2 drawing only.\n\n\nWii Static\nHomebrew\n—\nBoots\npost-0.2.1 (3c2db33)\nv1.0.0\nOn a retail Wii U it draws only the top strip of its noise. Joining its same-state GX draws took the strip from about 4 to 24 pixels, but the 16,384-vertex pool cuts the picture off far short of a full frame.\n\n\nChippy\nHomebrew\n—\nBoots\n0.2.1\nv1.0\nCHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written.\n\n\nFlapwii Bird\nHomebrew\n—\nBoots\n0.2.1\nv1.2.1\nMatches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions.\n\n\n\n\n\n\n\n\n\nWarningNo Wii game results yet\n\n\n\nTucuxi does not run Wii games as of Preview 0.2.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show."
+  },
+  {
+    "objectID": "compatibility.html#hostvm",
+    "href": "compatibility.html#hostvm",
+    "title": "Compatibility list",
+    "section": "Host VM",
+    "text": "Host VM\nResults from Tucuxi’s development builds on a PC. The host runs the same guest code, but faster and without the console’s graphics path, so a host result says the program itself works, not that it works on a Wii U. A title moves to the console list once it has been run there.\n\n\n\nSoftware\nType\nRegion\nStatus\nBuild\nShop\nNotes\n\n\n\n\n240p Test Suite\nHomebrew\n—\nRuns\ndevelopment (4b52893)\nv1.20\nReaches its menu on the host VM in about 2×10⁸ instructions, with WII_IDLE_SKIP=1 and WII_SC_HALT=0. Not yet run on a console, and the GX2 path has not been compared against a real picture."
+  },
+  {
+    "objectID": "compatibility.html#untested",
+    "href": "compatibility.html#untested",
+    "title": "Compatibility list",
+    "section": "Untested",
+    "text": "Untested\nTitles that are listed because someone asked about them. No run has been recorded on either platform, so there is no status and no build.\n\n\n\nSoftware\nType\nRegion\nStatus\nBuild\nShop\nNotes\n\n\n\n\nBagel\nHomebrew\n—\nUntested\n—\nv1.2.0\nDisplays a bagel.\n\n\nBounceWii\nHomebrew\n—\nUntested\n—\nv1.0.0\nDVD-logo screensaver; A switches the theme.\n\n\nchro.mono 2\nHomebrew\n—\nUntested\n—\nv2.3.0\nCircular puzzle game with 120 levels across six packs; some levels use motion controls.\n\n\nLibmii Example\nHomebrew\n—\nUntested\n—\nv0.1alpha\nLists Mii names through libmii, so it needs the console’s Mii data.\n\n\nLibreShop\nHomebrew\n—\nUntested\n—\nv0.2\nHomebrew browser that downloads apps from the Open Shop Channel; needs network and SD card access.\n\n\nTetwiis\nHomebrew\n—\nUntested\n—\nv1.1\nTetris clone with Wii Remote and Classic Controller support."
   },
   {
     "objectID": "compatibility.html#reading",
     "href": "compatibility.html#reading",
     "title": "Compatibility list",
     "section": "Reading the list",
-    "text": "Reading the list\n\nStatus follows the four labels on the overview page.\nBuild is the Tucuxi release or commit that was tested. A dash means the reporter did not record one.\nNotes hold the short version. Longer logs belong in the linked issue.\n\nHost VM results and retail-console results are both accepted, but the report must say which one it is. A host result is useful for development; a console result is the one that counts for compatibility."
+    "text": "Reading the list\n\nStatus follows the four labels on the overview page, and describes the build and platform of its own row.\nBuild is the Tucuxi release or commit that was tested. A dash means the reporter did not record one.\nShop is the version the Open Shop Channel serves today, linked to the app’s page there. It can be newer than the version in the row’s notes, so check it before repeating a result.\nNotes hold the short version. Longer logs belong in the linked issue.\n\nEvery result names its platform, and the two lists are never merged: a program that runs on the host VM but has not been tried on a console belongs under Host VM, not under Retail Wii U.\nShop versions, names and links are read from the Open Shop Channel’s Repository Manager API by tools/osc_sync.py. The Open Shop Channel and its team are not affiliated with Tucuxi."
   },
   {
     "objectID": "compatibility.html#adding",
     "href": "compatibility.html#adding",
     "title": "Compatibility list",
     "section": "Adding a title",
-    "text": "Adding a title\nOpen an issue with the software name, region, build and what you saw. The contributing page has the exact fields and the status definitions."
+    "text": "Adding a title\nOpen an issue with the software name, region, build, platform and what you saw. The contributing page has the exact fields and the status definitions."
   },
   {
     "objectID": "contributing.html",
@@ -60,13 +81,13 @@
     "href": "index.html#status",
     "title": "Tucuxi compatibility",
     "section": "Status labels",
-    "text": "Status labels\nEvery entry uses one of four labels:\n\nRuns — starts and reaches its interactive content.\nBoots — produces video or sound but does not reach a usable state.\nBroken — crashes, hangs or shows nothing useful.\nUntested — reported or requested, but not confirmed.\n\nResults are recorded per build. An entry that runs on one preview may break on the next, so the build column matters as much as the status."
+    "text": "Status labels\nEvery entry uses one of four labels:\n\nRuns — starts and reaches its interactive content.\nBoots — produces video or sound but does not reach a usable state.\nBroken — crashes, hangs or shows nothing useful.\nUntested — reported or requested, but not confirmed.\n\nResults are recorded per build and per platform. A host VM result says the program itself works; only a retail Wii U result says Tucuxi runs it."
   },
   {
     "objectID": "index.html#scope",
     "href": "index.html#scope",
     "title": "Tucuxi compatibility",
     "section": "What is listed",
-    "text": "What is listed\nThe list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result; software nobody has tried yet can still be listed as Untested, with no build and no result attached to it.\nRead the list Report a result"
+    "text": "What is listed\nThe list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result, and each result sits in the list for the platform it came from: retail Wii U or host VM. Software nobody has tried yet can still be listed as Untested, with no build and no result attached to it.\nRead the list Report a result"
   }
 ]

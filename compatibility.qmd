@@ -1,24 +1,21 @@
 ---
 title: "Compatibility list"
-description-meta: "Software tested on Tucuxi, with status, build and notes."
+description-meta: "Software tested on Tucuxi, on a retail Wii U and on the host VM, with status, build and notes."
 ---
 
-One row per title, tested or requested. A result always names the build it was seen on; a title nobody has run yet is marked Untested.
+One row per result. Results are kept in two lists, because they answer different questions: a retail Wii U says whether Tucuxi works, and the host VM says whether the emulated program does. Untested titles have a third list of their own.
 
-| Software | Type | Region | Status | Build | Notes |
-|:--|:--|:--|:--|:--|:--|
-| BetterPII | Homebrew | — | Runs | 0.2.1 | Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through. |
-| devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | Unmodified libogc homebrew; GX2 drawing only. |
-| 240p Test Suite | Homebrew | — | Runs | development (4b52893) | Reaches its menu on the host VM in about 2×10⁸ instructions, with `WII_IDLE_SKIP=1` and `WII_SC_HALT=0`. Not yet run on a console, and the GX2 path has not been compared against a real picture. |
-| Wii Static | Homebrew | — | Boots | post-0.2.1 (3c2db33) | On a retail Wii U it draws only the top strip of its noise. Joining its same-state GX draws took the strip from about 4 to 24 pixels, but the 16,384-vertex pool cuts the picture off far short of a full frame. |
-| Chippy | Homebrew | — | Boots | 0.2.1 | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
-| Flapwii Bird | Homebrew | — | Boots | 0.2.1 | Matches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions. |
-| Bagel | Homebrew | — | Untested | — | Displays a bagel. |
-| BounceWii | Homebrew | — | Untested | — | DVD-logo screensaver; A switches the theme. |
-| chro.mono 2 | Homebrew | — | Untested | — | Circular puzzle game with 120 levels across six packs; some levels use motion controls. |
-| Libmii Example | Homebrew | — | Untested | — | Lists Mii names through libmii, so it needs the console's Mii data. |
-| LibreShop | Homebrew | — | Untested | — | Homebrew browser that downloads apps from the Open Shop Channel; needs network and SD card access. |
-| Tetwiis | Homebrew | — | Untested | — | Tetris clone with Wii Remote and Classic Controller support. |
+## Retail Wii U {#console}
+
+Results from a retail console running Aroma. This is the list that counts for compatibility.
+
+| Software | Type | Region | Status | Build | Shop | Notes |
+|:--|:--|:--|:--|:--|:--|:--|
+| BetterPII | Homebrew | — | Runs | 0.2.1 | [v1.0.0](https://oscwii.org/library/app/betterpii) | Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through. |
+| devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | — | Unmodified libogc homebrew; GX2 drawing only. |
+| Wii Static | Homebrew | — | Boots | post-0.2.1 (3c2db33) | [v1.0.0](https://oscwii.org/library/app/wiistatic) | On a retail Wii U it draws only the top strip of its noise. Joining its same-state GX draws took the strip from about 4 to 24 pixels, but the 16,384-vertex pool cuts the picture off far short of a full frame. |
+| Chippy | Homebrew | — | Boots | 0.2.1 | [v1.0](https://oscwii.org/library/app/chippy) | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
+| Flapwii Bird | Homebrew | — | Boots | 0.2.1 | [v1.2.1](https://oscwii.org/library/app/flapwii) | Matches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions. |
 
 ::: {.callout-warning}
 ## No Wii game results yet
@@ -26,14 +23,38 @@ One row per title, tested or requested. A result always names the build it was s
 Tucuxi does not run Wii games as of Preview 0.2.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.
 :::
 
+## Host VM {#hostvm}
+
+Results from Tucuxi's development builds on a PC. The host runs the same guest code, but faster and without the console's graphics path, so a host result says the program itself works, not that it works on a Wii U. A title moves to the console list once it has been run there.
+
+| Software | Type | Region | Status | Build | Shop | Notes |
+|:--|:--|:--|:--|:--|:--|:--|
+| 240p Test Suite | Homebrew | — | Runs | development (4b52893) | [v1.20](https://oscwii.org/library/app/240pSuite) | Reaches its menu on the host VM in about 2×10⁸ instructions, with `WII_IDLE_SKIP=1` and `WII_SC_HALT=0`. Not yet run on a console, and the GX2 path has not been compared against a real picture. |
+
+## Untested {#untested}
+
+Titles that are listed because someone asked about them. No run has been recorded on either platform, so there is no status and no build.
+
+| Software | Type | Region | Status | Build | Shop | Notes |
+|:--|:--|:--|:--|:--|:--|:--|
+| Bagel | Homebrew | — | Untested | — | [v1.2.0](https://oscwii.org/library/app/bagel) | Displays a bagel. |
+| BounceWii | Homebrew | — | Untested | — | [v1.0.0](https://oscwii.org/library/app/BounceWii) | DVD-logo screensaver; A switches the theme. |
+| chro.mono 2 | Homebrew | — | Untested | — | [v2.3.0](https://oscwii.org/library/app/chromono2) | Circular puzzle game with 120 levels across six packs; some levels use motion controls. |
+| Libmii Example | Homebrew | — | Untested | — | [v0.1alpha](https://oscwii.org/library/app/libmii-example) | Lists Mii names through libmii, so it needs the console's Mii data. |
+| LibreShop | Homebrew | — | Untested | — | [v0.2](https://oscwii.org/library/app/libreshop) | Homebrew browser that downloads apps from the Open Shop Channel; needs network and SD card access. |
+| Tetwiis | Homebrew | — | Untested | — | [v1.1](https://oscwii.org/library/app/tetwiis) | Tetris clone with Wii Remote and Classic Controller support. |
+
 ## Reading the list {#reading}
 
-- **Status** follows the four labels on the [overview page](index.qmd#status).
+- **Status** follows the four labels on the [overview page](index.qmd#status), and describes the build and platform of its own row.
 - **Build** is the Tucuxi release or commit that was tested. A dash means the reporter did not record one.
+- **Shop** is the version the [Open Shop Channel](https://oscwii.org) serves today, linked to the app's page there. It can be newer than the version in the row's notes, so check it before repeating a result.
 - **Notes** hold the short version. Longer logs belong in the linked issue.
 
-Host VM results and retail-console results are both accepted, but the report must say which one it is. A host result is useful for development; a console result is the one that counts for compatibility.
+Every result names its platform, and the two lists are never merged: a program that runs on the host VM but has not been tried on a console belongs under Host VM, not under Retail Wii U.
+
+Shop versions, names and links are read from the Open Shop Channel's [Repository Manager API](https://docs.oscwii.org/repository-manager/api/introduction) by `tools/osc_sync.py`. The Open Shop Channel and its team are not affiliated with Tucuxi.
 
 ## Adding a title {#adding}
 
-Open an issue with the software name, region, build and what you saw. The [contributing page](contributing.qmd) has the exact fields and the status definitions.
+Open an issue with the software name, region, build, platform and what you saw. The [contributing page](contributing.qmd) has the exact fields and the status definitions.

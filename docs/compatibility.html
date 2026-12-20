@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Software tested on Tucuxi, with status, build and notes.">
+<meta name="description" content="Software tested on Tucuxi, on a retail Wii U and on the host VM, with status, build and notes.">
 
 <title>Compatibility list – Tucuxi compatibility</title>
 <style>
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-f10b3b323475aa847d3edce883ff224c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6720f35e45fbe0bbc01057d071e729f1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -139,7 +139,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#reading" id="toc-reading" class="nav-link active" data-scroll-target="#reading">Reading the list</a></li>
+  <li><a href="#console" id="toc-console" class="nav-link active" data-scroll-target="#console">Retail Wii U</a></li>
+  <li><a href="#hostvm" id="toc-hostvm" class="nav-link" data-scroll-target="#hostvm">Host VM</a></li>
+  <li><a href="#untested" id="toc-untested" class="nav-link" data-scroll-target="#untested">Untested</a></li>
+  <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading the list</a></li>
   <li><a href="#adding" id="toc-adding" class="nav-link" data-scroll-target="#adding">Adding a title</a></li>
   </ul>
 </nav>
@@ -166,16 +169,11 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>One row per title, tested or requested. A result always names the build it was seen on; a title nobody has run yet is marked Untested.</p>
+<p>One row per result. Results are kept in two lists, because they answer different questions: a retail Wii U says whether Tucuxi works, and the host VM says whether the emulated program does. Untested titles have a third list of their own.</p>
+<section id="console" class="level2">
+<h2 class="anchored" data-anchor-id="console">Retail Wii U</h2>
+<p>Results from a retail console running Aroma. This is the list that counts for compatibility.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Software</th>
@@ -183,6 +181,7 @@ ul.task-list li input[type="checkbox"] {
 <th style="text-align: left;">Region</th>
 <th style="text-align: left;">Status</th>
 <th style="text-align: left;">Build</th>
+<th style="text-align: left;">Shop</th>
 <th style="text-align: left;">Notes</th>
 </tr>
 </thead>
@@ -193,6 +192,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Runs</td>
 <td style="text-align: left;">0.2.1</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/betterpii">v1.0.0</a></td>
 <td style="text-align: left;">Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through.</td>
 </tr>
 <tr class="even">
@@ -201,87 +201,35 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Runs</td>
 <td style="text-align: left;">0.1.1</td>
+<td style="text-align: left;">—</td>
 <td style="text-align: left;">Unmodified libogc homebrew; GX2 drawing only.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">240p Test Suite</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Runs</td>
-<td style="text-align: left;">development (4b52893)</td>
-<td style="text-align: left;">Reaches its menu on the host VM in about 2×10⁸ instructions, with <code>WII_IDLE_SKIP=1</code> and <code>WII_SC_HALT=0</code>. Not yet run on a console, and the GX2 path has not been compared against a real picture.</td>
-</tr>
-<tr class="even">
 <td style="text-align: left;">Wii Static</td>
 <td style="text-align: left;">Homebrew</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Boots</td>
 <td style="text-align: left;">post-0.2.1 (3c2db33)</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/wiistatic">v1.0.0</a></td>
 <td style="text-align: left;">On a retail Wii U it draws only the top strip of its noise. Joining its same-state GX draws took the strip from about 4 to 24 pixels, but the 16,384-vertex pool cuts the picture off far short of a full frame.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Chippy</td>
 <td style="text-align: left;">Homebrew</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Boots</td>
 <td style="text-align: left;">0.2.1</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/chippy">v1.0</a></td>
 <td style="text-align: left;">CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Flapwii Bird</td>
 <td style="text-align: left;">Homebrew</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Boots</td>
 <td style="text-align: left;">0.2.1</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/flapwii">v1.2.1</a></td>
 <td style="text-align: left;">Matches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Bagel</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Untested</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Displays a bagel.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">BounceWii</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Untested</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">DVD-logo screensaver; A switches the theme.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">chro.mono 2</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Untested</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Circular puzzle game with 120 levels across six packs; some levels use motion controls.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Libmii Example</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Untested</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Lists Mii names through libmii, so it needs the console’s Mii data.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">LibreShop</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Untested</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Homebrew browser that downloads apps from the Open Shop Channel; needs network and SD card access.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Tetwiis</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Untested</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Tetris clone with Wii Remote and Classic Controller support.</td>
 </tr>
 </tbody>
 </table>
@@ -298,18 +246,122 @@ ul.task-list li input[type="checkbox"] {
 <p>Tucuxi does not run Wii games as of Preview 0.2.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.</p>
 </div>
 </div>
+</section>
+<section id="hostvm" class="level2">
+<h2 class="anchored" data-anchor-id="hostvm">Host VM</h2>
+<p>Results from Tucuxi’s development builds on a PC. The host runs the same guest code, but faster and without the console’s graphics path, so a host result says the program itself works, not that it works on a Wii U. A title moves to the console list once it has been run there.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Software</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Region</th>
+<th style="text-align: left;">Status</th>
+<th style="text-align: left;">Build</th>
+<th style="text-align: left;">Shop</th>
+<th style="text-align: left;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">240p Test Suite</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">development (4b52893)</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/240pSuite">v1.20</a></td>
+<td style="text-align: left;">Reaches its menu on the host VM in about 2×10⁸ instructions, with <code>WII_IDLE_SKIP=1</code> and <code>WII_SC_HALT=0</code>. Not yet run on a console, and the GX2 path has not been compared against a real picture.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="untested" class="level2">
+<h2 class="anchored" data-anchor-id="untested">Untested</h2>
+<p>Titles that are listed because someone asked about them. No run has been recorded on either platform, so there is no status and no build.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Software</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Region</th>
+<th style="text-align: left;">Status</th>
+<th style="text-align: left;">Build</th>
+<th style="text-align: left;">Shop</th>
+<th style="text-align: left;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Bagel</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Untested</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/bagel">v1.2.0</a></td>
+<td style="text-align: left;">Displays a bagel.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">BounceWii</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Untested</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/BounceWii">v1.0.0</a></td>
+<td style="text-align: left;">DVD-logo screensaver; A switches the theme.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">chro.mono 2</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Untested</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/chromono2">v2.3.0</a></td>
+<td style="text-align: left;">Circular puzzle game with 120 levels across six packs; some levels use motion controls.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Libmii Example</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Untested</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/libmii-example">v0.1alpha</a></td>
+<td style="text-align: left;">Lists Mii names through libmii, so it needs the console’s Mii data.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">LibreShop</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Untested</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/libreshop">v0.2</a></td>
+<td style="text-align: left;">Homebrew browser that downloads apps from the Open Shop Channel; needs network and SD card access.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tetwiis</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Untested</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/tetwiis">v1.1</a></td>
+<td style="text-align: left;">Tetris clone with Wii Remote and Classic Controller support.</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="reading" class="level2">
 <h2 class="anchored" data-anchor-id="reading">Reading the list</h2>
 <ul>
-<li><strong>Status</strong> follows the four labels on the <a href="./index.html#status">overview page</a>.</li>
+<li><strong>Status</strong> follows the four labels on the <a href="./index.html#status">overview page</a>, and describes the build and platform of its own row.</li>
 <li><strong>Build</strong> is the Tucuxi release or commit that was tested. A dash means the reporter did not record one.</li>
+<li><strong>Shop</strong> is the version the <a href="https://oscwii.org">Open Shop Channel</a> serves today, linked to the app’s page there. It can be newer than the version in the row’s notes, so check it before repeating a result.</li>
 <li><strong>Notes</strong> hold the short version. Longer logs belong in the linked issue.</li>
 </ul>
-<p>Host VM results and retail-console results are both accepted, but the report must say which one it is. A host result is useful for development; a console result is the one that counts for compatibility.</p>
+<p>Every result names its platform, and the two lists are never merged: a program that runs on the host VM but has not been tried on a console belongs under Host VM, not under Retail Wii U.</p>
+<p>Shop versions, names and links are read from the Open Shop Channel’s <a href="https://docs.oscwii.org/repository-manager/api/introduction">Repository Manager API</a> by <code>tools/osc_sync.py</code>. The Open Shop Channel and its team are not affiliated with Tucuxi.</p>
 </section>
 <section id="adding" class="level2">
 <h2 class="anchored" data-anchor-id="adding">Adding a title</h2>
-<p>Open an issue with the software name, region, build and what you saw. The <a href="./contributing.html">contributing page</a> has the exact fields and the status definitions.</p>
+<p>Open an issue with the software name, region, build, platform and what you saw. The <a href="./contributing.html">contributing page</a> has the exact fields and the status definitions.</p>
 
 
 </section>
