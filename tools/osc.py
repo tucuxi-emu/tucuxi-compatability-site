@@ -20,7 +20,10 @@ USER_AGENT = (
     "tucuxi-compatability-site/1.0 "
     "(+https://github.com/tucuxi-emu/tucuxi-compatability-site)"
 )
-TABLE = Path(__file__).resolve().parent.parent / "compatibility.qmd"
+
+ROOT = Path(__file__).resolve().parent.parent
+RESULT_PAGES = (ROOT / "compatibility.qmd", ROOT / "host-vm.qmd")
+CATALOG_PAGE = ROOT / "untested.qmd"
 
 # Software, Type, Region, Status, Build, Shop, Notes.
 SHOP_INDEX = 5

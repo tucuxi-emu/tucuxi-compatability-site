@@ -1,0 +1,16 @@
+---
+title: "Host VM"
+description-meta: "Wii software run on Tucuxi's host VM, with status, build and notes."
+---
+
+Results from Tucuxi's development builds on a PC. The host runs the same guest code, faster and without the console's graphics path, so a host result says the program itself works, not that it works on a Wii U. A title moves to the [retail list](compatibility.qmd) once it has been run there.
+
+| Software | Type | Region | Status | Build | Shop | Notes |
+|:--|:--|:--|:--|:--|:--|:--|
+| 240p Test Suite | Homebrew | — | Runs | development (4b52893) | [v1.20](https://oscwii.org/library/app/240pSuite) | Reaches its menu on the host VM in about 2×10⁸ instructions, with `WII_IDLE_SKIP=1` and `WII_SC_HALT=0`. Not yet run on a console, and the GX2 path has not been compared against a real picture. |
+
+Nothing else has been run on the host yet. The [retail list](compatibility.qmd) has the console results, and the [untested catalogue](untested.qmd) has every app with no result on either platform.
+
+## Reading the list {#reading}
+
+Status, build, shop and notes follow the same rules as the [retail list](compatibility.qmd#reading). The difference is what a result means: on the host, the guest code ran, but the console's graphics and timing were not involved.

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Fill the compatibility table's Shop column from the Open Shop Channel.
+"""Fill the Shop column of the result tables from the Open Shop Channel.
 
 Each result row is matched by name to an app in the repository and its Shop
-cell becomes the current version, linked to the app's library page.
+cell becomes the current version, linked to the app's library page. The pages
+are the retail list (compatibility.qmd) and the host VM list (host-vm.qmd).
 
 Usage:
-    python3 tools/osc_sync.py           # rewrite compatibility.qmd
-    python3 tools/osc_sync.py --check   # exit 1 if the table is out of date
+    python3 tools/osc_sync.py           # rewrite the result pages
+    python3 tools/osc_sync.py --check   # exit 1 if any page is out of date
 """
 
 from __future__ import annotations
@@ -14,16 +15,20 @@ from __future__ import annotations
 import argparse
 import sys
 
-from osc import SHOP_INDEX, TABLE, fetch_apps, join_row, match, name_of, shop_cell, split_row
+from osc import (
+    RESULT_PAGES,
+    SHOP_INDEX,
+    fetch_apps,
+    join_row,
+    match,
+    name_of,
+    shop_cell,
+    split_row,
+)
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="report drift and exit 1")
-    args = parser.parse_args()
-
-    apps = fetch_apps()
-    lines = TABLE.read_text(encoding="utf-8").splitlines(keepends=True)
+def sync(path, apps) -> tuple[list[str], str]:
+    lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
     output: list[str] = []
     changes: list[str] = []
 
@@ -33,7 +38,7 @@ def main() -> int:
             output.append(line)
             continue
         if len(cells) < SHOP_INDEX:
-            output.append(line)  # the untested catalogue has no Shop column
+            output.append(line)  # not a result row
             continue
         name = name_of(cells[0])
         cell = shop_cell(match(apps, name))
@@ -43,20 +48,38 @@ def main() -> int:
             changes.append(f"{name}: {old} -> {cell}")
         output.append(join_row(wanted) + "\n")
 
+    return changes, "".join(output)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="report drift and exit 1")
+    args = parser.parse_args()
+
+    apps = fetch_apps()
+    stale = 0
+    written: list[str] = []
+
+    for path in RESULT_PAGES:
+        changes, text = sync(path, apps)
+        for change in changes:
+            print(f"{path.name}: {change}")
+        if not changes:
+            continue
+        stale += len(changes)
+        if not args.check:
+            path.write_text(text, encoding="utf-8")
+            written.append(path.name)
+
     if args.check:
-        if changes:
-            print("Shop column is out of date:")
-            for change in changes:
-                print("  " + change)
+        if stale:
+            print("Shop column is out of date.")
             return 1
         print("Shop column is up to date.")
         return 0
 
-    TABLE.write_text("".join(output), encoding="utf-8")
-    if changes:
-        print("Updated the Shop column:")
-        for change in changes:
-            print("  " + change)
+    if written:
+        print("Updated " + ", ".join(written) + ".")
     else:
         print("No change.")
     return 0

@@ -21,8 +21,9 @@ import re
 import sys
 
 from osc import (
+    CATALOG_PAGE,
+    RESULT_PAGES,
     SHOP_INDEX,
-    TABLE,
     escape_cell,
     fetch_apps,
     fetch_categories,
@@ -39,17 +40,17 @@ END = "<!-- osc-catalog:end -->"
 BLOCK = re.compile(re.escape(BEGIN) + r".*?" + re.escape(END), re.S)
 
 
-def listed_slugs(text: str, apps: dict) -> set[str]:
-    """Slugs that already have a result row in one of the platform tables."""
-    outside = BLOCK.sub("", text)
+def listed_slugs(apps: dict) -> set[str]:
+    """Slugs that already have a result row on one of the result pages."""
     slugs: set[str] = set()
-    for line in outside.splitlines():
-        cells = split_row(line)
-        if not cells or cells[0] == "Software" or len(cells) < SHOP_INDEX:
-            continue
-        app = match(apps, name_of(cells[0]))
-        if app:
-            slugs.add(app["slug"])
+    for path in RESULT_PAGES:
+        for line in path.read_text(encoding="utf-8").splitlines():
+            cells = split_row(line)
+            if not cells or cells[0] == "Software" or len(cells) < SHOP_INDEX:
+                continue
+            app = match(apps, name_of(cells[0]))
+            if app:
+                slugs.add(app["slug"])
     return slugs
 
 
@@ -80,13 +81,13 @@ def main() -> int:
     parser.add_argument("--check", action="store_true", help="report drift and exit 1")
     args = parser.parse_args()
 
-    text = TABLE.read_text(encoding="utf-8")
+    text = CATALOG_PAGE.read_text(encoding="utf-8")
     if not BLOCK.search(text):
-        print(f"{TABLE} has no {BEGIN} … {END} block", file=sys.stderr)
+        print(f"{CATALOG_PAGE} has no {BEGIN} … {END} block", file=sys.stderr)
         return 2
 
     apps = fetch_apps()
-    rows = catalogue(apps, fetch_categories(), listed_slugs(text, apps))
+    rows = catalogue(apps, fetch_categories(), listed_slugs(apps))
     block = "\n".join([BEGIN, *rows, END])
     updated = BLOCK.sub(lambda _: block, text)
 
@@ -97,7 +98,7 @@ def main() -> int:
         print(f"The untested catalogue is up to date ({len(rows) - 2} apps).")
         return 0
 
-    TABLE.write_text(updated, encoding="utf-8")
+    CATALOG_PAGE.write_text(updated, encoding="utf-8")
     print(f"Wrote {len(rows) - 2} untested apps.")
     return 0
 

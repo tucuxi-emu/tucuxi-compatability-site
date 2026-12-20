@@ -104,10 +104,25 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Overview</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./compatibility.html"> 
-<span class="menu-text">Compatibility</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-compatibility" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Compatibility</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-compatibility">    
+        <li>
+    <a class="dropdown-item" href="./compatibility.html">
+ <span class="dropdown-text">Retail Wii U</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./host-vm.html">
+ <span class="dropdown-text">Host VM</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./untested.html">
+ <span class="dropdown-text">Untested</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./contributing.html"> 
 <span class="menu-text">Contributing</span></a>
@@ -186,8 +201,8 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="scope" class="level2">
 <h2 class="anchored" data-anchor-id="scope">What is listed</h2>
-<p>The list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result, and each result sits in the list for the platform it came from: <a href="./compatibility.html#console">retail Wii U</a> or <a href="./compatibility.html#hostvm">host VM</a>. Software nobody has tried yet can still be listed as <strong>Untested</strong>, with no build and no result attached to it.</p>
-<p><a href="./compatibility.html" class="btn btn-primary btn-sm">Read the list</a> <a href="https://github.com/tucuxi-emu/tucuxi-compatability-site/issues/new" class="btn btn-outline-secondary btn-sm">Report a result</a></p>
+<p>The list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result, and each result sits on its own platform’s page: <a href="./compatibility.html">retail Wii U</a> or <a href="./host-vm.html">host VM</a>. Software nobody has tried yet is listed as <strong>Untested</strong> on the <a href="./untested.html">catalogue page</a>, with no build and no result attached to it.</p>
+<p><a href="./compatibility.html" class="btn btn-primary btn-sm">Console results</a> <a href="./host-vm.html" class="btn btn-outline-secondary btn-sm">Host VM results</a> <a href="./untested.html" class="btn btn-outline-secondary btn-sm">Untested</a></p>
 
 
 </section>

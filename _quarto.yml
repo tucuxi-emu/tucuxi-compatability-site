@@ -18,7 +18,13 @@ website:
       - text: "Overview"
         href: index.qmd
       - text: "Compatibility"
-        href: compatibility.qmd
+        menu:
+          - text: "Retail Wii U"
+            href: compatibility.qmd
+          - text: "Host VM"
+            href: host-vm.qmd
+          - text: "Untested"
+            href: untested.qmd
       - text: "Contributing"
         href: contributing.qmd
     right:

@@ -20,8 +20,9 @@ or `custom.scss`, then render again.
 ## Layout
 
 - `index.qmd` — overview and status labels
-- `compatibility.qmd` — the list itself, split into retail Wii U and host VM
-  result tables, then the untested catalogue
+- `compatibility.qmd` — retail Wii U results
+- `host-vm.qmd` — host VM results
+- `untested.qmd` — the generated untested catalogue
 - `contributing.qmd` — how to report a result
 - `custom.scss` — small theme adjustments on top of `cosmo`
 - `assets/` — logo and images
@@ -36,14 +37,15 @@ Repository Manager API (`https://hbb1.oscwii.org/api/v4/contents`). After adding
 or renaming a result row, refresh both:
 
 ```sh
-python3 tools/osc_catalog.py       # rebuild the untested catalogue
-python3 tools/osc_sync.py          # rewrite the Shop column
+python3 tools/osc_catalog.py       # rebuild untested.qmd
+python3 tools/osc_sync.py          # rewrite the Shop column of both result pages
 
 python3 tools/osc_catalog.py --check   # exit 1 if stale
 python3 tools/osc_sync.py --check      # exit 1 if stale
 ```
 
 `osc_catalog.py` lists every app the shop serves for Wii that has no result row,
-so it leaves out vWii-only and Wii Mini-only apps. `osc_sync.py` matches rows to
-apps by name, with one alias for the 240p Test Suite. Both scripts need network
-access; rendering the site does not, because the generated values are committed.
+so it leaves out vWii-only and Wii Mini-only apps. `osc_sync.py` matches rows in
+`compatibility.qmd` and `host-vm.qmd` to apps by name, with one alias for the 240p
+Test Suite. Both scripts need network access; rendering the site does not,
+because the generated values are committed.

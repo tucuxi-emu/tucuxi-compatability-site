@@ -29,7 +29,8 @@ Results are recorded per build and per platform. A host VM result says the progr
 
 ## What is listed {#scope}
 
-The list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result, and each result sits in the list for the platform it came from: [retail Wii U](compatibility.qmd#console) or [host VM](compatibility.qmd#hostvm). Software nobody has tried yet can still be listed as **Untested**, with no build and no result attached to it.
+The list covers Wii games, WiiWare, Virtual Console titles and homebrew. A status is only recorded once someone has run the software and reported the result, and each result sits on its own platform's page: [retail Wii U](compatibility.qmd) or [host VM](host-vm.qmd). Software nobody has tried yet is listed as **Untested** on the [catalogue page](untested.qmd), with no build and no result attached to it.
 
-[Read the list](compatibility.qmd){.btn .btn-primary .btn-sm}
-[Report a result](https://github.com/tucuxi-emu/tucuxi-compatability-site/issues/new){.btn .btn-outline-secondary .btn-sm}
+[Console results](compatibility.qmd){.btn .btn-primary .btn-sm}
+[Host VM results](host-vm.qmd){.btn .btn-outline-secondary .btn-sm}
+[Untested](untested.qmd){.btn .btn-outline-secondary .btn-sm}
