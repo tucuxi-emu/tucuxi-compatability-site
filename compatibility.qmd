@@ -9,14 +9,14 @@ Results from a retail console running Aroma. This is the list that counts for co
 |:--|:--|:--|:--|:--|:--|:--|
 | BetterPII | Homebrew | — | Runs | 0.2.1 | [v1.0.0](https://oscwii.org/library/app/betterpii) | Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through. |
 | devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | — | Unmodified libogc homebrew; GX2 drawing only. |
-| Wii Static | Homebrew | — | Boots | post-0.2.1 (3c2db33) | [v1.0.0](https://oscwii.org/library/app/wiistatic) | On a retail Wii U it draws only the top strip of its noise. Joining its same-state GX draws took the strip from about 4 to 24 pixels, but the 16,384-vertex pool cuts the picture off far short of a full frame. |
+| Wii Static | Homebrew | — | Runs | post-0.2.1 (d92e247) | [v1.0.0](https://oscwii.org/library/app/wiistatic) | Shows the full animated noise screen and its title on a retail Wii U. The controls were not exercised in that run, frame rate is not measured yet, and HOME currently crashes the HOME Menu. |
 | Chippy | Homebrew | — | Boots | 0.2.1 | [v1.0](https://oscwii.org/library/app/chippy) | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
 | Flapwii Bird | Homebrew | — | Boots | 0.2.1 | [v1.2.1](https://oscwii.org/library/app/flapwii) | Matches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions. |
 
 ::: {.callout-warning}
 ## No Wii game results yet
 
-Tucuxi does not run Wii games as of Preview 0.2.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.
+Tucuxi does not run Wii games as of Preview 0.2.1. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.
 :::
 
 ## Reading the list {#reading}

@@ -8,12 +8,22 @@ toc: false
 [Tucuxi](https://dev.tucuxi-emu.app) is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build.
 
 ::: {.callout-note}
-## Preview 0.2.0
+## Preview 0.2.1
 
-Tucuxi runs real, unmodified libogc homebrew on a retail Wii U, now with GamePad input and textured GX graphics. Wii games do not run on the console yet, and there is no sound.
+Tucuxi runs real, unmodified libogc homebrew on a retail Wii U, including programs from outside the project, with GamePad input and textured GX graphics. Wii games do not run on the console yet, and there is no sound.
 
-[Download the preview](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.2.0){.btn .btn-primary .btn-sm}
+[Download the preview](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.2.1){.btn .btn-primary .btn-sm}
 [Browse the list](compatibility.qmd){.btn .btn-outline-secondary .btn-sm}
+:::
+
+::: {.callout-important #targets}
+## Development targets
+
+What is being worked on right now:
+
+- **Wii Static** — its full animated noise screen now shows on a retail Wii U, so its [row](compatibility.qmd) is at Runs. What is left is speed and stability: the console's frame rate has not been measured, and HOME crashes the HOME Menu.
+
+*Updated 2026-12-20.*
 :::
 
 ## Status labels {#status}
