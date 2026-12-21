@@ -12,7 +12,7 @@ toc: false
 
 Tucuxi now has a menu of homebrew apps, an SD card and a network connection for each program, and LibreShop included, so you can install apps on the console. It runs a small number of unmodified libogc programs on a retail Wii U. Wii games do not run, and there is no sound.
 
-[Download 0.3.0](https://github.com/tucuxi-emu/tucuxi/releases/latest){.btn .btn-primary .btn-sm}
+[Download 0.3.0](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.3.0){.btn .btn-primary .btn-sm}
 [Browse the list](compatibility.qmd){.btn .btn-outline-secondary .btn-sm}
 :::
 
