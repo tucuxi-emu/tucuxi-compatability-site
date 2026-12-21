@@ -21,10 +21,10 @@ Tucuxi runs real, unmodified libogc homebrew on a retail Wii U, including progra
 
 What is being worked on right now:
 
-- **LibreShop** — now **Runs** on both lists. On a retail Wii U it loads the shop's repository, browses its categories and installs Wii-Tac-Toe to the emulated SD card. What it still cannot use is sound: Tucuxi has no audio. What has just been installed has not been run yet, so the newly reachable apps are the next thing to try.
-- **Wii Static** — its full animated noise screen shows on a retail Wii U, so its [row](compatibility.qmd) is at Runs. What is left is speed and stability: the console's frame rate has not been measured, and HOME crashes the HOME Menu.
+- **LibreShop** — now **Runs** on both lists. On a retail Wii U it loads the shop's repository, browses its categories and installs Wii-Tac-Toe to the emulated SD card. Its installs now show up in Tucuxi's launcher menu, so running what it installs is the next thing to try; sound is the other gap, because Tucuxi has no audio.
+- **Wii Static** — its full animated noise screen shows on a retail Wii U, so its [row](compatibility.qmd) is at Runs. What is left is speed and stability: the console's frame rate has not been measured, and its controls have not been exercised.
 
-*Updated 2026-12-20.*
+*Updated 2026-12-21.*
 :::
 
 ## Status labels {#status}
