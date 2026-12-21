@@ -130,7 +130,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="https://dev.tucuxi-emu.app"> 
+    <a class="nav-link" href="https://www.tucuxi-emu.app"> 
 <span class="menu-text">Tucuxi</span></a>
   </li>  
   <li class="nav-item">
@@ -218,9 +218,9 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">Homebrew</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Runs</td>
-<td style="text-align: left;">post-0.2.1 (d92e247)</td>
+<td style="text-align: left;">0.3.0</td>
 <td style="text-align: left;"><a href="https://oscwii.org/library/app/wiistatic">v1.0.0</a></td>
-<td style="text-align: left;">Shows the full animated noise screen and its title on a retail Wii U. The controls were not exercised in that run, and frame rate is not measured yet.</td>
+<td style="text-align: left;">Shows its full animated noise screen and its title on a retail Wii U, at about one frame every two seconds. The controls were not exercised in that run.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Chippy</td>
@@ -245,9 +245,27 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">Homebrew</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Runs</td>
-<td style="text-align: left;">post-0.2.1 (0b68bf8)</td>
-<td style="text-align: left;"><a href="https://oscwii.org/library/app/libreshop">v0.2</a></td>
-<td style="text-align: left;">Loads the Open Shop Channel repository over the console’s network, browses its categories, and downloads and extracts an app (Wii-Tac-Toe) to the emulated SD card. Downloaded software has not been run yet, and there is no audio.</td>
+<td style="text-align: left;">0.3.0</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/libreshop">v0.3</a></td>
+<td style="text-align: left;">The version bundled with 0.3.0 is 0.2. It browses the Open Shop Channel over the console’s network, downloads and installs apps to the emulated SD card, and installed apps appear in Tucuxi’s menu. No audio.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">BounceWii</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.3.0</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/BounceWii">v1.0.0</a></td>
+<td style="text-align: left;">Installed from the Open Shop Channel with the bundled LibreShop, then started from Tucuxi’s menu. No audio.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Wii-Tac-Toe</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Boots</td>
+<td style="text-align: left;">0.3.0</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/Wii-Tac-Toe">v1.1.0</a></td>
+<td style="text-align: left;">Starts, but its graphics break up in the menu and it is not playable. Installed with LibreShop.</td>
 </tr>
 </tbody>
 </table>
@@ -261,7 +279,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Tucuxi does not run Wii games as of Preview 0.2.1. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.</p>
+<p>Tucuxi does not run Wii games as of Preview 0.3.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.</p>
 </div>
 </div>
 <section id="reading" class="level2">
@@ -356,7 +374,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/compat\.tucuxi-emu\.app");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

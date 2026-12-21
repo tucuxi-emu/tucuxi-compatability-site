@@ -1,6 +1,6 @@
 # Tucuxi compatibility site
 
-Compatibility results for [Tucuxi](https://dev.tucuxi-emu.app), the experimental
+Compatibility results for [Tucuxi](https://www.tucuxi-emu.app), the experimental
 Wii compatibility layer for Wii U.
 
 Built with Quarto. The source lives at the repository root and the rendered site

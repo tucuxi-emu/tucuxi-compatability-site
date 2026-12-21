@@ -1,0 +1,1 @@
+Sitemap: https://compat.tucuxi-emu.app/sitemap.xml

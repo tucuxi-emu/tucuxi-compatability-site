@@ -9,15 +9,17 @@ Results from a retail console running Aroma. This is the list that counts for co
 |:--|:--|:--|:--|:--|:--|:--|
 | BetterPII | Homebrew | — | Runs | 0.2.1 | [v1.0.0](https://oscwii.org/library/app/betterpii) | Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through. |
 | devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | — | Unmodified libogc homebrew; GX2 drawing only. |
-| Wii Static | Homebrew | — | Runs | post-0.2.1 (d92e247) | [v1.0.0](https://oscwii.org/library/app/wiistatic) | Shows the full animated noise screen and its title on a retail Wii U. The controls were not exercised in that run, and frame rate is not measured yet. |
+| Wii Static | Homebrew | — | Runs | 0.3.0 | [v1.0.0](https://oscwii.org/library/app/wiistatic) | Shows its full animated noise screen and its title on a retail Wii U, at about one frame every two seconds. The controls were not exercised in that run. |
 | Chippy | Homebrew | — | Boots | 0.2.1 | [v1.0](https://oscwii.org/library/app/chippy) | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
 | Flapwii Bird | Homebrew | — | Boots | 0.2.1 | [v1.2.1](https://oscwii.org/library/app/flapwii) | Matches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions. |
-| LibreShop | Homebrew | — | Runs | post-0.2.1 (0b68bf8) | [v0.2](https://oscwii.org/library/app/libreshop) | Loads the Open Shop Channel repository over the console's network, browses its categories, and downloads and extracts an app (Wii-Tac-Toe) to the emulated SD card. Downloaded software has not been run yet, and there is no audio. |
+| LibreShop | Homebrew | — | Runs | 0.3.0 | [v0.3](https://oscwii.org/library/app/libreshop) | The version bundled with 0.3.0 is 0.2. It browses the Open Shop Channel over the console's network, downloads and installs apps to the emulated SD card, and installed apps appear in Tucuxi's menu. No audio. |
+| BounceWii | Homebrew | — | Runs | 0.3.0 | [v1.0.0](https://oscwii.org/library/app/BounceWii) | Installed from the Open Shop Channel with the bundled LibreShop, then started from Tucuxi's menu. No audio. |
+| Wii-Tac-Toe | Homebrew | — | Boots | 0.3.0 | [v1.1.0](https://oscwii.org/library/app/Wii-Tac-Toe) | Starts, but its graphics break up in the menu and it is not playable. Installed with LibreShop. |
 
 ::: {.callout-warning}
 ## No Wii game results yet
 
-Tucuxi does not run Wii games as of Preview 0.2.1. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.
+Tucuxi does not run Wii games as of Preview 0.3.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.
 :::
 
 ## Reading the list {#reading}

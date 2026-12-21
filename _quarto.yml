@@ -3,10 +3,12 @@ project:
   output-dir: docs
   resources:
     - .nojekyll
+    - CNAME
     - favicon.ico
 
 website:
   title: "Tucuxi compatibility"
+  site-url: https://compat.tucuxi-emu.app
   favicon: favicon.ico
   search: true
   navbar:
@@ -29,7 +31,7 @@ website:
         href: contributing.qmd
     right:
       - text: "Tucuxi"
-        href: https://dev.tucuxi-emu.app
+        href: https://www.tucuxi-emu.app
       - text: "GitHub"
         href: https://github.com/tucuxi-emu/tucuxi-compatability-site
   page-footer:

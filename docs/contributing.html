@@ -130,7 +130,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="https://dev.tucuxi-emu.app"> 
+    <a class="nav-link" href="https://www.tucuxi-emu.app"> 
 <span class="menu-text">Tucuxi</span></a>
   </li>  
   <li class="nav-item">
@@ -291,7 +291,7 @@ Log:          link or attachment, if you have one</code></pre>
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/compat\.tucuxi-emu\.app");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

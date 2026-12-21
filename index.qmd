@@ -5,14 +5,14 @@ description-meta: "Compatibility results for Tucuxi, an experimental compatibili
 toc: false
 ---
 
-[Tucuxi](https://dev.tucuxi-emu.app) is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build.
+[Tucuxi](https://www.tucuxi-emu.app) is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build.
 
 ::: {.callout-note}
-## Preview 0.2.1
+## Preview 0.3.0
 
-Tucuxi runs real, unmodified libogc homebrew on a retail Wii U, including programs from outside the project, with GamePad input and textured GX graphics. Wii games do not run on the console yet, and there is no sound.
+Tucuxi now has a menu of homebrew apps, an SD card and a network connection for each program, and LibreShop included, so you can install apps on the console. It runs a small number of unmodified libogc programs on a retail Wii U. Wii games do not run, and there is no sound.
 
-[Download the preview](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.2.1){.btn .btn-primary .btn-sm}
+[Download 0.3.0](https://github.com/tucuxi-emu/tucuxi/releases/latest){.btn .btn-primary .btn-sm}
 [Browse the list](compatibility.qmd){.btn .btn-outline-secondary .btn-sm}
 :::
 
@@ -21,8 +21,10 @@ Tucuxi runs real, unmodified libogc homebrew on a retail Wii U, including progra
 
 What is being worked on right now:
 
-- **LibreShop** — now **Runs** on both lists. On a retail Wii U it loads the shop's repository, browses its categories and installs Wii-Tac-Toe to the emulated SD card. Its installs now show up in Tucuxi's launcher menu, so running what it installs is the next thing to try; sound is the other gap, because Tucuxi has no audio.
-- **Wii Static** — its full animated noise screen shows on a retail Wii U, so its [row](compatibility.qmd) is at Runs. What is left is speed and stability: the console's frame rate has not been measured, and its controls have not been exercised.
+- **Speed** — programs that work are often slow. Wii Static shows its full screen, at about one frame every two seconds, and several others are too slow to use. Frame rate is the next thing to fix.
+- **Sound** — Tucuxi mixes audio but does not play it. Everything on this list runs silently.
+- **Compatibility** — a few programs work end to end. Most others either do not start or draw incorrectly, and each one gets its own [row](compatibility.qmd) when someone tests it.
+- **Games** — no Wii game runs on the console. Disc boot is the next milestone after the above.
 
 *Updated 2026-12-21.*
 :::
