@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Wii software run on a retail Wii U with Tucuxi, with status, build and notes.">
+<meta name="description" content="Wii software run on a retail Wii U with Tucuxi, with status, build, speed and notes.">
 
 <title>Retail Wii U – Tucuxi compatibility</title>
 <style>
@@ -190,82 +190,201 @@ ul.task-list li input[type="checkbox"] {
 <th style="text-align: left;">Region</th>
 <th style="text-align: left;">Status</th>
 <th style="text-align: left;">Build</th>
+<th style="text-align: right;">Speed</th>
 <th style="text-align: left;">Shop</th>
 <th style="text-align: left;">Notes</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">BetterPII</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Runs</td>
-<td style="text-align: left;">0.2.1</td>
-<td style="text-align: left;"><a href="https://oscwii.org/library/app/betterpii">v1.0.0</a></td>
-<td style="text-align: left;">Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">devkitPro threading demo</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Runs</td>
-<td style="text-align: left;">0.1.1</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Unmodified libogc homebrew; GX2 drawing only.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Wii Static</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Runs</td>
-<td style="text-align: left;">0.3.0</td>
-<td style="text-align: left;"><a href="https://oscwii.org/library/app/wiistatic">v1.0.0</a></td>
-<td style="text-align: left;">Shows its full animated noise screen and its title on a retail Wii U, at about one frame every two seconds. The controls were not exercised in that run.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Chippy</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Boots</td>
-<td style="text-align: left;">0.2.1</td>
-<td style="text-align: left;"><a href="https://oscwii.org/library/app/chippy">v1.0</a></td>
-<td style="text-align: left;">CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Flapwii Bird</td>
-<td style="text-align: left;">Homebrew</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">Boots</td>
-<td style="text-align: left;">0.2.1</td>
-<td style="text-align: left;"><a href="https://oscwii.org/library/app/flapwii">v1.2.1</a></td>
-<td style="text-align: left;">Matches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions.</td>
-</tr>
-<tr class="even">
 <td style="text-align: left;">LibreShop</td>
 <td style="text-align: left;">Homebrew</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Runs</td>
-<td style="text-align: left;">0.3.0</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">—</td>
 <td style="text-align: left;"><a href="https://oscwii.org/library/app/libreshop">v0.3</a></td>
-<td style="text-align: left;">The version bundled with 0.3.0 is 0.2. It browses the Open Shop Channel over the console’s network, downloads and installs apps to the emulated SD card, and installed apps appear in Tucuxi’s menu. No audio.</td>
+<td style="text-align: left;">The build bundled with 0.4.0 is 0.2. It browses the Open Shop Channel, downloads and installs apps to the emulated SD card, and installed apps appear in Tucuxi’s menu. LibreShop 0.3, which the shop now serves, fails at “Network configuration failed” — keep 0.2.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">OpenHCL</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">96%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/OpenHCL">v2023.09.08</a></td>
+<td style="text-align: left;">Plays well, with sound. A full game with data files and saves, measured over seven minutes.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tetwiis</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">72%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/tetwiis">v1.1</a></td>
+<td style="text-align: left;">Plays, with music. It used to hang waiting for its music to stop.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SnakeWii</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">70%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/SnakeWii">v1.8.5</a></td>
+<td style="text-align: left;">Plays and saves. Some sound is skipped. It did not start before 0.4.0.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">GRRLIB Examples</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">61%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/GRRLIB_Examples_Collection">v0.1.2</a></td>
+<td style="text-align: left;">Usable. Nineteen small 2D and 3D cases from a common library.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Terri-Fried</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">57%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/Terri-Fried">v1.0</a></td>
+<td style="text-align: left;">Plays, with sound, at about 30 frames per second. Pointer or buttons.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ASCII Odyssey</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">54%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/asciiodyssey">v1.1.0</a></td>
+<td style="text-align: left;">Plays, with music.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Flapwii Bird</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">48%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/flapwii">v1.2.1</a></td>
+<td style="text-align: left;">Plays well. It was too slow to see before 0.4.0.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">240p Test Suite</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">71%</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Correct picture; some parts are slow. It did not start before 0.4.0.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Wii Static</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">34%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/wiistatic">v1.0.0</a></td>
+<td style="text-align: left;">Correct picture, about 21 frames per second. It managed one every two seconds in 0.3.0.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">WiiDoom (fork)</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">27%</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Plays with a real Wii Remote and Nunchuk, about 16 pictures a second. Needs the data file of a copy of Doom you own.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">WiiFractals</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">23%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/WiiFractals">v1.0</a></td>
+<td style="text-align: left;">Draws correctly.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">BetterPii</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/betterpii">v1.0.0</a></td>
+<td style="text-align: left;">Ran for 31 minutes; the 2,168 digits of pi checked are correct. Slow.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Text-based Controller Test</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">98%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/tbct">v1.3</a></td>
+<td style="text-align: left;">Every button, the Nunchuk and the Classic Controller.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">BounceWii</td>
 <td style="text-align: left;">Homebrew</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Runs</td>
-<td style="text-align: left;">0.3.0</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">—</td>
 <td style="text-align: left;"><a href="https://oscwii.org/library/app/BounceWii">v1.0.0</a></td>
-<td style="text-align: left;">Installed from the Open Shop Channel with the bundled LibreShop, then started from Tucuxi’s menu. No audio.</td>
+<td style="text-align: left;">Works. Installed from the Open Shop Channel with LibreShop.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Wii-Tac-Toe</td>
 <td style="text-align: left;">Homebrew</td>
 <td style="text-align: left;">—</td>
-<td style="text-align: left;">Boots</td>
-<td style="text-align: left;">0.3.0</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">—</td>
 <td style="text-align: left;"><a href="https://oscwii.org/library/app/Wii-Tac-Toe">v1.1.0</a></td>
-<td style="text-align: left;">Starts, but its graphics break up in the menu and it is not playable. Installed with LibreShop.</td>
+<td style="text-align: left;">Correct picture, including the board that was missing in 0.3.0. Slow when there is much text.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">devkitPro threading demo</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Runs</td>
+<td style="text-align: left;">0.1.1</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Unmodified libogc homebrew; GX2 drawing only.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ClassiCube</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Boots</td>
+<td style="text-align: left;">0.4.0</td>
+<td style="text-align: right;">2–16%</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/ClassiCube">v1.3.9</a></td>
+<td style="text-align: left;">Correct picture, but in a world it runs at 2–16% of full speed: too slow to play.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Chippy</td>
+<td style="text-align: left;">Homebrew</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Boots</td>
+<td style="text-align: left;">0.2.1</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: left;"><a href="https://oscwii.org/library/app/chippy">v1.0</a></td>
+<td style="text-align: left;">CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written.</td>
 </tr>
 </tbody>
 </table>
@@ -279,7 +398,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Tucuxi does not run Wii games as of Preview 0.3.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.</p>
+<p>Tucuxi does not run commercial Wii games as of Preview 0.4.0. Installed titles, WiiWare included, run only on the host VM, and the roadmap puts retail software at 0.6.0 and later, so there are no game rows to show.</p>
 </div>
 </div>
 <section id="reading" class="level2">
@@ -287,6 +406,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>Status</strong> follows the four labels on the <a href="./index.html#status">overview page</a>, and describes the build and platform of its own row.</li>
 <li><strong>Build</strong> is the Tucuxi release or commit that was tested. A dash means the reporter did not record one.</li>
+<li><strong>Speed</strong> is the average over one session, as a share of a real Wii’s speed. A dash means it was not measured, usually because the program does not run continuously.</li>
 <li><strong>Shop</strong> is the version the <a href="https://oscwii.org">Open Shop Channel</a> serves today, linked to the app’s page there. It can be newer than the version in the row’s notes, so check it before repeating a result.</li>
 <li><strong>Notes</strong> hold the short version. Longer logs belong in the linked issue.</li>
 </ul>

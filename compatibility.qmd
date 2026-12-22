@@ -1,31 +1,43 @@
 ---
 title: "Retail Wii U"
-description-meta: "Wii software run on a retail Wii U with Tucuxi, with status, build and notes."
+description-meta: "Wii software run on a retail Wii U with Tucuxi, with status, build, speed and notes."
 ---
 
 Results from a retail console running Aroma. This is the list that counts for compatibility: a build either runs the software on a Wii U or it does not. The [host VM results](host-vm.qmd) are kept on their own page, and so is the [untested catalogue](untested.qmd).
 
-| Software | Type | Region | Status | Build | Shop | Notes |
-|:--|:--|:--|:--|:--|:--|:--|
-| BetterPII | Homebrew | — | Runs | 0.2.1 | [v1.0.0](https://oscwii.org/library/app/betterpii) | Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through. |
-| devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | — | Unmodified libogc homebrew; GX2 drawing only. |
-| Wii Static | Homebrew | — | Runs | 0.3.0 | [v1.0.0](https://oscwii.org/library/app/wiistatic) | Shows its full animated noise screen and its title on a retail Wii U, at about one frame every two seconds. The controls were not exercised in that run. |
-| Chippy | Homebrew | — | Boots | 0.2.1 | [v1.0](https://oscwii.org/library/app/chippy) | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
-| Flapwii Bird | Homebrew | — | Boots | 0.2.1 | [v1.2.1](https://oscwii.org/library/app/flapwii) | Matches the host where it was stopped, but too slow to see: its start-up loop runs at about 2 MIPS and its first frame needs about 25 million instructions. |
-| LibreShop | Homebrew | — | Runs | 0.3.0 | [v0.3](https://oscwii.org/library/app/libreshop) | The version bundled with 0.3.0 is 0.2. It browses the Open Shop Channel over the console's network, downloads and installs apps to the emulated SD card, and installed apps appear in Tucuxi's menu. No audio. |
-| BounceWii | Homebrew | — | Runs | 0.3.0 | [v1.0.0](https://oscwii.org/library/app/BounceWii) | Installed from the Open Shop Channel with the bundled LibreShop, then started from Tucuxi's menu. No audio. |
-| Wii-Tac-Toe | Homebrew | — | Boots | 0.3.0 | [v1.1.0](https://oscwii.org/library/app/Wii-Tac-Toe) | Starts, but its graphics break up in the menu and it is not playable. Installed with LibreShop. |
+| Software | Type | Region | Status | Build | Speed | Shop | Notes |
+|:--|:--|:--|:--|:--|--:|:--|:--|
+| LibreShop | Homebrew | — | Runs | 0.4.0 | — | [v0.3](https://oscwii.org/library/app/libreshop) | The build bundled with 0.4.0 is 0.2. It browses the Open Shop Channel, downloads and installs apps to the emulated SD card, and installed apps appear in Tucuxi's menu. LibreShop 0.3, which the shop now serves, fails at "Network configuration failed" — keep 0.2. |
+| OpenHCL | Homebrew | — | Runs | 0.4.0 | 96% | [v2023.09.08](https://oscwii.org/library/app/OpenHCL) | Plays well, with sound. A full game with data files and saves, measured over seven minutes. |
+| Tetwiis | Homebrew | — | Runs | 0.4.0 | 72% | [v1.1](https://oscwii.org/library/app/tetwiis) | Plays, with music. It used to hang waiting for its music to stop. |
+| SnakeWii | Homebrew | — | Runs | 0.4.0 | 70% | [v1.8.5](https://oscwii.org/library/app/SnakeWii) | Plays and saves. Some sound is skipped. It did not start before 0.4.0. |
+| GRRLIB Examples | Homebrew | — | Runs | 0.4.0 | 61% | [v0.1.2](https://oscwii.org/library/app/GRRLIB_Examples_Collection) | Usable. Nineteen small 2D and 3D cases from a common library. |
+| Terri-Fried | Homebrew | — | Runs | 0.4.0 | 57% | [v1.0](https://oscwii.org/library/app/Terri-Fried) | Plays, with sound, at about 30 frames per second. Pointer or buttons. |
+| ASCII Odyssey | Homebrew | — | Runs | 0.4.0 | 54% | [v1.1.0](https://oscwii.org/library/app/asciiodyssey) | Plays, with music. |
+| Flapwii Bird | Homebrew | — | Runs | 0.4.0 | 48% | [v1.2.1](https://oscwii.org/library/app/flapwii) | Plays well. It was too slow to see before 0.4.0. |
+| 240p Test Suite | Homebrew | — | Runs | 0.4.0 | 71% | — | Correct picture; some parts are slow. It did not start before 0.4.0. |
+| Wii Static | Homebrew | — | Runs | 0.4.0 | 34% | [v1.0.0](https://oscwii.org/library/app/wiistatic) | Correct picture, about 21 frames per second. It managed one every two seconds in 0.3.0. |
+| WiiDoom (fork) | Homebrew | — | Runs | 0.4.0 | 27% | — | Plays with a real Wii Remote and Nunchuk, about 16 pictures a second. Needs the data file of a copy of Doom you own. |
+| WiiFractals | Homebrew | — | Runs | 0.4.0 | 23% | [v1.0](https://oscwii.org/library/app/WiiFractals) | Draws correctly. |
+| BetterPii | Homebrew | — | Runs | 0.4.0 | 7% | [v1.0.0](https://oscwii.org/library/app/betterpii) | Ran for 31 minutes; the 2,168 digits of pi checked are correct. Slow. |
+| Text-based Controller Test | Homebrew | — | Runs | 0.4.0 | 98% | [v1.3](https://oscwii.org/library/app/tbct) | Every button, the Nunchuk and the Classic Controller. |
+| BounceWii | Homebrew | — | Runs | 0.4.0 | — | [v1.0.0](https://oscwii.org/library/app/BounceWii) | Works. Installed from the Open Shop Channel with LibreShop. |
+| Wii-Tac-Toe | Homebrew | — | Runs | 0.4.0 | — | [v1.1.0](https://oscwii.org/library/app/Wii-Tac-Toe) | Correct picture, including the board that was missing in 0.3.0. Slow when there is much text. |
+| devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | — | — | Unmodified libogc homebrew; GX2 drawing only. |
+| ClassiCube | Homebrew | — | Boots | 0.4.0 | 2–16% | [v1.3.9](https://oscwii.org/library/app/ClassiCube) | Correct picture, but in a world it runs at 2–16% of full speed: too slow to play. |
+| Chippy | Homebrew | — | Boots | 0.2.1 | — | [v1.0](https://oscwii.org/library/app/chippy) | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
 
 ::: {.callout-warning}
 ## No Wii game results yet
 
-Tucuxi does not run Wii games as of Preview 0.3.0. A WiiWare title boots on the host VM, but no game runs on the console yet, so there are no game rows to show.
+Tucuxi does not run commercial Wii games as of Preview 0.4.0. Installed titles, WiiWare included, run only on the host VM, and the roadmap puts retail software at 0.6.0 and later, so there are no game rows to show.
 :::
 
 ## Reading the list {#reading}
 
 - **Status** follows the four labels on the [overview page](index.qmd#status), and describes the build and platform of its own row.
 - **Build** is the Tucuxi release or commit that was tested. A dash means the reporter did not record one.
+- **Speed** is the average over one session, as a share of a real Wii's speed. A dash means it was not measured, usually because the program does not run continuously.
 - **Shop** is the version the [Open Shop Channel](https://oscwii.org) serves today, linked to the app's page there. It can be newer than the version in the row's notes, so check it before repeating a result.
 - **Notes** hold the short version. Longer logs belong in the linked issue.
 

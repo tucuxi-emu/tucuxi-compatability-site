@@ -8,11 +8,11 @@ toc: false
 [Tucuxi](https://www.tucuxi-emu.app) is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build.
 
 ::: {.callout-note}
-## Preview 0.3.0
+## Preview 0.4.0
 
-Tucuxi now has a menu of homebrew apps, an SD card and a network connection for each program, and LibreShop included, so you can install apps on the console. It runs a small number of unmodified libogc programs on a retail Wii U. Wii games do not run, and there is no sound.
+Sixteen of the twenty homebrew programs below are usable on a retail Wii U, most of them with sound. Programs run several times faster than in 0.3.0, and the pointer, tilt and Nunchuk work. Commercial Wii games do not run.
 
-[Download 0.3.0](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.3.0){.btn .btn-primary .btn-sm}
+[Download 0.4.0](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.4.0){.btn .btn-primary .btn-sm}
 [Browse the list](compatibility.qmd){.btn .btn-outline-secondary .btn-sm}
 :::
 
@@ -21,10 +21,10 @@ Tucuxi now has a menu of homebrew apps, an SD card and a network connection for 
 
 What is being worked on right now:
 
-- **Speed** — programs that work are often slow. Wii Static shows its full screen, at about one frame every two seconds, and several others are too slow to use. Frame rate is the next thing to fix.
-- **Sound** — Tucuxi mixes audio but does not play it. Everything on this list runs silently.
-- **Compatibility** — a few programs work end to end. Most others either do not start or draw incorrectly, and each one gets its own [row](compatibility.qmd) when someone tests it.
-- **Games** — no Wii game runs on the console. Disc boot is the next milestone after the above.
+- **Speed** — most programs run at a quarter to three quarters of a real Wii's speed, and a few at less than a tenth. 0.5.0 is the release that targets this.
+- **Compatibility** — sixteen of the twenty listed programs are usable. The remaining four have not been rated, and more homebrew is being tried all the time; each one gets its [row](compatibility.qmd) when someone tests it.
+- **Graphics** — culling, logic operations and some screen copies are still missing, so some 3D programs draw incorrectly.
+- **Games** — no commercial Wii game runs on the console. Installed titles run only on the host VM, and the roadmap puts retail software at 0.6.0 and later.
 
 *Updated 2026-12-21.*
 :::
