@@ -2,22 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://compat.tucuxi-emu.app/untested.html</loc>
-    <lastmod>2026-12-21T23:47:35.634Z</lastmod>
+    <lastmod>2026-12-20T23:57:49.249Z</lastmod>
   </url>
   <url>
-    <loc>https://compat.tucuxi-emu.app/index.html</loc>
-    <lastmod>2026-12-22T21:45:20.247Z</lastmod>
-  </url>
-  <url>
-    <loc>https://compat.tucuxi-emu.app/host-vm.html</loc>
-    <lastmod>2026-12-21T23:47:35.633Z</lastmod>
+    <loc>https://compat.tucuxi-emu.app/api.html</loc>
+    <lastmod>2026-12-23T21:36:50.693Z</lastmod>
   </url>
   <url>
     <loc>https://compat.tucuxi-emu.app/contributing.html</loc>
-    <lastmod>2026-12-21T23:47:35.629Z</lastmod>
+    <lastmod>2026-12-19T01:04:40.753Z</lastmod>
+  </url>
+  <url>
+    <loc>https://compat.tucuxi-emu.app/host-vm.html</loc>
+    <lastmod>2026-12-21T00:41:17.378Z</lastmod>
+  </url>
+  <url>
+    <loc>https://compat.tucuxi-emu.app/index.html</loc>
+    <lastmod>2026-12-23T21:36:22.988Z</lastmod>
   </url>
   <url>
     <loc>https://compat.tucuxi-emu.app/compatibility.html</loc>
-    <lastmod>2026-12-22T21:45:16.194Z</lastmod>
+    <lastmod>2026-12-23T21:36:22.987Z</lastmod>
   </url>
 </urlset>

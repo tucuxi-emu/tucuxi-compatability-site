@@ -5,6 +5,7 @@ project:
     - .nojekyll
     - CNAME
     - favicon.ico
+    - api/
 
 website:
   title: "Tucuxi compatibility"
@@ -29,6 +30,8 @@ website:
             href: untested.qmd
       - text: "Contributing"
         href: contributing.qmd
+      - text: "API"
+        href: api.qmd
     right:
       - text: "Tucuxi"
         href: https://www.tucuxi-emu.app

@@ -1,0 +1,81 @@
+---
+title: "JSON API"
+description-meta: "Read-only static JSON endpoints for Tucuxi compatibility results."
+---
+
+The compatibility lists are published as static JSON files alongside the site. There are no rate limits, API keys, or query parameters — fetch the file you want and filter it locally.
+
+## Endpoints {#endpoints}
+
+Base URL:
+
+```text
+https://compat.tucuxi-emu.app/api/
+```
+
+| File | Description |
+|:--|:--|
+| [`index.json`](https://compat.tucuxi-emu.app/api/index.json) | Manifest listing all three datasets with their URLs and entry counts |
+| [`compatibility.json`](https://compat.tucuxi-emu.app/api/compatibility.json) | Retail Wii U results |
+| [`host-vm.json`](https://compat.tucuxi-emu.app/api/host-vm.json) | Host VM results |
+| [`untested.json`](https://compat.tucuxi-emu.app/api/untested.json) | Untested Wii apps from the Open Shop Channel |
+
+## Response shape {#schema}
+
+Every list document wraps its rows in the same envelope:
+
+```json
+{
+  "schema": 1,
+  "list": "compatibility",
+  "title": "Retail Wii U",
+  "generated_at": "2026-12-23T21:33:56Z",
+  "source": "compatibility.qmd",
+  "count": 6,
+  "entries": [
+    {
+      "name": "BetterPII",
+      "type": "Homebrew",
+      "region": null,
+      "status": "Runs",
+      "build": "0.2.1",
+      "shop_version": "v1.0.0",
+      "shop_url": "https://oscwii.org/library/app/betterpii",
+      "slug": "betterpii",
+      "notes": "Calculates 10,000,000 digits of pi and prints them to the console. Verified on a retail Wii U with a 0.2.1 development build; no audio, and HOME is not passed through."
+    }
+  ]
+}
+```
+
+### Fields
+
+- **`compatibility.json` entries:** `name`, `type`, `region`, `status`, `build`, `speed`, `shop_version`, `shop_url`, `slug`, `notes`. Missing values (shown as `—` in the tables) are `null`.
+- **`host-vm.json` entries:** same fields without `speed`.
+- **`untested.json` entries:** `name`, `category`, `shop_version`, `shop_url`, `slug`, `notes`.
+- **`status`** uses the four labels from the [overview](index.qmd#status): `Runs`, `Boots`, `Broken`, or `Untested`.
+
+## Examples {#examples}
+
+Fetch the retail list in JavaScript:
+
+```js
+const res = await fetch(
+  "https://compat.tucuxi-emu.app/api/compatibility.json"
+);
+const data = await res.json();
+const running = data.entries.filter((e) => e.status === "Runs");
+console.log(running.map((e) => e.name));
+```
+
+With `curl` and `jq`:
+
+```sh
+curl -s https://compat.tucuxi-emu.app/api/compatibility.json \
+  | jq -r '.entries[] | select(.status == "Runs") | .name'
+```
+
+## Notes {#notes}
+
+- Data is static and updates whenever the site is rebuilt from the `.qmd` tables using `tools/api_json.py`.
+- Check `schema` if you want to guard against future breaking changes.

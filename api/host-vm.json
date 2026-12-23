@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "list": "host-vm",
+  "title": "Host VM",
+  "generated_at": "2026-12-23T21:36:54Z",
+  "source": "host-vm.qmd",
+  "count": 2,
+  "entries": [
+    {
+      "name": "240p Test Suite",
+      "type": "Homebrew",
+      "region": null,
+      "status": "Runs",
+      "build": "development (4b52893)",
+      "shop_version": "v1.20",
+      "shop_url": "https://oscwii.org/library/app/240pSuite",
+      "slug": "240pSuite",
+      "notes": "Reaches its menu on the host VM in about 2×10⁸ instructions, with `WII_IDLE_SKIP=1` and `WII_SC_HALT=0`. Not yet run on a console, and the GX2 path has not been compared against a real picture."
+    },
+    {
+      "name": "LibreShop",
+      "type": "Homebrew",
+      "region": null,
+      "status": "Runs",
+      "build": "post-0.2.1 (0b68bf8)",
+      "shop_version": "v0.2",
+      "shop_url": "https://oscwii.org/library/app/libreshop",
+      "slug": "libreshop",
+      "notes": "On `run_guest` with `WII_SD_ROOT` set it downloads the 382,735-byte repository list and shows its category browser. Both halves arrived together: an SD card built from a host folder, and name resolution plus blocking sockets on the emulated network."
+    }
+  ]
+}

@@ -1,0 +1,2386 @@
+{
+  "schema": 1,
+  "list": "untested",
+  "title": "Untested",
+  "generated_at": "2026-12-23T21:36:54Z",
+  "source": "untested.qmd",
+  "count": 297,
+  "entries": [
+    {
+      "name": "3D Pinball Space Cadet",
+      "category": "Games",
+      "shop_version": "v0.3",
+      "shop_url": "https://oscwii.org/library/app/SpaceCadetPinball",
+      "slug": "SpaceCadetPinball",
+      "notes": "3D Pinball for Wii - Space Cadet"
+    },
+    {
+      "name": "3D pool billiard simulator",
+      "category": "Games",
+      "shop_version": "v1.75",
+      "shop_url": "https://oscwii.org/library/app/BillardGL",
+      "slug": "BillardGL",
+      "notes": "3D pool billiard simulator"
+    },
+    {
+      "name": "A relaxing match 3 puzzle game",
+      "category": "Games",
+      "shop_version": "v1.1-wii2",
+      "shop_url": "https://oscwii.org/library/app/OceanPop",
+      "slug": "OceanPop",
+      "notes": "A relaxing match 3 puzzle game"
+    },
+    {
+      "name": "Abuse Wii",
+      "category": "Games",
+      "shop_version": "v0.8.684.2",
+      "shop_url": "https://oscwii.org/library/app/abuse",
+      "slug": "abuse",
+      "notes": "Abuse for the Wii"
+    },
+    {
+      "name": "Achtung Wii Kurve",
+      "category": "Games",
+      "shop_version": "v1.3",
+      "shop_url": "https://oscwii.org/library/app/Achtung_Wii_Kurve",
+      "slug": "Achtung_Wii_Kurve",
+      "notes": "Watch out for the curve"
+    },
+    {
+      "name": "AM2R GX",
+      "category": "Games",
+      "shop_version": "v1.4.1",
+      "shop_url": "https://oscwii.org/library/app/am2r",
+      "slug": "am2r",
+      "notes": "AM2R 1.5.5 on Wii!"
+    },
+    {
+      "name": "Any Region Changer: ModMii Edition",
+      "category": "Utilities",
+      "shop_version": "vv1.0.7",
+      "shop_url": "https://oscwii.org/library/app/ARCME",
+      "slug": "ARCME",
+      "notes": "ModMii Edition of ARC"
+    },
+    {
+      "name": "AnyGlobe Changer",
+      "category": "Utilities",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/AnyGlobe_Changer",
+      "slug": "AnyGlobe_Changer",
+      "notes": "Changes your globe position for Wii games."
+    },
+    {
+      "name": "AnyTitle Deleter MOD",
+      "category": "Utilities",
+      "shop_version": "v7.1",
+      "shop_url": "https://oscwii.org/library/app/AnyTitleDeleterMOD",
+      "slug": "AnyTitleDeleterMOD",
+      "notes": "Delete any title"
+    },
+    {
+      "name": "ART_S55",
+      "category": "Media",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/ART_S55",
+      "slug": "ART_S55",
+      "notes": "Studio 55 Art (ART_S55)"
+    },
+    {
+      "name": "ASCII Odyssey",
+      "category": "Demos",
+      "shop_version": "v1.1.0",
+      "shop_url": "https://oscwii.org/library/app/asciiodyssey",
+      "slug": "asciiodyssey",
+      "notes": "Generative music and ASCII visuals"
+    },
+    {
+      "name": "Aurorachat",
+      "category": "Utilities",
+      "shop_version": "v0.6",
+      "shop_url": "https://oscwii.org/library/app/aurorachat",
+      "slug": "aurorachat",
+      "notes": "Cross-platform real-time chatting!"
+    },
+    {
+      "name": "Avuari",
+      "category": "Games",
+      "shop_version": "v2.00",
+      "shop_url": "https://oscwii.org/library/app/Avuari",
+      "slug": "Avuari",
+      "notes": "A simple shmup"
+    },
+    {
+      "name": "bagel",
+      "category": "Demos",
+      "shop_version": "v1.2.0",
+      "shop_url": "https://oscwii.org/library/app/bagel",
+      "slug": "bagel",
+      "notes": "Displays a bagel"
+    },
+    {
+      "name": "BALANCE BOARD PRO",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/BBPRO",
+      "slug": "BBPRO",
+      "notes": "\"Weigh\" cool tools!"
+    },
+    {
+      "name": "Balance Board Tools",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/balancetools",
+      "slug": "balancetools",
+      "notes": "Quick Wii Board Tools"
+    },
+    {
+      "name": "Barbie QoP",
+      "category": "Games",
+      "shop_version": "v1.00",
+      "shop_url": "https://oscwii.org/library/app/bqop",
+      "slug": "bqop",
+      "notes": "Table game"
+    },
+    {
+      "name": "Bird & Beans GX",
+      "category": "Games",
+      "shop_version": "v1.1.0",
+      "shop_url": "https://oscwii.org/library/app/birdbeans",
+      "slug": "birdbeans",
+      "notes": "Bird & Beans / Pyoro for Wii!"
+    },
+    {
+      "name": "Blockamok Remix",
+      "category": "Games",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/BlockamokRemix",
+      "slug": "BlockamokRemix",
+      "notes": "Dodge the incoming blocks!"
+    },
+    {
+      "name": "Blue Box Dodge",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/BlueBoxDodge",
+      "slug": "BlueBoxDodge",
+      "notes": "Don't hit the pipes!"
+    },
+    {
+      "name": "BlueMii",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/bluemii",
+      "slug": "bluemii",
+      "notes": "BlueBomb a Wii from your Wii!"
+    },
+    {
+      "name": "BlueMSX-Wii",
+      "category": "Emulators",
+      "shop_version": "vV1.0.3B",
+      "shop_url": "https://oscwii.org/library/app/bluemsx-wii",
+      "slug": "bluemsx-wii",
+      "notes": "BlueMSX port for Wii"
+    },
+    {
+      "name": "Bolt Thrower",
+      "category": "Games",
+      "shop_version": "vv0.71",
+      "shop_url": "https://oscwii.org/library/app/BoltThrower",
+      "slug": "BoltThrower",
+      "notes": "Bolt Thrower Game"
+    },
+    {
+      "name": "BootMii Config Editor",
+      "category": "Utilities",
+      "shop_version": "v2.7",
+      "shop_url": "https://oscwii.org/library/app/BootMiiConfigurationEditor",
+      "slug": "BootMiiConfigurationEditor",
+      "notes": "Edit bootmii settings"
+    },
+    {
+      "name": "BounceWii",
+      "category": "Media",
+      "shop_version": "v1.0.0",
+      "shop_url": "https://oscwii.org/library/app/BounceWii",
+      "slug": "BounceWii",
+      "notes": "Bouncing logo screensaver"
+    },
+    {
+      "name": "brainslug",
+      "category": "Utilities",
+      "shop_version": "vv0.01",
+      "shop_url": "https://oscwii.org/library/app/brainslug",
+      "slug": "brainslug",
+      "notes": "BrainSlug Patching Engine"
+    },
+    {
+      "name": "BrawlStats",
+      "category": "Utilities",
+      "shop_version": "v1.2.1",
+      "shop_url": "https://oscwii.org/library/app/brawlstats",
+      "slug": "brawlstats",
+      "notes": "Stores your SSBB stats!"
+    },
+    {
+      "name": "ButtonBreakWii",
+      "category": "Games",
+      "shop_version": "vv1.3",
+      "shop_url": "https://oscwii.org/library/app/buttonbreakwii",
+      "slug": "buttonbreakwii",
+      "notes": "Button Break for Wii"
+    },
+    {
+      "name": "C64-network.org (Frodo)",
+      "category": "Emulators",
+      "shop_version": "v2.4.1",
+      "shop_url": "https://oscwii.org/library/app/frodo",
+      "slug": "frodo",
+      "notes": "Commodore 64 emulator"
+    },
+    {
+      "name": "Calibrator",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/calibrator",
+      "slug": "calibrator",
+      "notes": "Calibration assistant"
+    },
+    {
+      "name": "Cave Story",
+      "category": "Games",
+      "shop_version": "v1.0.1",
+      "shop_url": "https://oscwii.org/library/app/cavestory",
+      "slug": "cavestory",
+      "notes": "Port of Cave Story to the Wii."
+    },
+    {
+      "name": "CavEX",
+      "category": "Games",
+      "shop_version": "vAlpha 0.3.0",
+      "shop_url": "https://oscwii.org/library/app/cavex",
+      "slug": "cavex",
+      "notes": "Beta 1.7.3 for the Wii"
+    },
+    {
+      "name": "cdbackup",
+      "category": "Utilities",
+      "shop_version": "v1.3.0",
+      "shop_url": "https://oscwii.org/library/app/cdbackup",
+      "slug": "cdbackup",
+      "notes": "Backup/restore/export Wii message board data."
+    },
+    {
+      "name": "Cheat Manager",
+      "category": "Utilities",
+      "shop_version": "v0.3",
+      "shop_url": "https://oscwii.org/library/app/cheat-manager",
+      "slug": "cheat-manager",
+      "notes": "Cheat code manager"
+    },
+    {
+      "name": "CheckRegion",
+      "category": "Utilities",
+      "shop_version": "vv1.4",
+      "shop_url": "https://oscwii.org/library/app/CheckRegion",
+      "slug": "CheckRegion",
+      "notes": "Checks your Wii's original region"
+    },
+    {
+      "name": "Choices",
+      "category": "Games",
+      "shop_version": "vv1.2-wii",
+      "shop_url": "https://oscwii.org/library/app/choices",
+      "slug": "choices",
+      "notes": "Guess the number correctly for 20 rounds to win."
+    },
+    {
+      "name": "chro.mono",
+      "category": "Games",
+      "shop_version": "v1.1.1-git3",
+      "shop_url": "https://oscwii.org/library/app/chromono",
+      "slug": "chromono",
+      "notes": "Circle color puzzle game"
+    },
+    {
+      "name": "chro.mono 2",
+      "category": "Games",
+      "shop_version": "v2.3.0",
+      "shop_url": "https://oscwii.org/library/app/chromono2",
+      "slug": "chromono2",
+      "notes": "A very circular puzzle game"
+    },
+    {
+      "name": "CityDemo",
+      "category": "Demos",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/CityDemo",
+      "slug": "CityDemo",
+      "notes": "Demo of a cityscape"
+    },
+    {
+      "name": "ClassiCube",
+      "category": "Games",
+      "shop_version": "v1.3.9",
+      "shop_url": "https://oscwii.org/library/app/ClassiCube",
+      "slug": "ClassiCube",
+      "notes": "Play ClassiCube"
+    },
+    {
+      "name": "CleanRip",
+      "category": "Utilities",
+      "shop_version": "v2.4.1",
+      "shop_url": "https://oscwii.org/library/app/CleanRip",
+      "slug": "CleanRip",
+      "notes": "Wii/GC Disc Ripper Tool"
+    },
+    {
+      "name": "Configurable USB Loader",
+      "category": "Utilities",
+      "shop_version": "v70 Mod r78.13",
+      "shop_url": "https://oscwii.org/library/app/usb-loader",
+      "slug": "usb-loader",
+      "notes": "Play from USB drive"
+    },
+    {
+      "name": "Cookwii Clicker",
+      "category": "Games",
+      "shop_version": "v0.2.0",
+      "shop_url": "https://oscwii.org/library/app/CookwiiClicker",
+      "slug": "CookwiiClicker",
+      "notes": "The classic clicker game for the Wii"
+    },
+    {
+      "name": "Covid 19 Apocalapse",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/COVID_19_Apocalypse",
+      "slug": "COVID_19_Apocalypse",
+      "notes": "The End is Near"
+    },
+    {
+      "name": "crack-attack",
+      "category": "Games",
+      "shop_version": "v1.1.14-0",
+      "shop_url": "https://oscwii.org/library/app/crack-attack",
+      "slug": "crack-attack",
+      "notes": "Multiplayer puzzle game like \"Tetris Attack\""
+    },
+    {
+      "name": "CrashMii",
+      "category": "Demos",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/CrashMii",
+      "slug": "CrashMii",
+      "notes": "Crash you Wii in one click"
+    },
+    {
+      "name": "csm-installer",
+      "category": "Utilities",
+      "shop_version": "v1.5",
+      "shop_url": "https://oscwii.org/library/app/csm-installer",
+      "slug": "csm-installer",
+      "notes": "Wii menu theme installer."
+    },
+    {
+      "name": "d2x cIOS installer",
+      "category": "Utilities",
+      "shop_version": "v3.1-mod",
+      "shop_url": "https://oscwii.org/library/app/d2x-cios-installer",
+      "slug": "d2x-cios-installer",
+      "notes": "Custom IOS installer"
+    },
+    {
+      "name": "Danbo",
+      "category": "Demos",
+      "shop_version": "vv1.0",
+      "shop_url": "https://oscwii.org/library/app/danbo",
+      "slug": "danbo",
+      "notes": "Danbo"
+    },
+    {
+      "name": "DCVG5K Wii",
+      "category": "Emulators",
+      "shop_version": "vr1",
+      "shop_url": "https://oscwii.org/library/app/dcvg5k",
+      "slug": "dcvg5k",
+      "notes": "DCVG5K on Wii"
+    },
+    {
+      "name": "DeSmuME Wii",
+      "category": "Emulators",
+      "shop_version": "vr253",
+      "shop_url": "https://oscwii.org/library/app/DeSmuMEWii",
+      "slug": "DeSmuMEWii",
+      "notes": "DeSmuME on Wii"
+    },
+    {
+      "name": "Disc Drive Date Checker",
+      "category": "Utilities",
+      "shop_version": "v1.1.2",
+      "shop_url": "https://oscwii.org/library/app/DiscDriveDateChecker",
+      "slug": "DiscDriveDateChecker",
+      "notes": "Check your Wii's Disc Drive Date"
+    },
+    {
+      "name": "Donkey Kong Jr",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/dkjunior",
+      "slug": "dkjunior",
+      "notes": "Homebrew Donkey Kong Jr"
+    },
+    {
+      "name": "DOSBox for Wii",
+      "category": "Emulators",
+      "shop_version": "v2.1",
+      "shop_url": "https://oscwii.org/library/app/dosbox-wii",
+      "slug": "dosbox-wii",
+      "notes": "DOS Emulator"
+    },
+    {
+      "name": "DuckHunt",
+      "category": "Games",
+      "shop_version": "vauto",
+      "shop_url": "https://oscwii.org/library/app/DuckHunt",
+      "slug": "DuckHunt",
+      "notes": "No description provided."
+    },
+    {
+      "name": "Dump Mii NAND",
+      "category": "Utilities",
+      "shop_version": "vv1.2",
+      "shop_url": "https://oscwii.org/library/app/DmpMiNND",
+      "slug": "DmpMiNND",
+      "notes": "NAND dumper (in BootMii nand.bin format)"
+    },
+    {
+      "name": "EasingDemo",
+      "category": "Demos",
+      "shop_version": "v1",
+      "shop_url": "https://oscwii.org/library/app/easingdemo",
+      "slug": "easingdemo",
+      "notes": "Demo visualization"
+    },
+    {
+      "name": "Eject DVD",
+      "category": "Utilities",
+      "shop_version": "v0.1",
+      "shop_url": "https://oscwii.org/library/app/Eject_DVD",
+      "slug": "Eject_DVD",
+      "notes": "Ejects disc from drive"
+    },
+    {
+      "name": "FBZX Wii",
+      "category": "Emulators",
+      "shop_version": "vv15",
+      "shop_url": "https://oscwii.org/library/app/fbzx-wii",
+      "slug": "fbzx-wii",
+      "notes": "ZX Spectrum Emulator"
+    },
+    {
+      "name": "FCE Ultra GX",
+      "category": "Emulators",
+      "shop_version": "v4.0.6",
+      "shop_url": "https://oscwii.org/library/app/fceugx",
+      "slug": "fceugx",
+      "notes": "Nintendo Emulator"
+    },
+    {
+      "name": "FCE Ultra GX Channel Installer",
+      "category": "Emulators",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/fceugx-channel-installer",
+      "slug": "fceugx-channel-installer",
+      "notes": "FCE Ultra GX Channel Installer"
+    },
+    {
+      "name": "FCE Ultra RX",
+      "category": "Emulators",
+      "shop_version": "v1.7.0",
+      "shop_url": "https://oscwii.org/library/app/FCEURX",
+      "slug": "FCEURX",
+      "notes": "Nintendo Emulator"
+    },
+    {
+      "name": "FCE Ultra TX",
+      "category": "Emulators",
+      "shop_version": "v1.1.7",
+      "shop_url": "https://oscwii.org/library/app/fceuxtx",
+      "slug": "fceuxtx",
+      "notes": "NES/Famicom Emulator"
+    },
+    {
+      "name": "Fire Emblem Transfer Tool",
+      "category": "Utilities",
+      "shop_version": "v1",
+      "shop_url": "https://oscwii.org/library/app/Fire_Emblem_Transfer_Tool",
+      "slug": "Fire_Emblem_Transfer_Tool",
+      "notes": "Transfer data without a link cable"
+    },
+    {
+      "name": "FNaF 3 Wii",
+      "category": "Games",
+      "shop_version": "vBeta 1.1.0",
+      "shop_url": "https://oscwii.org/library/app/Fnaf3Wii",
+      "slug": "Fnaf3Wii",
+      "notes": "A Five Nights at Freddy's 3 Demake for the Nintendo Wii!"
+    },
+    {
+      "name": "Fridge Magnets",
+      "category": "Games",
+      "shop_version": "vv0.34",
+      "shop_url": "https://oscwii.org/library/app/FridgeMagnets",
+      "slug": "FridgeMagnets",
+      "notes": "Wii Fridge Magnets Game"
+    },
+    {
+      "name": "ftpii",
+      "category": "Utilities",
+      "shop_version": "v0.0.22",
+      "shop_url": "https://oscwii.org/library/app/ftpii",
+      "slug": "ftpii",
+      "notes": "An FTP server"
+    },
+    {
+      "name": "GBA Link Cable Dumper",
+      "category": "Utilities",
+      "shop_version": "vv1.6",
+      "shop_url": "https://oscwii.org/library/app/gba-link-cable-dumper",
+      "slug": "gba-link-cable-dumper",
+      "notes": "No description provided."
+    },
+    {
+      "name": "GBA Link Cable ROM Sender",
+      "category": "Utilities",
+      "shop_version": "vv1.2",
+      "shop_url": "https://oscwii.org/library/app/gba-link-cable-rom-sender",
+      "slug": "gba-link-cable-rom-sender",
+      "notes": "No description provided."
+    },
+    {
+      "name": "GBA Link Cable WiFi Input Server",
+      "category": "Utilities",
+      "shop_version": "vv1.2",
+      "shop_url": "https://oscwii.org/library/app/gba-link-cable-wifi-input",
+      "slug": "gba-link-cable-wifi-input",
+      "notes": "No description provided."
+    },
+    {
+      "name": "GBA SID Send",
+      "category": "Utilities",
+      "shop_version": "vv1.0",
+      "shop_url": "https://oscwii.org/library/app/gba-sid-send",
+      "slug": "gba-sid-send",
+      "notes": "No description provided."
+    },
+    {
+      "name": "GCMM",
+      "category": "Utilities",
+      "shop_version": "v1.5.2",
+      "shop_url": "https://oscwii.org/library/app/gcmm",
+      "slug": "gcmm",
+      "notes": "Memory Card Manager"
+    },
+    {
+      "name": "GCPadder",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/gcpadder",
+      "slug": "gcpadder",
+      "notes": "Use GameCube controllers on PC"
+    },
+    {
+      "name": "Gecko",
+      "category": "Utilities",
+      "shop_version": "v1.9.3.1 Gecko",
+      "shop_url": "https://oscwii.org/library/app/Gecko",
+      "slug": "Gecko",
+      "notes": "Gecko OS 1.9.3.1"
+    },
+    {
+      "name": "Genesis Plus GX",
+      "category": "Emulators",
+      "shop_version": "v1.7.5-2026.09.23",
+      "shop_url": "https://oscwii.org/library/app/genplus-gx",
+      "slug": "genplus-gx",
+      "notes": "Sega 8-bit/16-bit emulator"
+    },
+    {
+      "name": "Get Console ID",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/GetConsoleID",
+      "slug": "GetConsoleID",
+      "notes": "Gets the Wii console ID"
+    },
+    {
+      "name": "GL-117",
+      "category": "Games",
+      "shop_version": "v1.3.2-0",
+      "shop_url": "https://oscwii.org/library/app/gl-117",
+      "slug": "gl-117",
+      "notes": "Fast-paced 3D arcade flight simulation"
+    },
+    {
+      "name": "GlowWii",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/GlowWii",
+      "slug": "GlowWii",
+      "notes": "Make your Wii disc drive light glow."
+    },
+    {
+      "name": "Gnuboy GX",
+      "category": "Emulators",
+      "shop_version": "v081214",
+      "shop_url": "https://oscwii.org/library/app/gnuboy",
+      "slug": "gnuboy",
+      "notes": "Gameboy Color Emulator"
+    },
+    {
+      "name": "GrabMii",
+      "category": "Utilities",
+      "shop_version": "v2.1",
+      "shop_url": "https://oscwii.org/library/app/GrabMii",
+      "slug": "GrabMii",
+      "notes": "A tool to backup, install, and convert Miis."
+    },
+    {
+      "name": "GRRLIB Examples Collection",
+      "category": "Demos",
+      "shop_version": "v0.1.2",
+      "shop_url": "https://oscwii.org/library/app/GRRLIB_Examples_Collection",
+      "slug": "GRRLIB_Examples_Collection",
+      "notes": "A colletion of the examples bundled with GRRLIB."
+    },
+    {
+      "name": "GxGeo",
+      "category": "Emulators",
+      "shop_version": "v20101119",
+      "shop_url": "https://oscwii.org/library/app/gxgeo",
+      "slug": "gxgeo",
+      "notes": "Neo-Geo Emulator"
+    },
+    {
+      "name": "Harmonium",
+      "category": "Games",
+      "shop_version": "vv1 beta3",
+      "shop_url": "https://oscwii.org/library/app/Harmonium",
+      "slug": "Harmonium",
+      "notes": "A musical doodling tool... with a twist!"
+    },
+    {
+      "name": "HatariWii",
+      "category": "Emulators",
+      "shop_version": "v0.0.5",
+      "shop_url": "https://oscwii.org/library/app/hatari",
+      "slug": "hatari",
+      "notes": "Atari ST Emulator for Wii"
+    },
+    {
+      "name": "Helii",
+      "category": "Games",
+      "shop_version": "v0.2",
+      "shop_url": "https://oscwii.org/library/app/helii",
+      "slug": "helii",
+      "notes": "Pilot a helicopter!"
+    },
+    {
+      "name": "Helium Boy",
+      "category": "Games",
+      "shop_version": "v0.1.1",
+      "shop_url": "https://oscwii.org/library/app/helium",
+      "slug": "helium",
+      "notes": "3d platformer"
+    },
+    {
+      "name": "Hexaswiiper",
+      "category": "Games",
+      "shop_version": "vv1.0.1",
+      "shop_url": "https://oscwii.org/library/app/hexaswiiper",
+      "slug": "hexaswiiper",
+      "notes": "An hexagonal version of the game minesweeper"
+    },
+    {
+      "name": "Homebrew Browser",
+      "category": "Utilities",
+      "shop_version": "v0.3.9e (OSC Edition)",
+      "shop_url": "https://oscwii.org/library/app/homebrew_browser",
+      "slug": "homebrew_browser",
+      "notes": "Browse homebrew apps"
+    },
+    {
+      "name": "HomebrewFilter (Installer)",
+      "category": "Utilities",
+      "shop_version": "vrev47",
+      "shop_url": "https://oscwii.org/library/app/HomebrewFilter",
+      "slug": "HomebrewFilter",
+      "notes": "HBF (Installer)"
+    },
+    {
+      "name": "InspectMii",
+      "category": "Utilities",
+      "shop_version": "vv1.2",
+      "shop_url": "https://oscwii.org/library/app/InspectMii",
+      "slug": "InspectMii",
+      "notes": "Shows dozens of your Wii settings"
+    },
+    {
+      "name": "IOS58 Installer",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/ios58-installer",
+      "slug": "ios58-installer",
+      "notes": "Installs IOS58"
+    },
+    {
+      "name": "jzintvWii",
+      "category": "Emulators",
+      "shop_version": "v1.0.2",
+      "shop_url": "https://oscwii.org/library/app/JzintvWii",
+      "slug": "JzintvWii",
+      "notes": "Intellivision Emulator"
+    },
+    {
+      "name": "Kidspaint",
+      "category": "Games",
+      "shop_version": "v2.0.2",
+      "shop_url": "https://oscwii.org/library/app/kidspaint",
+      "slug": "kidspaint",
+      "notes": "Painting program for kids"
+    },
+    {
+      "name": "Korbo's Donut Shop",
+      "category": "Games",
+      "shop_version": "v8.9.1",
+      "shop_url": "https://oscwii.org/library/app/korbodonut",
+      "slug": "korbodonut",
+      "notes": "Korbo's spinning donut!"
+    },
+    {
+      "name": "KoreanKii",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/KoreanKii",
+      "slug": "KoreanKii",
+      "notes": "Add or remove the Korean key from the SEEPROM."
+    },
+    {
+      "name": "LEDhead",
+      "category": "Games",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/LedHeadWii",
+      "slug": "LedHeadWii",
+      "notes": "Classic electronic LED game simulator"
+    },
+    {
+      "name": "Libmii Example",
+      "category": "Demos",
+      "shop_version": "v0.1alpha",
+      "shop_url": "https://oscwii.org/library/app/libmii-example",
+      "slug": "libmii-example",
+      "notes": "Example of libmii"
+    },
+    {
+      "name": "Liichess",
+      "category": "Games",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/Liichess",
+      "slug": "Liichess",
+      "notes": "Play online chess from a wii!"
+    },
+    {
+      "name": "Lily Skate",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/lilyskate",
+      "slug": "lilyskate",
+      "notes": "Best skate game EVER"
+    },
+    {
+      "name": "LinkTag App",
+      "category": "Utilities",
+      "shop_version": "v1.0.2",
+      "shop_url": "https://oscwii.org/library/app/linktag-app",
+      "slug": "linktag-app",
+      "notes": "View your LinkTag!"
+    },
+    {
+      "name": "Load Priiloader",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/LoadPriiloader",
+      "slug": "LoadPriiloader",
+      "notes": "Priiloader Menu Loader"
+    },
+    {
+      "name": "MAME Wii",
+      "category": "Emulators",
+      "shop_version": "v1.1 (MAME 0.134u4)",
+      "shop_url": "https://oscwii.org/library/app/sdlmame-wii",
+      "slug": "sdlmame-wii",
+      "notes": "Arcade Emulation"
+    },
+    {
+      "name": "MAME4Wii",
+      "category": "Emulators",
+      "shop_version": "v1.35.2(MAME 0.135s)",
+      "shop_url": "https://oscwii.org/library/app/mame4wii",
+      "slug": "mame4wii",
+      "notes": "Arcade Emulation"
+    },
+    {
+      "name": "MEG4kMAN",
+      "category": "Games",
+      "shop_version": "v0.5",
+      "shop_url": "https://oscwii.org/library/app/meg4kman",
+      "slug": "meg4kman",
+      "notes": "MEG4kMAN"
+    },
+    {
+      "name": "MegaZeux",
+      "category": "Emulators",
+      "shop_version": "v2.93d",
+      "shop_url": "https://oscwii.org/library/app/megazeux",
+      "slug": "megazeux",
+      "notes": "A simple game creation system (GCS)"
+    },
+    {
+      "name": "memrrtiks, suashem",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/memrrtiks-wii",
+      "slug": "memrrtiks-wii",
+      "notes": "by Terry Cavanagh"
+    },
+    {
+      "name": "Metronome",
+      "category": "Utilities",
+      "shop_version": "v1.3",
+      "shop_url": "https://oscwii.org/library/app/metronome",
+      "slug": "metronome",
+      "notes": "A Metronome for the Wii"
+    },
+    {
+      "name": "mGBA",
+      "category": "Emulators",
+      "shop_version": "v0.10.5",
+      "shop_url": "https://oscwii.org/library/app/mgba",
+      "slug": "mgba",
+      "notes": "mGBA Game Boy Advance emulator"
+    },
+    {
+      "name": "Mii Renamer",
+      "category": "Utilities",
+      "shop_version": "v0.1.1",
+      "shop_url": "https://oscwii.org/library/app/mii-renamer",
+      "slug": "mii-renamer",
+      "notes": "Renames Miis"
+    },
+    {
+      "name": "MiiKit Demo",
+      "category": "Demos",
+      "shop_version": "v1.0.2",
+      "shop_url": "https://oscwii.org/library/app/MiiKit-Demo",
+      "slug": "MiiKit-Demo",
+      "notes": "All your Miis, in 3D"
+    },
+    {
+      "name": "MinimaLauncher",
+      "category": "Utilities",
+      "shop_version": "vv1.2r2",
+      "shop_url": "https://oscwii.org/library/app/MinimaLauncher",
+      "slug": "MinimaLauncher",
+      "notes": "Minimal Disc Booter"
+    },
+    {
+      "name": "MKWii Competition Patch",
+      "category": "Utilities",
+      "shop_version": "vbuild 20",
+      "shop_url": "https://oscwii.org/library/app/competition-tool-wii",
+      "slug": "competition-tool-wii",
+      "notes": "Mario Kart Wii competitions!"
+    },
+    {
+      "name": "MotionPlusVideoSeen",
+      "category": "Utilities",
+      "shop_version": "v1.0.0",
+      "shop_url": "https://oscwii.org/library/app/MotionPlusVideoSeen",
+      "slug": "MotionPlusVideoSeen",
+      "notes": "Motion Plus Video Seen Setter"
+    },
+    {
+      "name": "Mp3Player-Wii",
+      "category": "Media",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/Mp3Player-Wii",
+      "slug": "Mp3Player-Wii",
+      "notes": "A MP3 Player for the wii"
+    },
+    {
+      "name": "MPlayer CE",
+      "category": "Media",
+      "shop_version": "v0.80 r658",
+      "shop_url": "https://oscwii.org/library/app/mplayer-ce",
+      "slug": "mplayer-ce",
+      "notes": "Wii Media Player"
+    },
+    {
+      "name": "MyMenuifyMod",
+      "category": "Utilities",
+      "shop_version": "v3.0",
+      "shop_url": "https://oscwii.org/library/app/MyMenuifyMod",
+      "slug": "MyMenuifyMod",
+      "notes": "Theme Installer"
+    },
+    {
+      "name": "nanddumper@IOS",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/nanddumper_ios",
+      "slug": "nanddumper_ios",
+      "notes": "NAND dumper"
+    },
+    {
+      "name": "NeoCD-WII",
+      "category": "Emulators",
+      "shop_version": "v0.5",
+      "shop_url": "https://oscwii.org/library/app/neocd",
+      "slug": "neocd",
+      "notes": "Neo-Geo CD Emulator"
+    },
+    {
+      "name": "NeoPop GX",
+      "category": "Emulators",
+      "shop_version": "v0.71.2",
+      "shop_url": "https://oscwii.org/library/app/neopop",
+      "slug": "neopop",
+      "notes": "Neo Geo Pocket Color Emulator"
+    },
+    {
+      "name": "NetSlug Wii",
+      "category": "Utilities",
+      "shop_version": "vv01.0002mod_2",
+      "shop_url": "https://oscwii.org/library/app/netslug",
+      "slug": "netslug",
+      "notes": "Play online throw Local!"
+    },
+    {
+      "name": "Neverball",
+      "category": "Games",
+      "shop_version": "v1.6.0+git20180603",
+      "shop_url": "https://oscwii.org/library/app/neverball",
+      "slug": "neverball",
+      "notes": "3D floor-tilting game"
+    },
+    {
+      "name": "Newo Asteroids",
+      "category": "Games",
+      "shop_version": "v3.1",
+      "shop_url": "https://oscwii.org/library/app/NewoAsteroids",
+      "slug": "NewoAsteroids",
+      "notes": "an asteroids like space game"
+    },
+    {
+      "name": "Newo Bit",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/newobit",
+      "slug": "newobit",
+      "notes": "chill solar puzzle game"
+    },
+    {
+      "name": "Newo Defence",
+      "category": "Games",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/NewoDefence",
+      "slug": "NewoDefence",
+      "notes": "Like Missile command in space!"
+    },
+    {
+      "name": "Newo Escape",
+      "category": "Games",
+      "shop_version": "v2",
+      "shop_url": "https://oscwii.org/library/app/NewoEscape",
+      "slug": "NewoEscape",
+      "notes": "Warp jump gone bad. Survive."
+    },
+    {
+      "name": "Newo Fox",
+      "category": "Games",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/NewoFox",
+      "slug": "NewoFox",
+      "notes": "on rails arcade shooter"
+    },
+    {
+      "name": "Newo Model Viewer",
+      "category": "Utilities",
+      "shop_version": "v1.4",
+      "shop_url": "https://oscwii.org/library/app/NewoModelViewer",
+      "slug": "NewoModelViewer",
+      "notes": "A simple OBJ file viewer"
+    },
+    {
+      "name": "Newo Puzzle",
+      "category": "Games",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/NewoPuzzle",
+      "slug": "NewoPuzzle",
+      "notes": "Match 3 blocks puzzle"
+    },
+    {
+      "name": "Newo Runner",
+      "category": "Games",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/NewoRunner",
+      "slug": "NewoRunner",
+      "notes": "An Endless runner game"
+    },
+    {
+      "name": "Newo Shooter",
+      "category": "Games",
+      "shop_version": "v2.2",
+      "shop_url": "https://oscwii.org/library/app/NewoShooter",
+      "slug": "NewoShooter",
+      "notes": "On rails 3d Shoot-'em-up"
+    },
+    {
+      "name": "Newo Sky",
+      "category": "Demos",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/NewoSky",
+      "slug": "NewoSky",
+      "notes": "Procgen walking simulator"
+    },
+    {
+      "name": "Newo Tokyo",
+      "category": "Demos",
+      "shop_version": "v1",
+      "shop_url": "https://oscwii.org/library/app/NewoTokyo",
+      "slug": "NewoTokyo",
+      "notes": "Demo / ScreenSaver / Illustration"
+    },
+    {
+      "name": "Newo Zero",
+      "category": "Games",
+      "shop_version": "v4.46",
+      "shop_url": "https://oscwii.org/library/app/NewoZero",
+      "slug": "NewoZero",
+      "notes": "high speed racing"
+    },
+    {
+      "name": "NiioFetch",
+      "category": "Utilities",
+      "shop_version": "v1.3.4",
+      "shop_url": "https://oscwii.org/library/app/NiioFetch",
+      "slug": "NiioFetch",
+      "notes": "Check your Wii's Info!"
+    },
+    {
+      "name": "Nintendont",
+      "category": "Utilities",
+      "shop_version": "vNewer than 4.431",
+      "shop_url": "https://oscwii.org/library/app/Nintendont",
+      "slug": "Nintendont",
+      "notes": "Gamecube Loader"
+    },
+    {
+      "name": "Nintendont: HIDTest",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/HIDTest",
+      "slug": "HIDTest",
+      "notes": "Gamecube Loader"
+    },
+    {
+      "name": "Not64",
+      "category": "Emulators",
+      "shop_version": "v2026-04-10",
+      "shop_url": "https://oscwii.org/library/app/not64",
+      "slug": "not64",
+      "notes": "N64 Emulator for Wii"
+    },
+    {
+      "name": "nReader",
+      "category": "Utilities",
+      "shop_version": "v2.5",
+      "shop_url": "https://oscwii.org/library/app/nReader",
+      "slug": "nReader",
+      "notes": "Wii NAND Report Tool"
+    },
+    {
+      "name": "nswitch",
+      "category": "Utilities",
+      "shop_version": "v4.2",
+      "shop_url": "https://oscwii.org/library/app/nSwitch",
+      "slug": "nSwitch",
+      "notes": "neek/realnand switcher"
+    },
+    {
+      "name": "NTP client",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/ntp",
+      "slug": "ntp",
+      "notes": "Network Time Protocol client"
+    },
+    {
+      "name": "O2em",
+      "category": "Emulators",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/o2em",
+      "slug": "o2em",
+      "notes": "Odyssey emu for the Wii"
+    },
+    {
+      "name": "Offline Network Enabler",
+      "category": "Utilities",
+      "shop_version": "v0.1",
+      "shop_url": "https://oscwii.org/library/app/net_enabler",
+      "slug": "net_enabler",
+      "notes": "Enable network connections"
+    },
+    {
+      "name": "OpenHCL",
+      "category": "Games",
+      "shop_version": "v2023.09.08",
+      "shop_url": "https://oscwii.org/library/app/OpenHCL",
+      "slug": "OpenHCL",
+      "notes": "Hydra Castle Labyrinth"
+    },
+    {
+      "name": "OpenTTD",
+      "category": "Games",
+      "shop_version": "v1.3.2",
+      "shop_url": "https://oscwii.org/library/app/openttd",
+      "slug": "openttd",
+      "notes": "Transport Tycoon Deluxe"
+    },
+    {
+      "name": "Pacman",
+      "category": "Emulators",
+      "shop_version": "v1.04",
+      "shop_url": "https://oscwii.org/library/app/pacman",
+      "slug": "pacman",
+      "notes": "Arcade emulator"
+    },
+    {
+      "name": "Pair My DS3",
+      "category": "Utilities",
+      "shop_version": "v20150101",
+      "shop_url": "https://oscwii.org/library/app/PairMyDS3",
+      "slug": "PairMyDS3",
+      "notes": "Pairing Tool for PS3 Sixaxis Controller"
+    },
+    {
+      "name": "Pair My DS4",
+      "category": "Utilities",
+      "shop_version": "v20150101",
+      "shop_url": "https://oscwii.org/library/app/PairMyDS4",
+      "slug": "PairMyDS4",
+      "notes": "Pairing Tool for PS4 Controller"
+    },
+    {
+      "name": "Paper Airplane Chase GX",
+      "category": "Games",
+      "shop_version": "v1.1.0",
+      "shop_url": "https://oscwii.org/library/app/paperplane",
+      "slug": "paperplane",
+      "notes": "Paper Airplane Chase for Wii!"
+    },
+    {
+      "name": "Parental Controls Remover",
+      "category": "Utilities",
+      "shop_version": "v1.0.1",
+      "shop_url": "https://oscwii.org/library/app/ParentalControlsRemover",
+      "slug": "ParentalControlsRemover",
+      "notes": "Remove parental controls from your Wii"
+    },
+    {
+      "name": "PattView Wii",
+      "category": "Utilities",
+      "shop_version": "v0.1 Alpha",
+      "shop_url": "https://oscwii.org/library/app/PattView-Wii",
+      "slug": "PattView-Wii",
+      "notes": "AC:CF Pattern Editor"
+    },
+    {
+      "name": "pedrowii",
+      "category": "Demos",
+      "shop_version": "vv1.0",
+      "shop_url": "https://oscwii.org/library/app/pedrowii",
+      "slug": "pedrowii",
+      "notes": "pedrowii is pedrowii."
+    },
+    {
+      "name": "PieChart",
+      "category": "Games",
+      "shop_version": "v0.8",
+      "shop_url": "https://oscwii.org/library/app/piechart",
+      "slug": "piechart",
+      "notes": "A shameless rip-off"
+    },
+    {
+      "name": "Piero's Wiicross",
+      "category": "Games",
+      "shop_version": "vv0.2",
+      "shop_url": "https://oscwii.org/library/app/wiicross",
+      "slug": "wiicross",
+      "notes": "A picross game for Wii"
+    },
+    {
+      "name": "Playstats",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/playstats",
+      "slug": "playstats",
+      "notes": "Wii playtime history stats"
+    },
+    {
+      "name": "postLoader",
+      "category": "Utilities",
+      "shop_version": "v4.7.96",
+      "shop_url": "https://oscwii.org/library/app/postloader",
+      "slug": "postloader",
+      "notes": "Homebrew browser, channel launcher, neek2o disc loader"
+    },
+    {
+      "name": "PowerCheck",
+      "category": "Utilities",
+      "shop_version": "vv1.8",
+      "shop_url": "https://oscwii.org/library/app/PowerCheck",
+      "slug": "PowerCheck",
+      "notes": "Checks how charged your remotes are"
+    },
+    {
+      "name": "Priiloader Installer",
+      "category": "Utilities",
+      "shop_version": "v0.10.0",
+      "shop_url": "https://oscwii.org/library/app/priiloader",
+      "slug": "priiloader",
+      "notes": "Preloader Mod"
+    },
+    {
+      "name": "Rainbii",
+      "category": "Demos",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/Rainbii",
+      "slug": "Rainbii",
+      "notes": "Rainbii - Fade colors"
+    },
+    {
+      "name": "ReactMii",
+      "category": "Games",
+      "shop_version": "v0.3",
+      "shop_url": "https://oscwii.org/library/app/reactmii",
+      "slug": "reactmii",
+      "notes": "Minimal Wii reaction time tester."
+    },
+    {
+      "name": "ResidualVM",
+      "category": "Emulators",
+      "shop_version": "v0.2",
+      "shop_url": "https://oscwii.org/library/app/grim",
+      "slug": "grim",
+      "notes": "LucasArts 3D adventure"
+    },
+    {
+      "name": "Retro Tennis 2",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/retro_tennis_2",
+      "slug": "retro_tennis_2",
+      "notes": "A fancy pong clone for Wii"
+    },
+    {
+      "name": "Reversmii",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/Reversmii",
+      "slug": "Reversmii",
+      "notes": "Othello"
+    },
+    {
+      "name": "rgnsel booter",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/rgnsel_booter",
+      "slug": "rgnsel_booter",
+      "notes": "Boots region select channel"
+    },
+    {
+      "name": "Riivolution",
+      "category": "Utilities",
+      "shop_version": "vv1.06",
+      "shop_url": "https://oscwii.org/library/app/riivolution",
+      "slug": "riivolution",
+      "notes": "Riivolution Patcher"
+    },
+    {
+      "name": "RSSMii",
+      "category": "Utilities",
+      "shop_version": "v1.4.1",
+      "shop_url": "https://oscwii.org/library/app/rssmii",
+      "slug": "rssmii",
+      "notes": "Subscribe to RSS-Feeds!"
+    },
+    {
+      "name": "RSSMii Remover",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/rssmii-remover",
+      "slug": "rssmii-remover",
+      "notes": "Remove RSSMii"
+    },
+    {
+      "name": "Rumbler",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/rumbler",
+      "slug": "rumbler",
+      "notes": "Make your remote rumble!"
+    },
+    {
+      "name": "RuneScape",
+      "category": "Games",
+      "shop_version": "v177",
+      "shop_url": "https://oscwii.org/library/app/mudclient177-wii",
+      "slug": "mudclient177-wii",
+      "notes": "Fantasy MMORPG"
+    },
+    {
+      "name": "SaveGame Manager GX",
+      "category": "Utilities",
+      "shop_version": "vrev127",
+      "shop_url": "https://oscwii.org/library/app/SaveGame_Manager_GX",
+      "slug": "SaveGame_Manager_GX",
+      "notes": "SaveGames/Mii Manager"
+    },
+    {
+      "name": "Schism Tracker",
+      "category": "Utilities",
+      "shop_version": "vhg",
+      "shop_url": "https://oscwii.org/library/app/schismtracker",
+      "slug": "schismtracker",
+      "notes": "Tracked music editor"
+    },
+    {
+      "name": "Scratch Everywhere!",
+      "category": "Emulators",
+      "shop_version": "v1.3",
+      "shop_url": "https://oscwii.org/library/app/scratch-wii",
+      "slug": "scratch-wii",
+      "notes": "Play Scratch games on anything!"
+    },
+    {
+      "name": "ScummVM",
+      "category": "Emulators",
+      "shop_version": "v2026.1.0",
+      "shop_url": "https://oscwii.org/library/app/scummvm",
+      "slug": "scummvm",
+      "notes": "Point & Click Adventures"
+    },
+    {
+      "name": "SEEPROM Viewer",
+      "category": "Utilities",
+      "shop_version": "v0.8",
+      "shop_url": "https://oscwii.org/library/app/seeprom-viewer",
+      "slug": "seeprom-viewer",
+      "notes": "SEEPROM Viewer"
+    },
+    {
+      "name": "SensorMii",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/SensorMii",
+      "slug": "SensorMii",
+      "notes": "Enable the sensor bar"
+    },
+    {
+      "name": "Seta GX",
+      "category": "Emulators",
+      "shop_version": "vBeta 0.4.1",
+      "shop_url": "https://oscwii.org/library/app/SetaGX",
+      "slug": "SetaGX",
+      "notes": "Sega Saturn Emulator"
+    },
+    {
+      "name": "Settings Editor GUI",
+      "category": "Utilities",
+      "shop_version": "vv1.9",
+      "shop_url": "https://oscwii.org/library/app/Settings-Editor-GUI",
+      "slug": "Settings-Editor-GUI",
+      "notes": "Modify your settings via homebrew."
+    },
+    {
+      "name": "Shark",
+      "category": "Games",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/shark",
+      "slug": "shark",
+      "notes": "Board game"
+    },
+    {
+      "name": "Shiggii",
+      "category": "Games",
+      "shop_version": "v3.3.0",
+      "shop_url": "https://oscwii.org/library/app/Shiggii",
+      "slug": "Shiggii",
+      "notes": "read if cute :3"
+    },
+    {
+      "name": "Silly Sound Maker",
+      "category": "Demos",
+      "shop_version": "v2.1",
+      "shop_url": "https://oscwii.org/library/app/silly-sounds",
+      "slug": "silly-sounds",
+      "notes": "Make silly sounds!"
+    },
+    {
+      "name": "Simple cert.sys Extractor",
+      "category": "Utilities",
+      "shop_version": "v0.1",
+      "shop_url": "https://oscwii.org/library/app/cert_sys_extractor",
+      "slug": "cert_sys_extractor",
+      "notes": null
+    },
+    {
+      "name": "SnakeWii",
+      "category": "Games",
+      "shop_version": "v1.8.5",
+      "shop_url": "https://oscwii.org/library/app/SnakeWii",
+      "slug": "SnakeWii",
+      "notes": "Just the classic snake game!"
+    },
+    {
+      "name": "Snes9x GX",
+      "category": "Emulators",
+      "shop_version": "v5.0.7",
+      "shop_url": "https://oscwii.org/library/app/snes9xgx",
+      "slug": "snes9xgx",
+      "notes": "Super Nintendo Emulator"
+    },
+    {
+      "name": "Snes9x GX Channel Installer",
+      "category": "Emulators",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/snes9xgx-channel-installer",
+      "slug": "snes9xgx-channel-installer",
+      "notes": "Snes9x GX Channel Installer"
+    },
+    {
+      "name": "Snes9x RX",
+      "category": "Emulators",
+      "shop_version": "v5.5.0",
+      "shop_url": "https://oscwii.org/library/app/Snes9xRX",
+      "slug": "Snes9xRX",
+      "notes": "Super Nintendo Emulator"
+    },
+    {
+      "name": "Snes9x TX",
+      "category": "Emulators",
+      "shop_version": "v1.1.3",
+      "shop_url": "https://oscwii.org/library/app/snes9xtx",
+      "slug": "snes9xtx",
+      "notes": "Super Nintendo Emulator"
+    },
+    {
+      "name": "sntp",
+      "category": "Utilities",
+      "shop_version": "v1.3.1",
+      "shop_url": "https://oscwii.org/library/app/sntp",
+      "slug": "sntp",
+      "notes": "NTP time synchronizer"
+    },
+    {
+      "name": "Some YAWMM Mod",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/some-yawmm-mod",
+      "slug": "some-yawmm-mod",
+      "notes": "Install\\Uninstall WADs"
+    },
+    {
+      "name": "Sonic CD",
+      "category": "Games",
+      "shop_version": "vWii v3.1.0",
+      "shop_url": "https://oscwii.org/library/app/SonicCDWii",
+      "slug": "SonicCDWii",
+      "notes": "Sonic CD (2011) Port"
+    },
+    {
+      "name": "SortMii",
+      "category": "Demos",
+      "shop_version": "v0.3.1",
+      "shop_url": "https://oscwii.org/library/app/SortMii",
+      "slug": "SortMii",
+      "notes": "Sorting Algorithm Visualizer"
+    },
+    {
+      "name": "Standby-Fan-Patcher",
+      "category": "Utilities",
+      "shop_version": "vv1.0",
+      "shop_url": "https://oscwii.org/library/app/SFP",
+      "slug": "SFP",
+      "notes": "Make your fan stay on while in standby!"
+    },
+    {
+      "name": "Starfield Demo",
+      "category": "Demos",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/starfield",
+      "slug": "starfield",
+      "notes": "A demo of a starfield effect"
+    },
+    {
+      "name": "Starfield Simulator",
+      "category": "Demos",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/starfieldsim",
+      "slug": "starfieldsim",
+      "notes": "A dynamic 3D starfield screensaver simulation for the Wii."
+    },
+    {
+      "name": "Stopwatch",
+      "category": "Utilities",
+      "shop_version": "vv2.0.0 Alpha Dev v1",
+      "shop_url": "https://oscwii.org/library/app/stopwatch",
+      "slug": "stopwatch",
+      "notes": "A stopwatch for your Wii."
+    },
+    {
+      "name": "SuDokuL",
+      "category": "Games",
+      "shop_version": "v1.5",
+      "shop_url": "https://oscwii.org/library/app/SuDokuL",
+      "slug": "SuDokuL",
+      "notes": "Sudoku made with SDL2"
+    },
+    {
+      "name": "Super Mario War Wii",
+      "category": "Games",
+      "shop_version": "v2.0",
+      "shop_url": "https://oscwii.org/library/app/smw-wiigii",
+      "slug": "smw-wiigii",
+      "notes": "Port of Super Mario War"
+    },
+    {
+      "name": "Supersonic Wii : Winter Edition",
+      "category": "Games",
+      "shop_version": "v0.05",
+      "shop_url": "https://oscwii.org/library/app/supersonicwii",
+      "slug": "supersonicwii",
+      "notes": "Music-Rhythm Game"
+    },
+    {
+      "name": "SuperTux Wii",
+      "category": "Games",
+      "shop_version": "v0.1.4-wii-d.08",
+      "shop_url": "https://oscwii.org/library/app/supertux",
+      "slug": "supertux",
+      "notes": "Port of SuperTux Milestone 1"
+    },
+    {
+      "name": "Syobon Action",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/syobon-action",
+      "slug": "syobon-action",
+      "notes": "No description provided."
+    },
+    {
+      "name": "SysCheck HacksDen Edition",
+      "category": "Utilities",
+      "shop_version": "v2.4.0 HD Edition",
+      "shop_url": "https://oscwii.org/library/app/SysCheckHDE",
+      "slug": "SysCheckHDE",
+      "notes": "System Checker HacksDen Edition"
+    },
+    {
+      "name": "SysCheck ModMii Edition",
+      "category": "Utilities",
+      "shop_version": "v2.5.0",
+      "shop_url": "https://oscwii.org/library/app/SysCheckME",
+      "slug": "SysCheckME",
+      "notes": "System Checker ModMii Edition"
+    },
+    {
+      "name": "System Settings Replace Tool",
+      "category": "Utilities",
+      "shop_version": "v2",
+      "shop_url": "https://oscwii.org/library/app/SSRT",
+      "slug": "SSRT",
+      "notes": "No description provided."
+    },
+    {
+      "name": "system-channel-restorer",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/system-channel-restorer",
+      "slug": "system-channel-restorer",
+      "notes": "(Re)install missing system titles"
+    },
+    {
+      "name": "Terri-Fried",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/Terri-Fried",
+      "slug": "Terri-Fried",
+      "notes": "A Ludum Dare 46 Game"
+    },
+    {
+      "name": "Tetwiis",
+      "category": "Games",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/tetwiis",
+      "slug": "tetwiis",
+      "notes": "Wii Tetris"
+    },
+    {
+      "name": "TEXT ADVENTURE READER",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/TXTAdvReader",
+      "slug": "TXTAdvReader",
+      "notes": "Create and play your own stories!"
+    },
+    {
+      "name": "Text-based Controller Test",
+      "category": "Utilities",
+      "shop_version": "vv1.3",
+      "shop_url": "https://oscwii.org/library/app/tbct",
+      "slug": "tbct",
+      "notes": "Simple app where you can test your controllers."
+    },
+    {
+      "name": "tikdumper",
+      "category": "Utilities",
+      "shop_version": "v1.1.0",
+      "shop_url": "https://oscwii.org/library/app/tikdumper",
+      "slug": "tikdumper",
+      "notes": "Dump tickets (.tik) from your Wii"
+    },
+    {
+      "name": "Tile world",
+      "category": "Games",
+      "shop_version": "v1.4",
+      "shop_url": "https://oscwii.org/library/app/tworld-wii",
+      "slug": "tworld-wii",
+      "notes": "Chip's Challenge clone"
+    },
+    {
+      "name": "TinyLoad",
+      "category": "Utilities",
+      "shop_version": "v0.2",
+      "shop_url": "https://oscwii.org/library/app/TinyLoad",
+      "slug": "TinyLoad",
+      "notes": "Region-free loader"
+    },
+    {
+      "name": "TONG!",
+      "category": "Games",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/tong",
+      "slug": "tong",
+      "notes": "Tetris meets Pong"
+    },
+    {
+      "name": "Trogdor: Reburninated",
+      "category": "Games",
+      "shop_version": "v2.4",
+      "shop_url": "https://oscwii.org/library/app/Trogdor-RB",
+      "slug": "Trogdor-RB",
+      "notes": "Burninate the countryside!"
+    },
+    {
+      "name": "TrojanWii",
+      "category": "Emulators",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/TrojanWii",
+      "slug": "TrojanWii",
+      "notes": "Trojan LCD Simulator for Wii"
+    },
+    {
+      "name": "TwitchWii",
+      "category": "Media",
+      "shop_version": "v1.8.2",
+      "shop_url": "https://oscwii.org/library/app/TwitchWii",
+      "slug": "TwitchWii",
+      "notes": "Unofficial Twitch client for the Wii (requires IOS58)"
+    },
+    {
+      "name": "UAE Wii",
+      "category": "Emulators",
+      "shop_version": "v12",
+      "shop_url": "https://oscwii.org/library/app/uae",
+      "slug": "uae",
+      "notes": "Amiga emulator"
+    },
+    {
+      "name": "USB Loader GX",
+      "category": "Utilities",
+      "shop_version": "v4.0 r1283",
+      "shop_url": "https://oscwii.org/library/app/usbloader_gx",
+      "slug": "usbloader_gx",
+      "notes": "Load games from a USB or SD card"
+    },
+    {
+      "name": "V-Unlock",
+      "category": "Utilities",
+      "shop_version": "v0.5",
+      "shop_url": "https://oscwii.org/library/app/V-Unlock",
+      "slug": "V-Unlock",
+      "notes": "MKW-Unlocker"
+    },
+    {
+      "name": "VBA GX Channel Installer",
+      "category": "Emulators",
+      "shop_version": "v1.3",
+      "shop_url": "https://oscwii.org/library/app/vbagx-channel-installer",
+      "slug": "vbagx-channel-installer",
+      "notes": "VBA GX Channel Installer"
+    },
+    {
+      "name": "VBoy Color GX",
+      "category": "Emulators",
+      "shop_version": "v2.1.0",
+      "shop_url": "https://oscwii.org/library/app/vbcgx",
+      "slug": "vbcgx",
+      "notes": "Virtual Boy emulator, in color!"
+    },
+    {
+      "name": "VectrexWii",
+      "category": "Emulators",
+      "shop_version": "v0.8",
+      "shop_url": "https://oscwii.org/library/app/vecxwii",
+      "slug": "vecxwii",
+      "notes": "Vectrex Emulator"
+    },
+    {
+      "name": "Video mode explorer",
+      "category": "Utilities",
+      "shop_version": "v0.1",
+      "shop_url": "https://oscwii.org/library/app/wii-screen",
+      "slug": "wii-screen",
+      "notes": "Video mode explorer"
+    },
+    {
+      "name": "Visual Boy Advance GX",
+      "category": "Emulators",
+      "shop_version": "v3.0.7",
+      "shop_url": "https://oscwii.org/library/app/vbagx",
+      "slug": "vbagx",
+      "notes": "GBA/GBC/GB Emulator"
+    },
+    {
+      "name": "Visual Controller Test",
+      "category": "Utilities",
+      "shop_version": "v1.2",
+      "shop_url": "https://oscwii.org/library/app/VC_Test",
+      "slug": "VC_Test",
+      "notes": "Test all your controllers"
+    },
+    {
+      "name": "VVVV4K",
+      "category": "Games",
+      "shop_version": "v0.7",
+      "shop_url": "https://oscwii.org/library/app/vvvv4k",
+      "slug": "vvvv4k",
+      "notes": "VVVV4K"
+    },
+    {
+      "name": "VVVVVV",
+      "category": "Games",
+      "shop_version": "vv2.4.1",
+      "shop_url": "https://oscwii.org/library/app/VVVVVV",
+      "slug": "VVVVVV",
+      "notes": "Platforms, teleportation, gravity!"
+    },
+    {
+      "name": "WakeMiiUp",
+      "category": "Utilities",
+      "shop_version": "v0.6beta",
+      "shop_url": "https://oscwii.org/library/app/WakeMiiUp",
+      "slug": "WakeMiiUp",
+      "notes": "Wakes you using Drive Light"
+    },
+    {
+      "name": "wcalc",
+      "category": "Utilities",
+      "shop_version": "vv1.1",
+      "shop_url": "https://oscwii.org/library/app/wcalc",
+      "slug": "wcalc",
+      "notes": "calculator for the wii."
+    },
+    {
+      "name": "Wii Batak",
+      "category": "Games",
+      "shop_version": "v0.1.1",
+      "shop_url": "https://oscwii.org/library/app/wiibatak",
+      "slug": "wiibatak",
+      "notes": "Single-player Batak"
+    },
+    {
+      "name": "Wii Colors",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/wii-colors",
+      "slug": "wii-colors",
+      "notes": "A App To Show Colors"
+    },
+    {
+      "name": "Wii Donut",
+      "category": "Demos",
+      "shop_version": "v1.0.0",
+      "shop_url": "https://oscwii.org/library/app/WiiDonut",
+      "slug": "WiiDonut",
+      "notes": "A spinning donut for your Wii!"
+    },
+    {
+      "name": "Wii DS ROM Sender",
+      "category": "Utilities",
+      "shop_version": "vv3.3",
+      "shop_url": "https://oscwii.org/library/app/wii-ds-rom-sender",
+      "slug": "wii-ds-rom-sender",
+      "notes": "Send NDS ROMs to a DS using DLP."
+    },
+    {
+      "name": "Wii Mod Lite",
+      "category": "Utilities",
+      "shop_version": "vv1.7",
+      "shop_url": "https://oscwii.org/library/app/WiiModLite",
+      "slug": "WiiModLite",
+      "notes": "Wii Mod Lite(vWii)"
+    },
+    {
+      "name": "Wii Network Config Editor",
+      "category": "Utilities",
+      "shop_version": "v1.4",
+      "shop_url": "https://oscwii.org/library/app/WNCE",
+      "slug": "WNCE",
+      "notes": "Network Settings Editor"
+    },
+    {
+      "name": "Wii Quizz",
+      "category": "Games",
+      "shop_version": "v2.1.5",
+      "shop_url": "https://oscwii.org/library/app/WiiQuizz",
+      "slug": "WiiQuizz",
+      "notes": "Quiz games delirious !"
+    },
+    {
+      "name": "Wii Shop Ticket Restorer",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/WiiShopTicketRestorer",
+      "slug": "WiiShopTicketRestorer",
+      "notes": "This application lets you get back the tickets of your purchased games from the Wii Shop Channel in case you lost them or overwrote them."
+    },
+    {
+      "name": "Wii Sports Resort Patcher",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/WSR-Patcher",
+      "slug": "WSR-Patcher",
+      "notes": "Patches Wii Sports Resort to allow for downloading CMOC Miis without cIOS"
+    },
+    {
+      "name": "Wii Trouble",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/wiitrouble",
+      "slug": "wiitrouble",
+      "notes": "Basic multiplayer tank game"
+    },
+    {
+      "name": "Wii Web Server",
+      "category": "Utilities",
+      "shop_version": "valpha v1.3",
+      "shop_url": "https://oscwii.org/library/app/wiiwebserver",
+      "slug": "wiiwebserver",
+      "notes": "Serves web-pages"
+    },
+    {
+      "name": "Wii-Tac-Toe",
+      "category": "Games",
+      "shop_version": "v1.1.0",
+      "shop_url": "https://oscwii.org/library/app/Wii-Tac-Toe",
+      "slug": "Wii-Tac-Toe",
+      "notes": "Tic-Tac-Toe game"
+    },
+    {
+      "name": "Wii-Themer",
+      "category": "Utilities",
+      "shop_version": "v2.0.1",
+      "shop_url": "https://oscwii.org/library/app/Wii-Themer",
+      "slug": "Wii-Themer",
+      "notes": "No description provided."
+    },
+    {
+      "name": "Wii2600",
+      "category": "Emulators",
+      "shop_version": "v0.2",
+      "shop_url": "https://oscwii.org/library/app/wii2600",
+      "slug": "wii2600",
+      "notes": "Atari 2600 Emulator"
+    },
+    {
+      "name": "Wii64 | glN64 GFX",
+      "category": "Emulators",
+      "shop_version": "v1.5.0",
+      "shop_url": "https://oscwii.org/library/app/wii64",
+      "slug": "wii64",
+      "notes": "N64 Emulator for Wii"
+    },
+    {
+      "name": "Wii7800",
+      "category": "Emulators",
+      "shop_version": "v0.5",
+      "shop_url": "https://oscwii.org/library/app/wii7800",
+      "slug": "wii7800",
+      "notes": "Atari 7800 Emulator"
+    },
+    {
+      "name": "WiiApple",
+      "category": "Emulators",
+      "shop_version": "v0.0.7",
+      "shop_url": "https://oscwii.org/library/app/wiiapple",
+      "slug": "wiiapple",
+      "notes": "Apple IIe Emulator for Wii"
+    },
+    {
+      "name": "WiiBrowser",
+      "category": "Utilities",
+      "shop_version": "vrev132",
+      "shop_url": "https://oscwii.org/library/app/wiibrowser",
+      "slug": "wiibrowser",
+      "notes": "A Web browser for the Wii"
+    },
+    {
+      "name": "WiiCam",
+      "category": "Utilities",
+      "shop_version": "v1.0.0-beta",
+      "shop_url": "https://oscwii.org/library/app/wiicam",
+      "slug": "wiicam",
+      "notes": "USB Camera Application"
+    },
+    {
+      "name": "WiiColEm",
+      "category": "Emulators",
+      "shop_version": "v0.3",
+      "shop_url": "https://oscwii.org/library/app/wiicolem",
+      "slug": "wiicolem",
+      "notes": "ColecoVision Emulator"
+    },
+    {
+      "name": "WiiEarth",
+      "category": "Utilities",
+      "shop_version": "v2.3",
+      "shop_url": "https://oscwii.org/library/app/WiiEarth",
+      "slug": "WiiEarth",
+      "notes": "Browse the world"
+    },
+    {
+      "name": "WiiEAS",
+      "category": "Utilities",
+      "shop_version": "v1.0.2",
+      "shop_url": "https://oscwii.org/library/app/WiiEAS",
+      "slug": "WiiEAS",
+      "notes": "Live EAS alerts from the United States"
+    },
+    {
+      "name": "Wiiengine",
+      "category": "Emulators",
+      "shop_version": "v1.5BB",
+      "shop_url": "https://oscwii.org/library/app/wiiengine",
+      "slug": "wiiengine",
+      "notes": "PCengine Emulator"
+    },
+    {
+      "name": "WiiFin",
+      "category": "Media",
+      "shop_version": "v1.1.0",
+      "shop_url": "https://oscwii.org/library/app/WiiFin",
+      "slug": "WiiFin",
+      "notes": "Jellyfin client for Nintendo Wii"
+    },
+    {
+      "name": "WiiFlow Channel Installer",
+      "category": "Utilities",
+      "shop_version": "v1.1",
+      "shop_url": "https://oscwii.org/library/app/wiiflow_channel_installer",
+      "slug": "wiiflow_channel_installer",
+      "notes": "Installs the WiiFlow Forwarders"
+    },
+    {
+      "name": "WiiFlow Start Configurator",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/wiiflow_start_configurator",
+      "slug": "wiiflow_start_configurator",
+      "notes": null
+    },
+    {
+      "name": "WiiFlow WFL",
+      "category": "Utilities",
+      "shop_version": "v5.6.2",
+      "shop_url": "https://oscwii.org/library/app/wiiflow",
+      "slug": "wiiflow",
+      "notes": "USB Loader app"
+    },
+    {
+      "name": "WiiFractals",
+      "category": "Demos",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/WiiFractals",
+      "slug": "WiiFractals",
+      "notes": "Fractal Generator!"
+    },
+    {
+      "name": "WiiHandy",
+      "category": "Emulators",
+      "shop_version": "v0.4",
+      "shop_url": "https://oscwii.org/library/app/wiihandysdl",
+      "slug": "wiihandysdl",
+      "notes": "Atari Lynx Emulator"
+    },
+    {
+      "name": "WiiLauncher",
+      "category": "Utilities",
+      "shop_version": "v0.2",
+      "shop_url": "https://oscwii.org/library/app/WiiLauncher",
+      "slug": "WiiLauncher",
+      "notes": "WiiLauncher"
+    },
+    {
+      "name": "WiiLink Account Linker",
+      "category": "Utilities",
+      "shop_version": "vv2.2.0",
+      "shop_url": "https://oscwii.org/library/app/wiilink-account-linker",
+      "slug": "wiilink-account-linker",
+      "notes": "Links your Wii to your WiiLink Account!"
+    },
+    {
+      "name": "WiiLink File Clearer",
+      "category": "Utilities",
+      "shop_version": "v1.0.0",
+      "shop_url": "https://oscwii.org/library/app/WiiLink-File-Clearer",
+      "slug": "WiiLink-File-Clearer",
+      "notes": "Clear WiiConnect24 files!"
+    },
+    {
+      "name": "WiiLink Mail Patcher",
+      "category": "Utilities",
+      "shop_version": "v2.2.2",
+      "shop_url": "https://oscwii.org/library/app/Mail-Patcher",
+      "slug": "Mail-Patcher",
+      "notes": "Patches Wii Mail to WiiLink's domain"
+    },
+    {
+      "name": "WiiLink WFC Patcher",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/WiiLink-WFC-Patcher",
+      "slug": "WiiLink-WFC-Patcher",
+      "notes": "Revive WFC for disc-based games"
+    },
+    {
+      "name": "WiiMC",
+      "category": "Media",
+      "shop_version": "v1.3.4",
+      "shop_url": "https://oscwii.org/library/app/wiimc",
+      "slug": "wiimc",
+      "notes": "Wii Media Player"
+    },
+    {
+      "name": "WiiMC Channel Installer",
+      "category": "Media",
+      "shop_version": "v2.0",
+      "shop_url": "https://oscwii.org/library/app/wiimc-channel-installer",
+      "slug": "wiimc-channel-installer",
+      "notes": "WiiMC Channel Installer"
+    },
+    {
+      "name": "WiiMC-SS",
+      "category": "Media",
+      "shop_version": "v3.0.0",
+      "shop_url": "https://oscwii.org/library/app/WiiMC-SS",
+      "slug": "WiiMC-SS",
+      "notes": "Wii Media Player"
+    },
+    {
+      "name": "WiiMedic",
+      "category": "Utilities",
+      "shop_version": "v1.3.2",
+      "shop_url": "https://oscwii.org/library/app/WiiMedic",
+      "slug": "WiiMedic",
+      "notes": "System Diagnostic & Health Monitor"
+    },
+    {
+      "name": "WiiMednafen",
+      "category": "Emulators",
+      "shop_version": "v0.2-pre",
+      "shop_url": "https://oscwii.org/library/app/wiimednafen",
+      "slug": "wiimednafen",
+      "notes": "Mednafen Emulator"
+    },
+    {
+      "name": "Wiimmfi Patcher",
+      "category": "Utilities",
+      "shop_version": "vv0.7.5",
+      "shop_url": "https://oscwii.org/library/app/wiimmfipatcher",
+      "slug": "wiimmfipatcher",
+      "notes": "Play Wii games online via Wiimmfi!"
+    },
+    {
+      "name": "WiiNFO",
+      "category": "Utilities",
+      "shop_version": "v0.11",
+      "shop_url": "https://oscwii.org/library/app/wiinfo",
+      "slug": "wiinfo",
+      "notes": "WiiNFO"
+    },
+    {
+      "name": "WiiPhysics",
+      "category": "Games",
+      "shop_version": "v2.2.0b",
+      "shop_url": "https://oscwii.org/library/app/WiiPhysics",
+      "slug": "WiiPhysics",
+      "notes": "Physics for the Wii!"
+    },
+    {
+      "name": "WiiRadio",
+      "category": "Media",
+      "shop_version": "v0.7",
+      "shop_url": "https://oscwii.org/library/app/radiow",
+      "slug": "radiow",
+      "notes": "Internet Radio For Wii"
+    },
+    {
+      "name": "Wiirdle",
+      "category": "Games",
+      "shop_version": "v1.0.0",
+      "shop_url": "https://oscwii.org/library/app/wiirdle",
+      "slug": "wiirdle",
+      "notes": "Wordle clone for the Wii"
+    },
+    {
+      "name": "WiiReaction",
+      "category": "Games",
+      "shop_version": "vv0.2.0",
+      "shop_url": "https://oscwii.org/library/app/wiireaction",
+      "slug": "wiireaction",
+      "notes": "A reaction test game"
+    },
+    {
+      "name": "wiiRPS",
+      "category": "Games",
+      "shop_version": "vv1.1",
+      "shop_url": "https://oscwii.org/library/app/wiirps",
+      "slug": "wiirps",
+      "notes": "A port of rock, paper, scissors for the wii."
+    },
+    {
+      "name": "WiiRremote",
+      "category": "Utilities",
+      "shop_version": "vv0.5",
+      "shop_url": "https://oscwii.org/library/app/WiiRremote",
+      "slug": "WiiRremote",
+      "notes": "Use your Wii as an IR blaster!"
+    },
+    {
+      "name": "WiiShell",
+      "category": "Utilities",
+      "shop_version": "v20080702",
+      "shop_url": "https://oscwii.org/library/app/wiishell",
+      "slug": "wiishell",
+      "notes": "Browse files on SD card"
+    },
+    {
+      "name": "WiiSPACE",
+      "category": "Games",
+      "shop_version": "v1.2a",
+      "shop_url": "https://oscwii.org/library/app/WiiSPACE",
+      "slug": "WiiSPACE",
+      "notes": "Shoot-'em-up in space"
+    },
+    {
+      "name": "Wiistation",
+      "category": "Emulators",
+      "shop_version": "v3.2",
+      "shop_url": "https://oscwii.org/library/app/WiiStation",
+      "slug": "WiiStation",
+      "notes": "PSX Emulator for Wii"
+    },
+    {
+      "name": "WiiSX",
+      "category": "Emulators",
+      "shop_version": "vBeta 4.2.2",
+      "shop_url": "https://oscwii.org/library/app/wiiSX",
+      "slug": "wiiSX",
+      "notes": "PSX Emulator for Wii"
+    },
+    {
+      "name": "WiiSXR",
+      "category": "Emulators",
+      "shop_version": "vBeta 2.3",
+      "shop_url": "https://oscwii.org/library/app/wiiSXR",
+      "slug": "wiiSXR",
+      "notes": "PSX Emulator for Wii"
+    },
+    {
+      "name": "WiiSXRX",
+      "category": "Emulators",
+      "shop_version": "v3.3 Beta",
+      "shop_url": "https://oscwii.org/library/app/WiiSXRX",
+      "slug": "WiiSXRX",
+      "notes": "PSX Emulator for Wii (-FS build)"
+    },
+    {
+      "name": "WiiSystemMenuPlayer",
+      "category": "Utilities",
+      "shop_version": "vv0.1",
+      "shop_url": "https://oscwii.org/library/app/wsmplayer",
+      "slug": "wsmplayer",
+      "notes": "Wii System Menu Player"
+    },
+    {
+      "name": "WIIT",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/WIIT_WiiInputTester",
+      "slug": "WIIT_WiiInputTester",
+      "notes": "Wii's Input Tester."
+    },
+    {
+      "name": "Wiituka",
+      "category": "Emulators",
+      "shop_version": "v0.98.8",
+      "shop_url": "https://oscwii.org/library/app/wiituka",
+      "slug": "wiituka",
+      "notes": "Amstrad CPC Emulator"
+    },
+    {
+      "name": "WiiUnShoplifter",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/WiiUnShoplifter",
+      "slug": "WiiUnShoplifter",
+      "notes": "No more shoplifting"
+    },
+    {
+      "name": "WiiVNC",
+      "category": "Utilities",
+      "shop_version": "v1.3",
+      "shop_url": "https://oscwii.org/library/app/WiiVNC",
+      "slug": "WiiVNC",
+      "notes": "Control your computer"
+    },
+    {
+      "name": "WiiWhiteboard",
+      "category": "Utilities",
+      "shop_version": "v0.2b",
+      "shop_url": "https://oscwii.org/library/app/wiiwhiteboard",
+      "slug": "wiiwhiteboard",
+      "notes": "Interactive Whiteboard"
+    },
+    {
+      "name": "WiiX-Ball",
+      "category": "Games",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/WiiX-Ball",
+      "slug": "WiiX-Ball",
+      "notes": "Breakout for the Wii"
+    },
+    {
+      "name": "WiiXL",
+      "category": "Emulators",
+      "shop_version": "v0.1",
+      "shop_url": "https://oscwii.org/library/app/wiixl",
+      "slug": "wiixl",
+      "notes": "Atari 800/XL/XE/5200"
+    },
+    {
+      "name": "WiiXplorer",
+      "category": "Utilities",
+      "shop_version": "vr259",
+      "shop_url": "https://oscwii.org/library/app/wiixplorer",
+      "slug": "wiixplorer",
+      "notes": "Wii File Browser"
+    },
+    {
+      "name": "WiiXplorer SS",
+      "category": "Utilities",
+      "shop_version": "v260",
+      "shop_url": "https://oscwii.org/library/app/wiixplorer-ss",
+      "slug": "wiixplorer-ss",
+      "notes": "Wii File Browser"
+    },
+    {
+      "name": "WNPV",
+      "category": "Utilities",
+      "shop_version": "v1.6.1",
+      "shop_url": "https://oscwii.org/library/app/WNPV",
+      "slug": "WNPV",
+      "notes": "Network Profiles Viewer!"
+    },
+    {
+      "name": "WoxelCraft",
+      "category": "Games",
+      "shop_version": "v0.0.7",
+      "shop_url": "https://oscwii.org/library/app/WoxelCraft",
+      "slug": "WoxelCraft",
+      "notes": "3D Voxel Engine and Minecraft clone"
+    },
+    {
+      "name": "Xyzzy",
+      "category": "Utilities",
+      "shop_version": "v1.3.2",
+      "shop_url": "https://oscwii.org/library/app/xyzzy-mod",
+      "slug": "xyzzy-mod",
+      "notes": "Extract your Wii console keys!"
+    },
+    {
+      "name": "Yabause",
+      "category": "Emulators",
+      "shop_version": "vr2926 beta26",
+      "shop_url": "https://oscwii.org/library/app/yabause",
+      "slug": "yabause",
+      "notes": "Sega Saturn Emulator"
+    },
+    {
+      "name": "YahtzWii",
+      "category": "Games",
+      "shop_version": "v3.11",
+      "shop_url": "https://oscwii.org/library/app/YahtzWii",
+      "slug": "YahtzWii",
+      "notes": "Yahtzee for the Wii"
+    },
+    {
+      "name": "YAWM ModMii Edition",
+      "category": "Utilities",
+      "shop_version": "v1.0.1",
+      "shop_url": "https://oscwii.org/library/app/yawmME",
+      "slug": "yawmME",
+      "notes": "Manage WADs and Launch Apps"
+    },
+    {
+      "name": "Yet Another BlueDump MOD",
+      "category": "Utilities",
+      "shop_version": "vv1.86",
+      "shop_url": "https://oscwii.org/library/app/Yet-Another-BlueDump-Mod",
+      "slug": "Yet-Another-BlueDump-Mod",
+      "notes": "Title and save manager"
+    },
+    {
+      "name": "Yu-Gi-Oh! Duel Transer Data Tool",
+      "category": "Utilities",
+      "shop_version": "v1.0",
+      "shop_url": "https://oscwii.org/library/app/YGO-DT_DLC_Tool",
+      "slug": "YGO-DT_DLC_Tool",
+      "notes": "Yu-Gi-Oh! DLC Tool"
+    }
+  ]
+}

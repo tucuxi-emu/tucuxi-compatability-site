@@ -24,11 +24,14 @@ or `custom.scss`, then render again.
 - `host-vm.qmd` — host VM results
 - `untested.qmd` — the generated untested catalogue
 - `contributing.qmd` — how to report a result
+- `api.qmd` — documentation for the static JSON API
 - `custom.scss` — small theme adjustments on top of `cosmo`
 - `assets/` — logo and images
 - `tools/osc.py` — shared Open Shop Channel helpers
 - `tools/osc_sync.py` — fills the Shop column of the result tables
 - `tools/osc_catalog.py` — builds the untested catalogue
+- `tools/api_json.py` — builds the static JSON API (`api/*.json`)
+- `api/` — the JSON API, copied to `docs/api/` on render
 
 ## Open Shop Channel
 
@@ -49,3 +52,11 @@ so it leaves out vWii-only and Wii Mini-only apps. `osc_sync.py` matches rows in
 `compatibility.qmd` and `host-vm.qmd` to apps by name, with one alias for the 240p
 Test Suite. Both scripts need network access; rendering the site does not,
 because the generated values are committed.
+
+## JSON API
+
+`python3 tools/api_json.py` turns the tables into static JSON under `api/`
+(`compatibility.json`, `host-vm.json`, `untested.json`, plus an `index.json`
+manifest). Run it after changing a table, before `quarto render`, so the files
+are copied to `docs/api/` for GitHub Pages. `--check` exits 1 if the entries are
+stale. The tables remain the source of truth.
