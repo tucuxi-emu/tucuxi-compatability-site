@@ -8,12 +8,13 @@ toc: false
 [Tucuxi](https://www.tucuxi-emu.app) is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build.
 
 ::: {.callout-note}
-## Preview 0.4.0
+## Preview 0.4.1
 
-Sixteen of the twenty homebrew programs below are usable on a retail Wii U, most of them with sound. Programs run several times faster than in 0.3.0, and the pointer, tilt and Nunchuk work. Commercial Wii games do not run.
+Tucuxi's menu reads this list, so the labels you see on the console are the ones below. 0.4.1 adds a graphical menu, and Aroma's plugin menu and screenshots now work in it. The program results are unchanged from 0.4.0: sixteen of the twenty are usable, most with sound. Commercial Wii games do not run.
 
-[Download 0.4.0](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.4.0){.btn .btn-primary .btn-sm}
+[Download 0.4.1](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.4.1){.btn .btn-primary .btn-sm}
 [Browse the list](compatibility.qmd){.btn .btn-outline-secondary .btn-sm}
+[JSON API](api.qmd){.btn .btn-outline-secondary .btn-sm}
 :::
 
 ::: {.callout-important #targets}
