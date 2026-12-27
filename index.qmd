@@ -22,12 +22,12 @@ Tucuxi's menu reads this list, so the labels you see on the console are the ones
 
 What is being worked on right now:
 
-- **Graphics** — the 0.5.0 focus. Culling, lighting, mipmaps, fog and the rest of the GX features are still missing, so some 3D programs draw incorrectly. Neverball, SuperTux Wii and ClassiCube are the three it is measured against.
+- **Graphics** — the 0.5.0 focus, and moving. On `main`, 11 of the 20 features on the graphics list are done, including culling, lighting, mipmaps and scissor. Still missing: fog, logic operations, indirect and depth textures, and reading the framebuffer from a program. None of that is in a release yet, so the results below are unchanged, and some 3D programs still draw incorrectly. Neverball, SuperTux Wii and ClassiCube are the three 0.5.0 is measured against.
 - **Speed** — most programs run at a quarter to three quarters of a real Wii's speed, and a few at less than a tenth. There is no speed release: the slow spots are fixed alongside the code they live in.
 - **Compatibility** — sixteen of the twenty listed programs are usable. The remaining four have not been rated, and more homebrew is being tried all the time; each one gets its [row](compatibility.qmd) when someone tests it.
 - **Games** — no commercial Wii game runs on the console. Installed titles run only on the host VM. Retail software starts after 0.5.0 and runs up to 1.0.0.
 
-*Updated 2026-12-26.*
+*Updated 2026-12-27.*
 :::
 
 ## Status labels {#status}

@@ -8,7 +8,7 @@ Results from a retail console running Aroma. This is the list that counts for co
 | Software | Type | Region | Status | Build | Speed | Shop | Notes |
 |:--|:--|:--|:--|:--|--:|:--|:--|
 | LibreShop | Homebrew | — | Runs | 0.4.0 | — | [v0.3](https://oscwii.org/library/app/libreshop) | The build bundled with 0.4.0 is 0.2. It browses the Open Shop Channel, downloads and installs apps to the emulated SD card, and installed apps appear in Tucuxi's menu. LibreShop 0.3, which the shop now serves, fails at "Network configuration failed" — keep 0.2. |
-| OpenHCL | Homebrew | — | Runs | 0.4.0 | 96% | [v2023.09.08](https://oscwii.org/library/app/OpenHCL) | Plays well, with sound. A full game with data files and saves, measured over seven minutes. |
+| OpenHCL | Homebrew | — | Runs | 0.4.0 | 93% | [v2023.09.08](https://oscwii.org/library/app/OpenHCL) | Plays well, with sound. A full game with data files and saves, measured over seven minutes. |
 | Tetwiis | Homebrew | — | Runs | 0.4.0 | 72% | [v1.1](https://oscwii.org/library/app/tetwiis) | Plays, with music. It used to hang waiting for its music to stop. |
 | SnakeWii | Homebrew | — | Runs | 0.4.0 | 70% | [v1.8.5](https://oscwii.org/library/app/SnakeWii) | Plays and saves. Some sound is skipped. It did not start before 0.4.0. |
 | GRRLIB Examples | Homebrew | — | Runs | 0.4.0 | 61% | [v0.1.2](https://oscwii.org/library/app/GRRLIB_Examples_Collection) | Usable. Nineteen small 2D and 3D cases from a common library. |
