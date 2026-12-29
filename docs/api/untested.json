@@ -2,9 +2,9 @@
   "schema": 1,
   "list": "untested",
   "title": "Untested",
-  "generated_at": "2026-12-27T21:55:24Z",
+  "generated_at": "2026-12-29T01:52:40Z",
   "source": "untested.qmd",
-  "count": 297,
+  "count": 278,
   "entries": [
     {
       "name": "3D Pinball Space Cadet",
@@ -85,14 +85,6 @@
       "shop_url": "https://oscwii.org/library/app/ART_S55",
       "slug": "ART_S55",
       "notes": "Studio 55 Art (ART_S55)"
-    },
-    {
-      "name": "ASCII Odyssey",
-      "category": "Demos",
-      "shop_version": "v1.1.0",
-      "shop_url": "https://oscwii.org/library/app/asciiodyssey",
-      "slug": "asciiodyssey",
-      "notes": "Generative music and ASCII visuals"
     },
     {
       "name": "Aurorachat",
@@ -197,14 +189,6 @@
       "shop_url": "https://oscwii.org/library/app/BootMiiConfigurationEditor",
       "slug": "BootMiiConfigurationEditor",
       "notes": "Edit bootmii settings"
-    },
-    {
-      "name": "BounceWii",
-      "category": "Media",
-      "shop_version": "v1.0.0",
-      "shop_url": "https://oscwii.org/library/app/BounceWii",
-      "slug": "BounceWii",
-      "notes": "Bouncing logo screensaver"
     },
     {
       "name": "brainslug",
@@ -317,14 +301,6 @@
       "shop_url": "https://oscwii.org/library/app/CityDemo",
       "slug": "CityDemo",
       "notes": "Demo of a cityscape"
-    },
-    {
-      "name": "ClassiCube",
-      "category": "Games",
-      "shop_version": "v1.3.9",
-      "shop_url": "https://oscwii.org/library/app/ClassiCube",
-      "slug": "ClassiCube",
-      "notes": "Play ClassiCube"
     },
     {
       "name": "CleanRip",
@@ -495,14 +471,6 @@
       "notes": "FCE Ultra GX Channel Installer"
     },
     {
-      "name": "FCE Ultra RX",
-      "category": "Emulators",
-      "shop_version": "v1.7.0",
-      "shop_url": "https://oscwii.org/library/app/FCEURX",
-      "slug": "FCEURX",
-      "notes": "Nintendo Emulator"
-    },
-    {
       "name": "FCE Ultra TX",
       "category": "Emulators",
       "shop_version": "v1.1.7",
@@ -647,14 +615,6 @@
       "notes": "A tool to backup, install, and convert Miis."
     },
     {
-      "name": "GRRLIB Examples Collection",
-      "category": "Demos",
-      "shop_version": "v0.1.2",
-      "shop_url": "https://oscwii.org/library/app/GRRLIB_Examples_Collection",
-      "slug": "GRRLIB_Examples_Collection",
-      "notes": "A colletion of the examples bundled with GRRLIB."
-    },
-    {
       "name": "GxGeo",
       "category": "Emulators",
       "shop_version": "v20101119",
@@ -693,14 +653,6 @@
       "shop_url": "https://oscwii.org/library/app/helium",
       "slug": "helium",
       "notes": "3d platformer"
-    },
-    {
-      "name": "Hexaswiiper",
-      "category": "Games",
-      "shop_version": "vv1.0.1",
-      "shop_url": "https://oscwii.org/library/app/hexaswiiper",
-      "slug": "hexaswiiper",
-      "notes": "An hexagonal version of the game minesweeper"
     },
     {
       "name": "Homebrew Browser",
@@ -967,14 +919,6 @@
       "notes": "Play online throw Local!"
     },
     {
-      "name": "Neverball",
-      "category": "Games",
-      "shop_version": "v1.6.0+git20180603",
-      "shop_url": "https://oscwii.org/library/app/neverball",
-      "slug": "neverball",
-      "notes": "3D floor-tilting game"
-    },
-    {
       "name": "Newo Asteroids",
       "category": "Games",
       "shop_version": "v3.1",
@@ -1141,14 +1085,6 @@
       "shop_url": "https://oscwii.org/library/app/net_enabler",
       "slug": "net_enabler",
       "notes": "Enable network connections"
-    },
-    {
-      "name": "OpenHCL",
-      "category": "Games",
-      "shop_version": "v2023.09.08",
-      "shop_url": "https://oscwii.org/library/app/OpenHCL",
-      "slug": "OpenHCL",
-      "notes": "Hydra Castle Labyrinth"
     },
     {
       "name": "OpenTTD",
@@ -1447,14 +1383,6 @@
       "notes": null
     },
     {
-      "name": "SnakeWii",
-      "category": "Games",
-      "shop_version": "v1.8.5",
-      "shop_url": "https://oscwii.org/library/app/SnakeWii",
-      "slug": "SnakeWii",
-      "notes": "Just the classic snake game!"
-    },
-    {
       "name": "Snes9x GX",
       "category": "Emulators",
       "shop_version": "v5.0.7",
@@ -1575,14 +1503,6 @@
       "notes": "Music-Rhythm Game"
     },
     {
-      "name": "SuperTux Wii",
-      "category": "Games",
-      "shop_version": "v0.1.4-wii-d.08",
-      "shop_url": "https://oscwii.org/library/app/supertux",
-      "slug": "supertux",
-      "notes": "Port of SuperTux Milestone 1"
-    },
-    {
       "name": "Syobon Action",
       "category": "Games",
       "shop_version": "v1.0",
@@ -1623,36 +1543,12 @@
       "notes": "(Re)install missing system titles"
     },
     {
-      "name": "Terri-Fried",
-      "category": "Games",
-      "shop_version": "v1.0",
-      "shop_url": "https://oscwii.org/library/app/Terri-Fried",
-      "slug": "Terri-Fried",
-      "notes": "A Ludum Dare 46 Game"
-    },
-    {
-      "name": "Tetwiis",
-      "category": "Games",
-      "shop_version": "v1.1",
-      "shop_url": "https://oscwii.org/library/app/tetwiis",
-      "slug": "tetwiis",
-      "notes": "Wii Tetris"
-    },
-    {
       "name": "TEXT ADVENTURE READER",
       "category": "Games",
       "shop_version": "v1.0",
       "shop_url": "https://oscwii.org/library/app/TXTAdvReader",
       "slug": "TXTAdvReader",
       "notes": "Create and play your own stories!"
-    },
-    {
-      "name": "Text-based Controller Test",
-      "category": "Utilities",
-      "shop_version": "vv1.3",
-      "shop_url": "https://oscwii.org/library/app/tbct",
-      "slug": "tbct",
-      "notes": "Simple app where you can test your controllers."
     },
     {
       "name": "tikdumper",
@@ -1831,14 +1727,6 @@
       "notes": "A App To Show Colors"
     },
     {
-      "name": "Wii Donut",
-      "category": "Demos",
-      "shop_version": "v1.0.0",
-      "shop_url": "https://oscwii.org/library/app/WiiDonut",
-      "slug": "WiiDonut",
-      "notes": "A spinning donut for your Wii!"
-    },
-    {
       "name": "Wii DS ROM Sender",
       "category": "Utilities",
       "shop_version": "vv3.3",
@@ -1901,14 +1789,6 @@
       "shop_url": "https://oscwii.org/library/app/wiiwebserver",
       "slug": "wiiwebserver",
       "notes": "Serves web-pages"
-    },
-    {
-      "name": "Wii-Tac-Toe",
-      "category": "Games",
-      "shop_version": "v1.1.0",
-      "shop_url": "https://oscwii.org/library/app/Wii-Tac-Toe",
-      "slug": "Wii-Tac-Toe",
-      "notes": "Tic-Tac-Toe game"
     },
     {
       "name": "Wii-Themer",
@@ -2029,14 +1909,6 @@
       "shop_url": "https://oscwii.org/library/app/wiiflow",
       "slug": "wiiflow",
       "notes": "USB Loader app"
-    },
-    {
-      "name": "WiiFractals",
-      "category": "Demos",
-      "shop_version": "v1.0",
-      "shop_url": "https://oscwii.org/library/app/WiiFractals",
-      "slug": "WiiFractals",
-      "notes": "Fractal Generator!"
     },
     {
       "name": "WiiHandy",
@@ -2295,22 +2167,6 @@
       "notes": "Breakout for the Wii"
     },
     {
-      "name": "WiiXL",
-      "category": "Emulators",
-      "shop_version": "v0.1",
-      "shop_url": "https://oscwii.org/library/app/wiixl",
-      "slug": "wiixl",
-      "notes": "Atari 800/XL/XE/5200"
-    },
-    {
-      "name": "WiiXplorer",
-      "category": "Utilities",
-      "shop_version": "vr259",
-      "shop_url": "https://oscwii.org/library/app/wiixplorer",
-      "slug": "wiixplorer",
-      "notes": "Wii File Browser"
-    },
-    {
       "name": "WiiXplorer SS",
       "category": "Utilities",
       "shop_version": "v260",
@@ -2349,14 +2205,6 @@
       "shop_url": "https://oscwii.org/library/app/yabause",
       "slug": "yabause",
       "notes": "Sega Saturn Emulator"
-    },
-    {
-      "name": "YahtzWii",
-      "category": "Games",
-      "shop_version": "v3.11",
-      "shop_url": "https://oscwii.org/library/app/YahtzWii",
-      "slug": "YahtzWii",
-      "notes": "Yahtzee for the Wii"
     },
     {
       "name": "YAWM ModMii Edition",
