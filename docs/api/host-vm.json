@@ -2,7 +2,7 @@
   "schema": 1,
   "list": "host-vm",
   "title": "Host VM",
-  "generated_at": "2026-12-27T21:55:24Z",
+  "generated_at": "2026-12-29T02:15:37Z",
   "source": "host-vm.qmd",
   "count": 2,
   "entries": [
@@ -15,7 +15,7 @@
       "shop_version": "v1.20",
       "shop_url": "https://oscwii.org/library/app/240pSuite",
       "slug": "240pSuite",
-      "notes": "Reaches its menu on the host VM in about 2×10⁸ instructions, with `WII_IDLE_SKIP=1` and `WII_SC_HALT=0`. Not yet run on a console, and the GX2 path has not been compared against a real picture."
+      "notes": "Reaches its menu on the host VM in about 2×10⁸ instructions, with `WII_IDLE_SKIP=1` and `WII_SC_HALT=0`."
     },
     {
       "name": "LibreShop",

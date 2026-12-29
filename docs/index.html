@@ -184,12 +184,12 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Preview 0.4.1
+<span class="screen-reader-only">Note</span>Preview 0.5.0
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Tucuxi’s menu reads this list, so the labels you see on the console are the ones below. 0.4.1 adds a graphical menu, and Aroma’s plugin menu and screenshots now work in it. The program results are unchanged from 0.4.0: sixteen of the twenty are usable, most with sound. Commercial Wii games do not run.</p>
-<p><a href="https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.4.1" class="btn btn-primary btn-sm">Download 0.4.1</a> <a href="./compatibility.html" class="btn btn-outline-secondary btn-sm">Browse the list</a> <a href="./api.html" class="btn btn-outline-secondary btn-sm">JSON API</a></p>
+<p>Tucuxi’s menu reads this list, so the labels you see on the console are the ones below. 0.5.0 draws much more of the Wii’s graphics, adds a file manager, and starts programs faster. SuperTux Wii is playable now, which makes seventeen of the twenty programs we test usable. Commercial Wii games do not run.</p>
+<p><a href="https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.5.0" class="btn btn-primary btn-sm">Download 0.5.0</a> <a href="./compatibility.html" class="btn btn-outline-secondary btn-sm">Browse the list</a> <a href="./api.html" class="btn btn-outline-secondary btn-sm">JSON API</a></p>
 </div>
 </div>
 <div id="targets" class="callout callout-style-default callout-important callout-titled">
@@ -204,12 +204,13 @@ ul.task-list li input[type="checkbox"] {
 <div class="callout-body-container callout-body">
 <p>What is being worked on right now:</p>
 <ul>
-<li><strong>Graphics</strong> — the 0.5.0 focus, and moving. On <code>main</code>, 11 of the 20 features on the graphics list are done, including culling, lighting, mipmaps and scissor. Still missing: fog, logic operations, indirect and depth textures, and reading the framebuffer from a program. None of that is in a release yet, so the results below are unchanged, and some 3D programs still draw incorrectly. Neverball, SuperTux Wii and ClassiCube are the three 0.5.0 is measured against.</li>
-<li><strong>Speed</strong> — most programs run at a quarter to three quarters of a real Wii’s speed, and a few at less than a tenth. There is no speed release: the slow spots are fixed alongside the code they live in.</li>
-<li><strong>Compatibility</strong> — sixteen of the twenty listed programs are usable. The remaining four have not been rated, and more homebrew is being tried all the time; each one gets its <a href="./compatibility.html">row</a> when someone tests it.</li>
-<li><strong>Games</strong> — no commercial Wii game runs on the console. Installed titles run only on the host VM. Retail software starts after 0.5.0 and runs up to 1.0.0.</li>
+<li><strong>SD card in older homebrew</strong> — some old programs, such as WiiXL, start but do not find their files. The cause is known and a fix is being tested.</li>
+<li><strong>Graphics</strong> — 16 of the 20 features on the graphics list are done in 0.5.0, and Neverball, SuperTux Wii and ClassiCube draw a correct picture. Still missing: indirect textures (water and heat haze), textures placed by lights, and two ways for a program to read the picture back.</li>
+<li><strong>Speed</strong> — it depends on the program: from over 90% of a real Wii’s speed to around a tenth in heavy 3D. There is no speed release: the slow spots are fixed alongside the code they live in.</li>
+<li><strong>Compatibility</strong> — seventeen of the twenty listed programs are usable. ClassiCube and Neverball are too slow to play, and FCE Ultra GX has not been tried. More homebrew is being tried all the time; each one gets its <a href="./compatibility.html">row</a> when someone tests it.</li>
+<li><strong>Games</strong> — no commercial Wii game runs on the console. Installed titles run only on the host VM. Retail software is the next big goal, over several releases up to 1.0.0.</li>
 </ul>
-<p><em>Updated 2026-12-27.</em></p>
+<p><em>Updated 2026-12-28.</em></p>
 </div>
 </div>
 <section id="status" class="level2">

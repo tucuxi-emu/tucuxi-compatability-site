@@ -24,7 +24,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | AnyGlobe Changer | Utilities | [v1.2](https://oscwii.org/library/app/AnyGlobe_Changer) | Changes your globe position for Wii games. |
 | AnyTitle Deleter MOD | Utilities | [v7.1](https://oscwii.org/library/app/AnyTitleDeleterMOD) | Delete any title |
 | ART_S55 | Media | [v1.2](https://oscwii.org/library/app/ART_S55) | Studio 55 Art (ART_S55) |
-| ASCII Odyssey | Demos | [v1.1.0](https://oscwii.org/library/app/asciiodyssey) | Generative music and ASCII visuals |
 | Aurorachat | Utilities | [v0.6](https://oscwii.org/library/app/aurorachat) | Cross-platform real-time chatting! |
 | Avuari | Games | [v2.00](https://oscwii.org/library/app/Avuari) | A simple shmup |
 | bagel | Demos | [v1.2.0](https://oscwii.org/library/app/bagel) | Displays a bagel |
@@ -38,7 +37,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | BlueMSX-Wii | Emulators | [vV1.0.3B](https://oscwii.org/library/app/bluemsx-wii) | BlueMSX port for Wii |
 | Bolt Thrower | Games | [vv0.71](https://oscwii.org/library/app/BoltThrower) | Bolt Thrower Game |
 | BootMii Config Editor | Utilities | [v2.7](https://oscwii.org/library/app/BootMiiConfigurationEditor) | Edit bootmii settings |
-| BounceWii | Media | [v1.0.0](https://oscwii.org/library/app/BounceWii) | Bouncing logo screensaver |
 | brainslug | Utilities | [vv0.01](https://oscwii.org/library/app/brainslug) | BrainSlug Patching Engine |
 | BrawlStats | Utilities | [v1.2.1](https://oscwii.org/library/app/brawlstats) | Stores your SSBB stats! |
 | ButtonBreakWii | Games | [vv1.3](https://oscwii.org/library/app/buttonbreakwii) | Button Break for Wii |
@@ -53,7 +51,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | chro.mono | Games | [v1.1.1-git3](https://oscwii.org/library/app/chromono) | Circle color puzzle game |
 | chro.mono 2 | Games | [v2.3.0](https://oscwii.org/library/app/chromono2) | A very circular puzzle game |
 | CityDemo | Demos | [v1.0](https://oscwii.org/library/app/CityDemo) | Demo of a cityscape |
-| ClassiCube | Games | [v1.3.9](https://oscwii.org/library/app/ClassiCube) | Play ClassiCube |
 | CleanRip | Utilities | [v2.4.1](https://oscwii.org/library/app/CleanRip) | Wii/GC Disc Ripper Tool |
 | Configurable USB Loader | Utilities | [v70 Mod r78.13](https://oscwii.org/library/app/usb-loader) | Play from USB drive |
 | Cookwii Clicker | Games | [v0.2.0](https://oscwii.org/library/app/CookwiiClicker) | The classic clicker game for the Wii |
@@ -75,7 +72,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | FBZX Wii | Emulators | [vv15](https://oscwii.org/library/app/fbzx-wii) | ZX Spectrum Emulator |
 | FCE Ultra GX | Emulators | [v4.0.6](https://oscwii.org/library/app/fceugx) | Nintendo Emulator |
 | FCE Ultra GX Channel Installer | Emulators | [v1.2](https://oscwii.org/library/app/fceugx-channel-installer) | FCE Ultra GX Channel Installer |
-| FCE Ultra RX | Emulators | [v1.7.0](https://oscwii.org/library/app/FCEURX) | Nintendo Emulator |
 | FCE Ultra TX | Emulators | [v1.1.7](https://oscwii.org/library/app/fceuxtx) | NES/Famicom Emulator |
 | Fire Emblem Transfer Tool | Utilities | [v1](https://oscwii.org/library/app/Fire_Emblem_Transfer_Tool) | Transfer data without a link cable |
 | FNaF 3 Wii | Games | [vBeta 1.1.0](https://oscwii.org/library/app/Fnaf3Wii) | A Five Nights at Freddy's 3 Demake for the Nintendo Wii! |
@@ -94,13 +90,11 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | GlowWii | Utilities | [v1.1](https://oscwii.org/library/app/GlowWii) | Make your Wii disc drive light glow. |
 | Gnuboy GX | Emulators | [v081214](https://oscwii.org/library/app/gnuboy) | Gameboy Color Emulator |
 | GrabMii | Utilities | [v2.1](https://oscwii.org/library/app/GrabMii) | A tool to backup, install, and convert Miis. |
-| GRRLIB Examples Collection | Demos | [v0.1.2](https://oscwii.org/library/app/GRRLIB_Examples_Collection) | A colletion of the examples bundled with GRRLIB. |
 | GxGeo | Emulators | [v20101119](https://oscwii.org/library/app/gxgeo) | Neo-Geo Emulator |
 | Harmonium | Games | [vv1 beta3](https://oscwii.org/library/app/Harmonium) | A musical doodling tool... with a twist! |
 | HatariWii | Emulators | [v0.0.5](https://oscwii.org/library/app/hatari) | Atari ST Emulator for Wii |
 | Helii | Games | [v0.2](https://oscwii.org/library/app/helii) | Pilot a helicopter! |
 | Helium Boy | Games | [v0.1.1](https://oscwii.org/library/app/helium) | 3d platformer |
-| Hexaswiiper | Games | [vv1.0.1](https://oscwii.org/library/app/hexaswiiper) | An hexagonal version of the game minesweeper |
 | Homebrew Browser | Utilities | [v0.3.9e (OSC Edition)](https://oscwii.org/library/app/homebrew_browser) | Browse homebrew apps |
 | HomebrewFilter (Installer) | Utilities | [vrev47](https://oscwii.org/library/app/HomebrewFilter) | HBF (Installer) |
 | InspectMii | Utilities | [vv1.2](https://oscwii.org/library/app/InspectMii) | Shows dozens of your Wii settings |
@@ -134,7 +128,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | NeoCD-WII | Emulators | [v0.5](https://oscwii.org/library/app/neocd) | Neo-Geo CD Emulator |
 | NeoPop GX | Emulators | [v0.71.2](https://oscwii.org/library/app/neopop) | Neo Geo Pocket Color Emulator |
 | NetSlug Wii | Utilities | [vv01.0002mod_2](https://oscwii.org/library/app/netslug) | Play online throw Local! |
-| Neverball | Games | [v1.6.0+git20180603](https://oscwii.org/library/app/neverball) | 3D floor-tilting game |
 | Newo Asteroids | Games | [v3.1](https://oscwii.org/library/app/NewoAsteroids) | an asteroids like space game |
 | Newo Bit | Games | [v1.0](https://oscwii.org/library/app/newobit) | chill solar puzzle game |
 | Newo Defence | Games | [v1.2](https://oscwii.org/library/app/NewoDefence) | Like Missile command in space! |
@@ -156,7 +149,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | NTP client | Utilities | [v1.0](https://oscwii.org/library/app/ntp) | Network Time Protocol client |
 | O2em | Emulators | [v1.0](https://oscwii.org/library/app/o2em) | Odyssey emu for the Wii |
 | Offline Network Enabler | Utilities | [v0.1](https://oscwii.org/library/app/net_enabler) | Enable network connections |
-| OpenHCL | Games | [v2023.09.08](https://oscwii.org/library/app/OpenHCL) | Hydra Castle Labyrinth |
 | OpenTTD | Games | [v1.3.2](https://oscwii.org/library/app/openttd) | Transport Tycoon Deluxe |
 | Pacman | Emulators | [v1.04](https://oscwii.org/library/app/pacman) | Arcade emulator |
 | Pair My DS3 | Utilities | [v20150101](https://oscwii.org/library/app/PairMyDS3) | Pairing Tool for PS3 Sixaxis Controller |
@@ -194,7 +186,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | Shiggii | Games | [v3.3.0](https://oscwii.org/library/app/Shiggii) | read if cute :3 |
 | Silly Sound Maker | Demos | [v2.1](https://oscwii.org/library/app/silly-sounds) | Make silly sounds! |
 | Simple cert.sys Extractor | Utilities | [v0.1](https://oscwii.org/library/app/cert_sys_extractor) | — |
-| SnakeWii | Games | [v1.8.5](https://oscwii.org/library/app/SnakeWii) | Just the classic snake game! |
 | Snes9x GX | Emulators | [v5.0.7](https://oscwii.org/library/app/snes9xgx) | Super Nintendo Emulator |
 | Snes9x GX Channel Installer | Emulators | [v1.2](https://oscwii.org/library/app/snes9xgx-channel-installer) | Snes9x GX Channel Installer |
 | Snes9x RX | Emulators | [v5.5.0](https://oscwii.org/library/app/Snes9xRX) | Super Nintendo Emulator |
@@ -210,16 +201,12 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | SuDokuL | Games | [v1.5](https://oscwii.org/library/app/SuDokuL) | Sudoku made with SDL2 |
 | Super Mario War Wii | Games | [v2.0](https://oscwii.org/library/app/smw-wiigii) | Port of Super Mario War |
 | Supersonic Wii : Winter Edition | Games | [v0.05](https://oscwii.org/library/app/supersonicwii) | Music-Rhythm Game |
-| SuperTux Wii | Games | [v0.1.4-wii-d.08](https://oscwii.org/library/app/supertux) | Port of SuperTux Milestone 1 |
 | Syobon Action | Games | [v1.0](https://oscwii.org/library/app/syobon-action) | No description provided. |
 | SysCheck HacksDen Edition | Utilities | [v2.4.0 HD Edition](https://oscwii.org/library/app/SysCheckHDE) | System Checker HacksDen Edition |
 | SysCheck ModMii Edition | Utilities | [v2.5.0](https://oscwii.org/library/app/SysCheckME) | System Checker ModMii Edition |
 | System Settings Replace Tool | Utilities | [v2](https://oscwii.org/library/app/SSRT) | No description provided. |
 | system-channel-restorer | Utilities | [v1.0](https://oscwii.org/library/app/system-channel-restorer) | (Re)install missing system titles |
-| Terri-Fried | Games | [v1.0](https://oscwii.org/library/app/Terri-Fried) | A Ludum Dare 46 Game |
-| Tetwiis | Games | [v1.1](https://oscwii.org/library/app/tetwiis) | Wii Tetris |
 | TEXT ADVENTURE READER | Games | [v1.0](https://oscwii.org/library/app/TXTAdvReader) | Create and play your own stories! |
-| Text-based Controller Test | Utilities | [vv1.3](https://oscwii.org/library/app/tbct) | Simple app where you can test your controllers. |
 | tikdumper | Utilities | [v1.1.0](https://oscwii.org/library/app/tikdumper) | Dump tickets (.tik) from your Wii |
 | Tile world | Games | [v1.4](https://oscwii.org/library/app/tworld-wii) | Chip's Challenge clone |
 | TinyLoad | Utilities | [v0.2](https://oscwii.org/library/app/TinyLoad) | Region-free loader |
@@ -242,7 +229,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | wcalc | Utilities | [vv1.1](https://oscwii.org/library/app/wcalc) | calculator for the wii. |
 | Wii Batak | Games | [v0.1.1](https://oscwii.org/library/app/wiibatak) | Single-player Batak |
 | Wii Colors | Utilities | [v1.0](https://oscwii.org/library/app/wii-colors) | A App To Show Colors |
-| Wii Donut | Demos | [v1.0.0](https://oscwii.org/library/app/WiiDonut) | A spinning donut for your Wii! |
 | Wii DS ROM Sender | Utilities | [vv3.3](https://oscwii.org/library/app/wii-ds-rom-sender) | Send NDS ROMs to a DS using DLP. |
 | Wii Mod Lite | Utilities | [vv1.7](https://oscwii.org/library/app/WiiModLite) | Wii Mod Lite(vWii) |
 | Wii Network Config Editor | Utilities | [v1.4](https://oscwii.org/library/app/WNCE) | Network Settings Editor |
@@ -251,7 +237,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | Wii Sports Resort Patcher | Utilities | [v1.0](https://oscwii.org/library/app/WSR-Patcher) | Patches Wii Sports Resort to allow for downloading CMOC Miis without cIOS |
 | Wii Trouble | Games | [v1.0](https://oscwii.org/library/app/wiitrouble) | Basic multiplayer tank game |
 | Wii Web Server | Utilities | [valpha v1.3](https://oscwii.org/library/app/wiiwebserver) | Serves web-pages |
-| Wii-Tac-Toe | Games | [v1.1.0](https://oscwii.org/library/app/Wii-Tac-Toe) | Tic-Tac-Toe game |
 | Wii-Themer | Utilities | [v2.0.1](https://oscwii.org/library/app/Wii-Themer) | No description provided. |
 | Wii2600 | Emulators | [v0.2](https://oscwii.org/library/app/wii2600) | Atari 2600 Emulator |
 | Wii64 \| glN64 GFX | Emulators | [v1.5.0](https://oscwii.org/library/app/wii64) | N64 Emulator for Wii |
@@ -267,7 +252,6 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | WiiFlow Channel Installer | Utilities | [v1.1](https://oscwii.org/library/app/wiiflow_channel_installer) | Installs the WiiFlow Forwarders |
 | WiiFlow Start Configurator | Utilities | [v1.0](https://oscwii.org/library/app/wiiflow_start_configurator) | — |
 | WiiFlow WFL | Utilities | [v5.6.2](https://oscwii.org/library/app/wiiflow) | USB Loader app |
-| WiiFractals | Demos | [v1.0](https://oscwii.org/library/app/WiiFractals) | Fractal Generator! |
 | WiiHandy | Emulators | [v0.4](https://oscwii.org/library/app/wiihandysdl) | Atari Lynx Emulator |
 | WiiLauncher | Utilities | [v0.2](https://oscwii.org/library/app/WiiLauncher) | WiiLauncher |
 | WiiLink Account Linker | Utilities | [vv2.2.0](https://oscwii.org/library/app/wiilink-account-linker) | Links your Wii to your WiiLink Account! |
@@ -300,14 +284,11 @@ The table is generated from the shop's Repository Manager API by `tools/osc_cata
 | WiiVNC | Utilities | [v1.3](https://oscwii.org/library/app/WiiVNC) | Control your computer |
 | WiiWhiteboard | Utilities | [v0.2b](https://oscwii.org/library/app/wiiwhiteboard) | Interactive Whiteboard |
 | WiiX-Ball | Games | [v1.0](https://oscwii.org/library/app/WiiX-Ball) | Breakout for the Wii |
-| WiiXL | Emulators | [v0.1](https://oscwii.org/library/app/wiixl) | Atari 800/XL/XE/5200 |
-| WiiXplorer | Utilities | [vr259](https://oscwii.org/library/app/wiixplorer) | Wii File Browser |
 | WiiXplorer SS | Utilities | [v260](https://oscwii.org/library/app/wiixplorer-ss) | Wii File Browser |
 | WNPV | Utilities | [v1.6.1](https://oscwii.org/library/app/WNPV) | Network Profiles Viewer! |
 | WoxelCraft | Games | [v0.0.7](https://oscwii.org/library/app/WoxelCraft) | 3D Voxel Engine and Minecraft clone |
 | Xyzzy | Utilities | [v1.3.2](https://oscwii.org/library/app/xyzzy-mod) | Extract your Wii console keys! |
 | Yabause | Emulators | [vr2926 beta26](https://oscwii.org/library/app/yabause) | Sega Saturn Emulator |
-| YahtzWii | Games | [v3.11](https://oscwii.org/library/app/YahtzWii) | Yahtzee for the Wii |
 | YAWM ModMii Edition | Utilities | [v1.0.1](https://oscwii.org/library/app/yawmME) | Manage WADs and Launch Apps |
 | Yet Another BlueDump MOD | Utilities | [vv1.86](https://oscwii.org/library/app/Yet-Another-BlueDump-Mod) | Title and save manager |
 | Yu-Gi-Oh! Duel Transer Data Tool | Utilities | [v1.0](https://oscwii.org/library/app/YGO-DT_DLC_Tool) | Yu-Gi-Oh! DLC Tool |
