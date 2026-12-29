@@ -2,7 +2,7 @@
   "schema": 1,
   "list": "compatibility",
   "title": "Retail Wii U",
-  "generated_at": "2026-12-29T01:52:40Z",
+  "generated_at": "2026-12-29T01:59:35Z",
   "source": "compatibility.qmd",
   "count": 28,
   "entries": [
@@ -216,11 +216,11 @@
       "region": null,
       "status": "Runs",
       "build": "0.5.0",
-      "speed": "7%",
+      "speed": "7–34%",
       "shop_version": "v1.0.0",
       "shop_url": "https://oscwii.org/library/app/wiistatic",
       "slug": "wiistatic",
-      "notes": "Correct picture, but much slower than in 0.4.0, where it reached 34%. The cause is not known yet."
+      "notes": "Correct picture. Speed depends on the size of the static, set with + and −: 7% with fine static, 34% with larger grains (measured with 0.4.0)."
     },
     {
       "name": "Text-based Controller Test",

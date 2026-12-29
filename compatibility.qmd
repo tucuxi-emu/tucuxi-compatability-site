@@ -24,7 +24,7 @@ Results from a retail console running Aroma. This is the list that counts for co
 | Wii Donut | Homebrew | — | Runs | 0.5.0 | 28% | [v1.0.0](https://oscwii.org/library/app/WiiDonut) | Works. Speed is from a run of a few seconds. |
 | WiiFractals | Homebrew | — | Runs | 0.5.0 | 27% | [v1.0](https://oscwii.org/library/app/WiiFractals) | Draws correctly. |
 | WiiDoom (fork) | Homebrew | — | Runs | 0.5.0 | 26% | — | Plays with a real Wii Remote and Nunchuk, about 16 pictures a second. Needs the data file of a copy of Doom you own. |
-| Wii Static | Homebrew | — | Runs | 0.5.0 | 7% | [v1.0.0](https://oscwii.org/library/app/wiistatic) | Correct picture, but much slower than in 0.4.0, where it reached 34%. The cause is not known yet. |
+| Wii Static | Homebrew | — | Runs | 0.5.0 | 7–34% | [v1.0.0](https://oscwii.org/library/app/wiistatic) | Correct picture. Speed depends on the size of the static, set with + and −: 7% with fine static, 34% with larger grains (measured with 0.4.0). |
 | Text-based Controller Test | Homebrew | — | Runs | 0.4.0 | 98% | [v1.3](https://oscwii.org/library/app/tbct) | Every button, the Nunchuk and the Classic Controller. |
 | Flapwii Bird | Homebrew | — | Runs | 0.4.0 | 48% | [v1.2.1](https://oscwii.org/library/app/flapwii) | Plays well. It was too slow to see before 0.4.0. |
 | BetterPii | Homebrew | — | Runs | 0.4.0 | 7% | [v1.0.0](https://oscwii.org/library/app/betterpii) | Ran for 31 minutes; the 2,168 digits of pi checked are correct. Slow. |
