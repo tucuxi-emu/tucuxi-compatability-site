@@ -2,9 +2,9 @@
   "schema": 1,
   "list": "compatibility",
   "title": "Retail Wii U",
-  "generated_at": "2026-12-30T18:11:15Z",
+  "generated_at": "2026-12-30T18:49:13Z",
   "source": "compatibility.qmd",
-  "count": 28,
+  "count": 32,
   "entries": [
     {
       "name": "LibreShop",
@@ -139,6 +139,18 @@
       "notes": "Plays; a few shapes went missing."
     },
     {
+      "name": "Rhythm Heaven Fever",
+      "type": "Wii game",
+      "region": "NTSC-U",
+      "status": "Runs",
+      "build": "0.6.0",
+      "speed": "53%",
+      "shop_version": null,
+      "shop_url": null,
+      "slug": null,
+      "notes": "From a disc image. Correct picture; saves, and plays through the rhythm test into the first game. Scenes run at 50–79%, and the sound has gaps."
+    },
+    {
       "name": "GRRLIB Examples",
       "type": "Homebrew",
       "region": null,
@@ -173,6 +185,30 @@
       "shop_url": "https://oscwii.org/library/app/FCEURX",
       "slug": "FCEURX",
       "notes": "Plays, but slowly: a free homebrew NES game (Thwaite) showed a correct picture at 46%. Its menu reaches about 75%."
+    },
+    {
+      "name": "Mega Man 9",
+      "type": "WiiWare",
+      "region": "NTSC-U",
+      "status": "Runs",
+      "build": "0.6.0",
+      "speed": "31–40%",
+      "shop_version": null,
+      "shop_url": null,
+      "slug": null,
+      "notes": "Correct picture; a level is played, but slowly."
+    },
+    {
+      "name": "Phoenix Wright: Ace Attorney",
+      "type": "WiiWare",
+      "region": "NTSC-U",
+      "status": "Runs",
+      "build": "0.6.0",
+      "speed": "33%",
+      "shop_version": null,
+      "shop_url": null,
+      "slug": null,
+      "notes": "Correct picture and text; the first scenes were played."
     },
     {
       "name": "YahtzWii",
@@ -317,6 +353,18 @@
       "shop_url": "https://oscwii.org/library/app/wiixl",
       "slug": "wiixl",
       "notes": "Finds its files on the SD card since 0.6.0 and starts, but it is very slow."
+    },
+    {
+      "name": "Doc Louis’s Punch-Out!!",
+      "type": "WiiWare",
+      "region": "NTSC-U",
+      "status": "Boots",
+      "build": "0.6.0",
+      "speed": "2–4%",
+      "shop_version": null,
+      "shop_url": null,
+      "slug": null,
+      "notes": "Reaches its title and draws in 3D, but far too slow to play."
     },
     {
       "name": "Chippy",

@@ -18,9 +18,12 @@ Results from a retail console running Aroma. This is the list that counts for co
 | 240p Test Suite | Homebrew | — | Runs | 0.5.0 | 67–72% | [v1.20](https://oscwii.org/library/app/240pSuite) | Correct picture; some parts are slow. |
 | ASCII Odyssey | Homebrew | — | Runs | 0.5.0 | 63% | [v1.1.0](https://oscwii.org/library/app/asciiodyssey) | Plays, with music. |
 | Hexaswiiper | Homebrew | — | Runs | 0.5.0 | 58% | [vv1.0.1](https://oscwii.org/library/app/hexaswiiper) | Plays; a few shapes went missing. |
+| Rhythm Heaven Fever | Wii game | NTSC-U | Runs | 0.6.0 | 53% | — | From a disc image. Correct picture; saves, and plays through the rhythm test into the first game. Scenes run at 50–79%, and the sound has gaps. |
 | GRRLIB Examples | Homebrew | — | Runs | 0.5.0 | 37–77% | [v0.1.2](https://oscwii.org/library/app/GRRLIB_Examples_Collection) | Usable; speed depends on the example. Nineteen small 2D and 3D cases from a common library. |
 | Tetwiis | Homebrew | — | Runs | 0.5.0 | 55% | [v1.1](https://oscwii.org/library/app/tetwiis) | Plays, with music. Slows down as the field fills. The 72% listed for 0.4.0 was measured before a fix for textures that change. |
 | FCE Ultra RX | Homebrew | — | Runs | 0.6.0 | 46% | [v1.7.0](https://oscwii.org/library/app/FCEURX) | Plays, but slowly: a free homebrew NES game (Thwaite) showed a correct picture at 46%. Its menu reaches about 75%. |
+| Mega Man 9 | WiiWare | NTSC-U | Runs | 0.6.0 | 31–40% | — | Correct picture; a level is played, but slowly. |
+| Phoenix Wright: Ace Attorney | WiiWare | NTSC-U | Runs | 0.6.0 | 33% | — | Correct picture and text; the first scenes were played. |
 | YahtzWii | Homebrew | — | Runs | 0.5.0 | 45% | [v3.11](https://oscwii.org/library/app/YahtzWii) | Plays, but some labels are garbled. |
 | Wii Donut | Homebrew | — | Runs | 0.5.0 | 28% | [v1.0.0](https://oscwii.org/library/app/WiiDonut) | Works. Speed is from a run of a few seconds. |
 | WiiFractals | Homebrew | — | Runs | 0.5.0 | 27% | [v1.0](https://oscwii.org/library/app/WiiFractals) | Draws correctly. |
@@ -33,13 +36,14 @@ Results from a retail console running Aroma. This is the list that counts for co
 | ClassiCube | Homebrew | — | Boots | 0.5.0 | 12% | [v1.3.9](https://oscwii.org/library/app/ClassiCube) | Correct picture, but too slow to play. |
 | Neverball | Homebrew | — | Boots | 0.5.0 | 9–11% | [v1.6.0+git20180603](https://oscwii.org/library/app/neverball) | Correct picture, but too slow to play. |
 | WiiXL | Homebrew | — | Boots | 0.6.0 | 14% | [v0.1](https://oscwii.org/library/app/wiixl) | Finds its files on the SD card since 0.6.0 and starts, but it is very slow. |
+| Doc Louis’s Punch-Out!! | WiiWare | NTSC-U | Boots | 0.6.0 | 2–4% | — | Reaches its title and draws in 3D, but far too slow to play. |
 | Chippy | Homebrew | — | Boots | 0.2.1 | — | [v1.0](https://oscwii.org/library/app/chippy) | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
 | WiiXplorer | Homebrew | — | Broken | 0.5.0 | — | [vr259](https://oscwii.org/library/app/wiixplorer) | Crashes at the start. |
 
 ::: {.callout-warning}
-## No rows for Wii games yet
+## Commercial games
 
-Commercial software runs since 0.6.0, but this list has no rows for it yet. One disc game and three WiiWare titles have been run on a Wii U. The disc game and two of the WiiWare titles play with a correct picture, at 53% and at 31–40% of a real Wii's speed; the third draws, at 2–4%. Expect most other titles not to work. Reports are welcome.
+These run since 0.6.0, and only the four above have been tried on a Wii U: one disc game and three WiiWare titles. Expect most others not to work. Tucuxi contains no games: you need your own disc image or WAD. Reports are welcome.
 :::
 
 ## Reading the list {#reading}
