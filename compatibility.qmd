@@ -7,11 +7,11 @@ Results from a retail console running Aroma. This is the list that counts for co
 
 | Software | Type | Region | Status | Build | Speed | Shop | Notes |
 |:--|:--|:--|:--|:--|--:|:--|:--|
-| LibreShop | Homebrew | — | Runs | 0.5.0 | — | [v0.3](https://oscwii.org/library/app/libreshop) | Included with Tucuxi, as version 0.2. Installs apps from the Open Shop Channel. Keep 0.2: version 0.3 fails at "Network configuration failed". Wait until a download is done, or the app may close at once. |
+| LibreShop | Homebrew | — | Runs | 0.6.0 | — | [v0.3](https://oscwii.org/library/app/libreshop) | Included with Tucuxi, as version 0.2. Installs apps from the Open Shop Channel. Keep 0.2: version 0.3 fails at "Network configuration failed". Wait until a download is done, or the app may close at once. |
 | File Manager | Homebrew | — | Runs | 0.5.0 | 97% | — | Included with Tucuxi. Copies, moves, renames and deletes what is on the Wii's SD card, and makes folders. |
 | BounceWii | Homebrew | — | Runs | 0.5.0 | 95% | [v1.0.0](https://oscwii.org/library/app/BounceWii) | Works. Installed from the Open Shop Channel with LibreShop. |
-| OpenHCL | Homebrew | — | Runs | 0.5.0 | 92–96% | [v2023.09.08](https://oscwii.org/library/app/OpenHCL) | Plays very well, with sound. A full game with data files and saves. |
-| SuperTux Wii | Homebrew | — | Runs | 0.5.0 | 92% | [v0.1.4-wii-d.08](https://oscwii.org/library/app/supertux) | Plays well, with sound; two levels played. Loads for 10 to 20 seconds. It did not run before 0.5.0. |
+| OpenHCL | Homebrew | — | Runs | 0.6.0 | 94–97% | [v2023.09.08](https://oscwii.org/library/app/OpenHCL) | Plays very well, with sound. A full game with data files and saves. |
+| SuperTux Wii | Homebrew | — | Runs | 0.6.0 | 96% | [v0.1.4-wii-d.08](https://oscwii.org/library/app/supertux) | Plays well, with sound; two levels played. Loads for 10 to 20 seconds. It did not run before 0.5.0. |
 | SnakeWii | Homebrew | — | Runs | 0.5.0 | 83% | [v1.8.5](https://oscwii.org/library/app/SnakeWii) | Plays and saves. Some sound is skipped. |
 | Wii-Tac-Toe | Homebrew | — | Runs | 0.5.0 | 83% | [v1.1.0](https://oscwii.org/library/app/Wii-Tac-Toe) | Correct picture. Slower when there is much text. |
 | Terri-Fried | Homebrew | — | Runs | 0.5.0 | 70% | [v1.0](https://oscwii.org/library/app/Terri-Fried) | Plays, with sound, at about 42 frames per second. Pointer or buttons. |
@@ -20,7 +20,7 @@ Results from a retail console running Aroma. This is the list that counts for co
 | Hexaswiiper | Homebrew | — | Runs | 0.5.0 | 58% | [vv1.0.1](https://oscwii.org/library/app/hexaswiiper) | Plays; a few shapes went missing. |
 | GRRLIB Examples | Homebrew | — | Runs | 0.5.0 | 37–77% | [v0.1.2](https://oscwii.org/library/app/GRRLIB_Examples_Collection) | Usable; speed depends on the example. Nineteen small 2D and 3D cases from a common library. |
 | Tetwiis | Homebrew | — | Runs | 0.5.0 | 55% | [v1.1](https://oscwii.org/library/app/tetwiis) | Plays, with music. Slows down as the field fills. The 72% listed for 0.4.0 was measured before a fix for textures that change. |
-| FCE Ultra RX | Homebrew | — | Runs | 0.5.0 | 46% | [v1.7.0](https://oscwii.org/library/app/FCEURX) | Plays, but slowly: a free homebrew NES game (Thwaite) showed a correct picture at 46%. Its menu reaches about 75%. |
+| FCE Ultra RX | Homebrew | — | Runs | 0.6.0 | 46% | [v1.7.0](https://oscwii.org/library/app/FCEURX) | Plays, but slowly: a free homebrew NES game (Thwaite) showed a correct picture at 46%. Its menu reaches about 75%. |
 | YahtzWii | Homebrew | — | Runs | 0.5.0 | 45% | [v3.11](https://oscwii.org/library/app/YahtzWii) | Plays, but some labels are garbled. |
 | Wii Donut | Homebrew | — | Runs | 0.5.0 | 28% | [v1.0.0](https://oscwii.org/library/app/WiiDonut) | Works. Speed is from a run of a few seconds. |
 | WiiFractals | Homebrew | — | Runs | 0.5.0 | 27% | [v1.0](https://oscwii.org/library/app/WiiFractals) | Draws correctly. |
@@ -32,20 +32,20 @@ Results from a retail console running Aroma. This is the list that counts for co
 | devkitPro threading demo | Homebrew | — | Runs | 0.1.1 | — | — | Unmodified libogc homebrew; GX2 drawing only. |
 | ClassiCube | Homebrew | — | Boots | 0.5.0 | 12% | [v1.3.9](https://oscwii.org/library/app/ClassiCube) | Correct picture, but too slow to play. |
 | Neverball | Homebrew | — | Boots | 0.5.0 | 9–11% | [v1.6.0+git20180603](https://oscwii.org/library/app/neverball) | Correct picture, but too slow to play. |
-| WiiXL | Homebrew | — | Boots | 0.5.0 | — | [v0.1](https://oscwii.org/library/app/wiixl) | Its menu opens, but it does not find its system files on the SD card. The cause is known and a fix is being tested. |
+| WiiXL | Homebrew | — | Boots | 0.6.0 | 14% | [v0.1](https://oscwii.org/library/app/wiixl) | Finds its files on the SD card since 0.6.0 and starts, but it is very slow. |
 | Chippy | Homebrew | — | Boots | 0.2.1 | — | [v1.0](https://oscwii.org/library/app/chippy) | CHIP-8 interpreter. Starts to a blue screen, its menu never appears and no result file is written. |
 | WiiXplorer | Homebrew | — | Broken | 0.5.0 | — | [vr259](https://oscwii.org/library/app/wiixplorer) | Crashes at the start. |
 
 ::: {.callout-warning}
-## No Wii game results yet
+## No rows for Wii games yet
 
-Tucuxi does not run commercial Wii games as of Preview 0.5.0. Installed titles, WiiWare included, run only on the host VM, and the roadmap puts retail software after 0.5.0, up to 1.0.0, so there are no game rows to show.
+Commercial software runs since 0.6.0, but this list has no rows for it yet. One disc game and three WiiWare titles have been run on a Wii U. The disc game and two of the WiiWare titles play with a correct picture, at 53% and at 31–40% of a real Wii's speed; the third draws, at 2–4%. Expect most other titles not to work. Reports are welcome.
 :::
 
 ## Reading the list {#reading}
 
 - **Status** follows the four labels on the [overview page](index.qmd#status), and describes the build and platform of its own row.
-- **Build** is the Tucuxi release or commit that was tested. A dash means the reporter did not record one. The 0.5.0 results come from the last development builds before that release.
+- **Build** is the Tucuxi release or commit that was tested. A dash means the reporter did not record one. The 0.5.0 and 0.6.0 results come from the last development builds before those releases.
 - **Speed** is the average over one session, as a share of a real Wii's speed. A dash means it was not measured, usually because the program does not run continuously.
 - **Shop** is the version the [Open Shop Channel](https://oscwii.org) serves today, linked to the app's page there. It can be newer than the version in the row's notes, so check it before repeating a result.
 - **Notes** hold the short version. Longer logs belong in the linked issue.
