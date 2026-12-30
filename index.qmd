@@ -8,11 +8,11 @@ toc: false
 [Tucuxi](https://www.tucuxi-emu.app) is an experimental compatibility layer that runs unmodified Wii software in Wii U mode. This site records what has actually been tested on it: which software starts, how far it gets, and on which build.
 
 ::: {.callout-note}
-## Preview 0.5.0
+## Preview 0.6.0
 
-Tucuxi's menu reads this list, so the labels you see on the console are the ones below. 0.5.0 draws much more of the Wii's graphics, adds a file manager, and starts programs faster. SuperTux Wii is playable now, which makes seventeen of the twenty programs we test usable. Commercial Wii games do not run.
+Tucuxi's menu reads this list, so the labels you see on the console are the ones below. 0.6.0 starts games from disc images and installs channels from WAD files. The first few commercial titles run with it, none at full speed. Seventeen of the twenty homebrew programs we test are usable.
 
-[Download 0.5.0](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.5.0){.btn .btn-primary .btn-sm}
+[Download 0.6.0](https://github.com/tucuxi-emu/tucuxi/releases/tag/v0.6.0){.btn .btn-primary .btn-sm}
 [Browse the list](compatibility.qmd){.btn .btn-outline-secondary .btn-sm}
 [JSON API](api.qmd){.btn .btn-outline-secondary .btn-sm}
 :::
@@ -22,13 +22,12 @@ Tucuxi's menu reads this list, so the labels you see on the console are the ones
 
 What is being worked on right now:
 
-- **SD card in older homebrew** — some old programs, such as WiiXL, start but do not find their files. The cause is known and a fix is being tested.
-- **Graphics** — 16 of the 20 features on the graphics list are done in 0.5.0, and Neverball, SuperTux Wii and ClassiCube draw a correct picture. Still missing: indirect textures (water and heat haze), textures placed by lights, and two ways for a program to read the picture back.
+- **Retail software** — one disc game and three WiiWare titles have been run on the console. The disc game runs at about half speed, two of the WiiWare titles at about a third, and the third is far too slow. MotionPlus, and games that start a second program, are open.
+- **Graphics** — 16 of the 20 features on the graphics list are done, and Neverball, SuperTux Wii and ClassiCube draw a correct picture. Still missing: indirect textures (water and heat haze), textures placed by lights, and two ways for a program to read the picture back.
 - **Speed** — it depends on the program: from over 90% of a real Wii's speed to around a tenth in heavy 3D. There is no speed release: the slow spots are fixed alongside the code they live in.
 - **Compatibility** — seventeen of the twenty listed programs are usable. ClassiCube and Neverball are too slow to play, and FCE Ultra GX has not been tried. More homebrew is being tried all the time; each one gets its [row](compatibility.qmd) when someone tests it.
-- **Games** — no commercial Wii game runs on the console. Installed titles run only on the host VM. Retail software is the next big goal, over several releases up to 1.0.0.
 
-*Updated 2026-12-28.*
+*Updated 2026-12-30.*
 :::
 
 ## Status labels {#status}
